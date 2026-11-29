@@ -1,3 +1,73 @@
+### سعر (N/A, Sun, 29 Nov 2026 08:20:00 -0800)
+
+- **أسعار الذهب اليوم (29 نوفمبر): في نهاية الأسبوع، حقق المشترون ربحًا قدره 2.5 مليون دونغ فيتنامي لكل تايل.**: [Link](https://www.vietnam.vn/ar/gia-vang-hom-nay-29-11-chot-tuan-nguoi-mua-lai-2-5-trieu-dong-luong)
+- **آخر تحديث لسعر الذهب اليوم.. عيار 24 بدون مصنعية بـ6604 جنيهات**: [Link](https://www.youm7.com/story/2026/11/29/%D8%A2%D8%AE%D8%B1-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D9%84%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B9%D9%8A%D8%A7%D8%B1-24-%D8%A8%D8%AF%D9%88%D9%86-%D9%85%D8%B5%D9%86%D8%B9%D9%8A%D8%A9-%D8%A8%D9%806604/7636632)
+- **أنهى موجة الهبوط.. تحرك مفاجئ في سعر جرام الذهب بالأسواق**: [Link](https://www.elbalad.news/7198769)
+
+
+### arsenal – manchester city (N/A, Sun, 29 Nov 2026 07:50:00 -0800)
+
+- **Premier League LIVE: Arsenal vs Manchester City - preview, team news, stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cjr4gwnw4674t)
+- **Every word of Mikel Arteta's pre-Man City press conference**: [Link](https://www.arsenal.com/news/every-word-of-artetas-pre-city-press-conference-aLDWA2M6QpnC)
+- **Rice, Fernandez, Anderson: Why Arsenal versus Manchester City is the battle of the £100m midfielders**: [Link](https://www.nytimes.com/athletic/7814235/2026/11/29/rice-fernandez-anderson-why-arsenal-versus-manchester-city-is-the-battle-of-the-100m-midfielders/)
+
+
+### آرسنال ضد مان سيتي (N/A, Sun, 29 Nov 2026 07:50:00 -0800)
+
+- **بوعدي أساسيًا مع مانشستر سيتي.. ومفاجأة في تشكيل آرسنال**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%88%D8%B9%D8%AF%D9%8A-%D8%A7%D9%94%D8%B3%D8%A7%D8%B3%D9%8A%D9%8B%D8%A7-%D9%85%D8%B9-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A--%D9%88%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%93%D8%B1%D8%B3%D9%86%D8%A7%D9%84/blt10dcea922e9b4c43)
+- **قمة الجولة 12.. أرسنال يستقبل السيتي الجريح**: [Link](https://radiomars.ma/%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-12-%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%8A%D8%AA%D9%8A-%D8%A7%D9%84%D8%AC%D8%B1/)
+- **كيف يتفادى ماريسكا انهيار مانشستر سيتي أمام آرسنال؟**: [Link](https://www.alquds.co.uk/%D9%83%D9%8A%D9%81-%D9%8A%D8%AA%D9%81%D8%A7%D8%AF%D9%89-%D9%85%D8%A7%D8%B1%D9%8A%D8%B3%D9%83%D8%A7-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA/)
+
+
+### classement valencia club de fútbol – osasuna (N/A, Sun, 29 Nov 2026 07:50:00 -0800)
+
+- **Valencia vs Osasuna: Spanish La Liga stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/c60md898mrj4t)
+- **Valencia vs. Osasuna - Game Highlights**: [Link](https://www.espn.com/video/clip/_/id/50632688/valencia-vs-osasuna-game-highlights)
+- **Coventry vs Ipswich Town: Team Corners**: [Link](https://www.coinbase.com/en-sg/predictions/event/KXEPLTCORNERS-26DEC01COVIPS)
+
+
+### استثمار (N/A, Sun, 29 Nov 2026 07:50:00 -0800)
+
+- **3 مليارات دينار من الاستثمارات الأجنبية في تونس... وين تمشي الاستثمارات هاذي؟ وشكون ينتفع بيها؟**: [Link](https://radioexpressfm.com/ar/podcast/%F0%9F%94%B9-3-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AC%D9%86/)
+- **تونس -إنتعاش لافت في تمويل الشركات الناشئة التونسية**: [Link](https://tunisie-telegraph.com/2026/11/%D8%AA%D9%88%D9%86%D8%B3-%D8%A5%D9%86%D8%AA%D8%B9%D8%A7%D8%B4-%D9%84%D8%A7%D9%81%D8%AA-%D9%81%D9%8A-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7/)
+- **حاتم السوسي: تونس حققت استثمارات دولية بقيمة 3 مليارات و14 مليون دينار خلال 2026**: [Link](https://radioexpressfm.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/332936/)
+
+
+### fcb (N/A, Sun, 29 Nov 2026 07:40:00 -0800)
+
+- **'100% sure there was contact' - Bellingham denies diving**: [Link](https://www.bbc.com/sport/football/articles/cqx2xrx3ex90o)
+- **Real Madrid stumble in La Liga title chase with 2-1 loss to Alaves as Jude Bellingham sees red**: [Link](https://www.cbssports.com/soccer/news/real-madrid-stumble-in-la-liga-title-chase-loss-alaves/)
+- **Real Madrid suffer shock home defeat by Alaves as Bellingham sees red**: [Link](https://www.reuters.com/sports/soccer/real-madrids-unbeaten-home-record-ends-shock-defeat-by-alaves-2026-11-28/)
+
+
+### match barca (N/A, Sun, 29 Nov 2026 07:40:00 -0800)
+
+- **Simeone ahead of Barcelona clash: We will suffer at Camp Nou**: [Link](https://www.goal.com/en-in/news/simeone-ahead-of-barcelona-clash-we-will-suffer-at-camp-nou/blt850f3cb98cc823fa)
+- **Atlético Madrid star ruled out of Barcelona clash**: [Link](https://getfootballnewsspain.com/atletico-madrid-star-ruled-out-of-barcelona-clash/)
+- **Opponent watch: Atletico Madrid lose key defender for Camp Nou showdown vs Barcelona**: [Link](https://barcauniversal.com/opponent-watch-atletico-madrid-lose-key-defender-for-camp-nou-showdown-vs-barcelona/)
+
+
+### بث مباشر (N/A, Sun, 29 Nov 2026 07:40:00 -0800)
+
+- **مباشر مباراة الأهلي المصري وأول أغسطس الأنغولي في الكونفدرالية الأفريقية (لحظة بلحظة)**: [Link](https://www.aljazeera.net/sport/liveblog/2026/11/29/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%88%D8%A3%D9%88%D9%84-%D8%A3%D8%BA%D8%B3%D8%B7%D8%B3)
+- **ما القنوات الناقلة لمباراة الأهلي وأول أغسطس الأنجولي في الكونفدرالية الأفريقية 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D9%88%D8%A7%D9%94%D9%88%D9%84-%D8%A7%D9%94%D8%BA%D8%B3%D8%B7%D8%B3-%D8%A7%D9%84%D8%A7%D9%94%D9%86%D8%AC%D9%88%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%86%D9%81%D8%AF%D8%B1%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%94%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt9e50e8a059808f91)
+- **وهنا بث مباشر لمباراة الأهلي ضد أول أغسطس في كأس الكونفدرالية**: [Link](https://www.annahar.com/sports/football/370810/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B6%D8%AF-%D8%A3%D9%88%D9%84-%D8%A3%D8%BA%D8%B3%D8%B7%D8%B3-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D9%83%D9%88%D9%86%D9%81%D8%AF%D8%B1%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9)
+
+
+### espagne elections legislatives (N/A, Sun, 29 Nov 2026 07:40:00 -0800)
+
+- **EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur**: [Link](https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html)
+- **L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste**: [Link](https://www.bfmtv.com/economie/international/l-economie-espagnole-fait-rever-toute-l-europe-et-pourtant-les-espagnols-n-en-peuvent-plus-comment-expliquer-cette-colere-sociale-qui-peut-emporter-le-gouvernement-socialiste_AN-202611280101.html)
+- **Législatives en Espagne : participation record à la mi-journée dans un scrutin décisif pour Sanchez**: [Link](https://www.france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives)
+
+
+### barca (N/A, Sun, 29 Nov 2026 07:30:00 -0800)
+
+- **Barcelona's Lamine Yamal and Rodri fit for LaLiga clash at Deportivo A Coruña**: [Link](https://www.espn.com/soccer/story/_/id/50620729/lamine-yamal-rodri-barcelona-laliga)
+- **Deportivo A Coruna vs. Barcelona Predictions: Goals in Store As Leaders Eye Big Win**: [Link](https://www.si.com/soccer/deportivo-vs-barcelona-predictions-11-29-26)
+- **New faces in squad for Deportivo v FC Barcelona**: [Link](https://www.fcbarcelona.com/en/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona)
+
+
 ### classement le mans football club – losc (N/A, Sat, 28 Nov 2026 23:40:00 -0800)
 
 - **Maxima Goffi sanctionné, Nathan Ngoy et Ayase Ueda salués dans les notes de la presse après Le Mans FC – LOSC**: [Link](https://lepetitlillois.com/2026/11/29/goffi-ngoy-ueda-notes-presse-le-mans-losc/)
