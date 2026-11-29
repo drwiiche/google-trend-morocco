@@ -1,3 +1,73 @@
+### عيد الأضحى 2027 (N/A, Sat, 28 Nov 2026 15:00:00 -0800)
+
+- **رغم توضيح الحكومة.. مهنيو المواشي يطالبون بحسم مآل شعيرة نحر الأضاحي**: [Link](https://www.hespress.com/%D8%B1%D8%BA%D9%85-%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%85%D9%87%D9%86%D9%8A%D9%88-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B4%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-1846989.html)
+- **بين تراجع القطيع الوطني ومخاوف الكسابة.. هل يتمكن المغرب من تأمين أضاحي عيد 2027؟**: [Link](https://ar.le360.ma/economie/HSVVOQJVUVH25PHPYNCUQ5N4CY/)
+- **أضحية العيد في خطر**: [Link](https://assabah.ma/965063.html)
+
+
+### real madrid vs deportivo alavés standings (N/A, Sat, 28 Nov 2026 14:10:00 -0800)
+
+- **Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end**: [Link](https://www.bbc.com/sport/football/live/cwdd12qdyrpmt)
+- **Alaves bring Real Madrid’s unbeaten home run to an end with 2-1 victory**: [Link](https://middle-east-online.com/en/alaves-bring-real-madrid%E2%80%99s-unbeaten-home-run-end-2-1-victory)
+- **Real Madrid's winning streak shattered as Alavés produce stunning Bernabeu upset**: [Link](https://foot-africa.com/en/news/real-madrids-winning-streak-shattered-as-alaves-produce-stunning-bernabeu-upset-1434647/)
+
+
+### classement real madrid – deportivo alavés (N/A, Sat, 28 Nov 2026 14:00:00 -0800)
+
+- **Malgré un but de Kylian Mbappé, le Real Madrid s'incline à domicile contre Alavés en Liga et voit sa série de victoires s'achever**: [Link](https://www.lequipe.fr/Football/Actualites/Malgre-un-but-de-kylian-mbappe-le-real-madrid-s-incline-a-domicile-contre-alaves-en-liga-et-voit-sa-serie-de-victoires-s-achever/1747060)
+- **Real Madrid : le gros coup de sang de José Mourinho en plein match !**: [Link](https://www.footmercato.net/a8268064465165962769-real-madrid-le-gros-coup-de-sang-de-jose-mourinho-en-plein-match)
+- **Dernier entraînement avant le match contre Alavés**: [Link](https://www.realmadrid.com/fr-FR/actualites/football/equipe-premiere/entrainements/el-equipo-se-esta-entrenando-27-11-2026)
+
+
+### brahim díaz (N/A, Sat, 28 Nov 2026 14:00:00 -0800)
+
+- **Brahim Diaz extends Real Madrid contract until 2031**: [Link](https://en.yabiladi.com/articles/details/208949/brahim-diaz-extends-real-madrid.html)
+- **A revival in sight: three pleasant surprises knock on Diaz's door after a difficult spell**: [Link](https://www.goal.com/en/news/a-revival-in-sight-three-pleasant-surprises-knock-on-diaz-s-door-after-a-difficult-spell/blt08a5781e5ac54f9b)
+- **Official Announcement: Brahim's contract renewal**: [Link](https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-renovacion-de-brahim-27-11-2026)
+
+
+### achraf hakimi (N/A, Sat, 28 Nov 2026 13:50:00 -0800)
+
+- **Achraf Hakimi, 28 años, sobre su infancia: "La selección de España me llamó y fui a probar 2-3 días, no me sentí cómodo"**: [Link](https://www.trendencias.com/celebrities/achraf-hakimi-28-anos-su-infancia-seleccion-espana-me-llamo-fui-a-probar-2-3-dias-no-me-senti-comodo)
+- **Achraf Hakimi, 28 años, sobre su infancia: España lo llamó, fue a probar dos o tres días y no se sintió cómodo**: [Link](https://www.vitonica.com/profesional/achraf-hakimi-28-anos-su-infancia-espana-llamo-fue-a-probar-dos-tres-dias-no-se-sintio-comodo)
+- **Achraf Hakimi, 28 años, sobre su infancia: "La selección de España me llamó y fui a probar 2-3 días, no me sentí cómodo"**: [Link](https://www.bebesymas.com/infancia/achraf-hakimi-27-anos-su-infancia-seleccion-espana-me-llamo-fui-a-probar-2-3-dias-no-me-senti-comodo)
+
+
+### bet365 (N/A, Sat, 28 Nov 2026 13:50:00 -0800)
+
+- **Man Utd To Be Relegated From The Premier League Odds Cut To +450 At Bet365**: [Link](https://www.oddschecker.com/us/insight/soccer/cng203-20261128-man-utd-to-be-relegated-from-the-premier-league-odds-cut-to-plus-450-at-bet365)
+- **Premier League relegation battle: where the bottom six stand before Sunday’s Palace, Fulham and Sunderland games**: [Link](https://dave.sport/news/premier-league-relegation-battle-3/)
+- **Premier League odds changes: Man Utd 8/1 to be RELEGATED plus top four shake up**: [Link](https://talksport.com/football/4728152/premier-league-odds-changes/)
+
+
+### 365 (N/A, Sat, 28 Nov 2026 13:40:00 -0800)
+
+- **Community Thanksgiving, back after seven years, serves more than 1,400 meals in Durango**: [Link](https://www.durangoherald.com/articles/news/community-thanksgiving-back-after-seven-years-serves-more-than-1400-meals-in-durango/)
+- **Community Thanksgiving Dinner serves 365 meals**: [Link](https://www.dglobe.com/news/local/community-thanksgiving-dinner-serves-365-meals)
+- **16th Annual Community Thanksgiving Dinner**: [Link](https://www.news8000.com/news/16th-annual-community-thanksgiving-dinner/video_e00bc077-bf4d-54b7-8895-ecdd1b727b9c.html)
+
+
+### iphone (N/A, Sat, 28 Nov 2026 13:30:00 -0800)
+
+- **Three new iPhones will launch early next year, here’s what’s coming**: [Link](https://9to5mac.com/2026/11/27/three-new-iphones-will-launch-early-next-year-heres-whats-coming/)
+- **Apple Reportedly Plans to Release These Products in February or March**: [Link](https://www.macrumors.com/2026/11/22/new-apple-products-february-or-march/)
+- **iPhone 18 and iPhone 18e production reportedly delayed again - GSMArena.com news**: [Link](https://www.gsmarena.com/iphone_18_and_iphone_18e_production_reportedly_delayed_again-news-75682.php)
+
+
+### توقيف (N/A, Sat, 28 Nov 2026 12:50:00 -0800)
+
+- **توقيف احترازي يطال أستاذة بالنواصر**: [Link](https://www.hespress.com/%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D8%B2%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84-%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%D8%A9-%D8%A8%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%B5%D8%B1-1847475.html)
+- **توقيف أستاذة بعد ظهورها في فيديو تتناول «طاكوس» أمام التلاميذ داخل القسم – اليوم 24**: [Link](https://alyaoum24.com/2060745.html)
+- **من حق الأستاذة مولات الطاكوس تقري الدراري بالضحك والنشاط .. ولكن واش من حقها تاكل وتصور تيك توك وسط القسم؟**: [Link](https://www.goud.ma/%D9%85%D9%86-%D8%AD%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%D8%A9-%D9%85%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%83%D9%88%D8%B3-%D8%AA%D9%82%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D8%B1-1057227/)
+
+
+### real (N/A, Sat, 28 Nov 2026 12:50:00 -0800)
+
+- **Real Madrid verliert gegen Alavés und beendet Serie von zehn Spielen**: [Link](https://www.tufutbolero.com/de/nachrichten/real-madrid-verliert-gegen-alaves-und-beendet-serie-von-zehn-76f7b4)
+- **Mourinho: „Es hat an körperlicher Frische gefehlt“**: [Link](https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/pressekonferenz/mourinho-28-11-2026)
+- **Bellingham fliegt, Abwehr schläft: Reals Niederlage gegen Alaves im Video | Highlights La Liga | Video**: [Link](https://www.kicker.de/bellingham-fliegt-abwehr-schlaeft-reals-niederlage-gegen-alaves-im-video-1276063/video)
+
+
 ### الرجاء (N/A, Sat, 28 Nov 2026 10:50:00 -0800)
 
 - **تشكيلة الرجاء لمواجهة اسكوديكارا (كأس الكونفدرالية)**: [Link](https://radiomars.ma/%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D8%B3%D9%83%D9%88%D8%AF%D9%8A%D9%83%D8%A7%D8%B1%D8%A7-%D9%83%D8%A3%D8%B3/)
