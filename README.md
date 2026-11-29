@@ -1,3 +1,52 @@
+### classement le mans football club – losc (N/A, Sat, 28 Nov 2026 23:40:00 -0800)
+
+- **Maxima Goffi sanctionné, Nathan Ngoy et Ayase Ueda salués dans les notes de la presse après Le Mans FC – LOSC**: [Link](https://lepetitlillois.com/2026/11/29/goffi-ngoy-ueda-notes-presse-le-mans-losc/)
+- **Ligue 1 : Ancelotti pointe le manque de «maturité» de Lille**: [Link](https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-ancelotti-pointe-le-manque-de-maturite-de-lille-20261129)
+- **Videira loue le "cœur" et le "courage" des joueurs du Mans après la victoire**: [Link](https://www.flashscore.fr/actualites/football-ligue-1-videira-loue-le-c-ur-et-le-courage-des-joueurs-du-mans-apres-la-victoire/foMrrscL/)
+
+
+### إبراهيم دياز (N/A, Sat, 28 Nov 2026 23:00:00 -0800)
+
+- **المغربي دياز يجدد عقده مع ريال مدريد حتى 2031**: [Link](https://www.aljazeera.net/2026/11/27/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AF%D9%8A%D8%A7%D8%B2-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%B9%D9%82%D8%AF%D9%87-%D9%85%D8%B9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF)
+- **مورينيو يضع حدا للأخبار التي تطارد إبراهيم**: [Link](https://www.almountakhab.com/node/13233421)
+- **كيف احتفى إبراهيم دياز بتجديد عقده مع ريال مدريد؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D9%8A%D9%81-%D8%A7%D8%AD%D8%AA%D9%81%D9%89-%D8%A7%D9%95%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%AF%D9%8A%D8%A7%D8%B2-%D8%A8%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D9%82%D8%AF%D9%87-%D9%85%D8%B9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF/blt03a5812f2a41338d)
+
+
+### بنيامين نتنياهو (N/A, Sat, 28 Nov 2026 22:20:00 -0800)
+
+- **نتنياهو يوافق على رئاسة آيزنكوت لحكومة وحدة بالتناوب والمعارضة ترفض "الاحتيال"**: [Link](https://www.aljazeera.net/news/2026/11/28/%D8%B9%D8%A7%D8%AC%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A3%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%AA%D9%8A-%D8%B9%D9%84%D9%89-%D8%A3%D9%86-%D9%8A%D8%B1%D8%A3%D8%B3)
+- **آيزنكوت ونتنياهو يلتقيان الأحد للتفاوض بشأن تشكيل الحكومة بعد مقترح للتناوب على رئاستها**: [Link](https://www.bbc.com/arabic/articles/cwe9krrp88yzo)
+- **الطيبي يسخر من خطة نتنياهو: يلوم العرب ثم يعرض نفسه على آيزنكوت**: [Link](https://aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D9%8A-%D9%8A%D8%B3%D8%AE%D8%B1-%D9%85%D9%86-%D8%AE%D8%B7%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D8%AB%D9%85-%D9%8A%D8%B9%D8%B1%D8%B6-%D9%86%D9%81%D8%B3%D9%87-%D8%B9%D9%84%D9%89-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA/4141678)
+
+
+### إعصار (N/A, Sat, 28 Nov 2026 21:30:00 -0800)
+
+- **إعصار مائي في شاطئ جزائري.. ظاهرة أثارت مخاوف سكان السواحل**: [Link](https://www.alarabiya.net/north-africa/2026/11/28/%D8%A7%D8%B9%D8%B5%D8%A7%D8%B1-%D9%85%D8%A7%D8%A6%D9%8A-%D9%81%D9%8A-%D8%B4%D8%A7%D8%B7%D8%A6-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D8%AB%D8%A7%D8%B1%D8%AA-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%B3%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AD%D9%84)
+- **شاهقة مائية قبالة سواحل عُمان.. ما أسباب هذه الظاهرة؟ | التلفزيون العربي**: [Link](https://www.alaraby.com/news/%D8%B4%D8%A7%D9%87%D9%82%D8%A9-%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B9%D9%85%D8%A7%D9%86-%D9%85%D8%A7-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D9%87%D8%B0%D9%87-%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1%D8%A9)
+- **شاهقة مائية قبالة سواحل الجزائر تثير مخاوف السكان دون تسجيل خسائر**: [Link](https://sahafatak.net/show6163676.html)
+
+
+### volaille (N/A, Sat, 28 Nov 2026 20:50:00 -0800)
+
+- **Le Maroc interdit les importations de volailles du Portugal**: [Link](https://medias24.com/2026/11/28/le-maroc-interdit-les-importations-de-volailles-du-portugal-1796387/)
+- **Le Maroc ferme de nouveau ses frontières aux volailles portugaises**: [Link](https://ledesk.ma/encontinu/le-maroc-ferme-de-nouveau-ses-frontieres-aux-volailles-portugaises/)
+- **Le Maroc ferme son marché aux volailles portugaises après un foyer H5N1 à Tomar**: [Link](https://barlamane.com/fr/le-maroc-ferme-son-marche-aux-volailles-portugaises-apres-un-foyer-h5n1-a-tomar/)
+
+
+### real vs alaves (N/A, Sat, 28 Nov 2026 14:10:00 -0800)
+
+- **LaLiga - Real Madrid v Deportivo Alaves**: [Link](https://www.reutersconnect.com/item/laliga-real-madrid-v-deportivo-alaves/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlMxUVo3TjM)
+- **Licensable picture: Ligue 1 - Le Mans v Lille**: [Link](https://www.reutersconnect.com/item/ligue-1-le-mans-v-lille/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlMxS1dNR1A)
+- **Licensable picture: Serie A - Inter Milan v Genoa**: [Link](https://www.reutersconnect.com/item/serie-a-inter-milan-v-genoa/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlMxTDA2R1Y)
+
+
+### la liga (N/A, Sat, 28 Nov 2026 14:00:00 -0800)
+
+- **Licensable picture: Real Madrid v Deportivo Alaves - La Liga**: [Link](https://www.reutersconnect.com/item/real-madrid-v-deportivo-alaves-la-liga/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwUE45R01Q)
+- **Licensable picture: Christmas lights and market return to Champs-Elysees in Paris**: [Link](https://www.reutersconnect.com/item/christmas-lights-and-market-return-to-champs-elysees-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwUE45SDk0)
+- **Licensable picture: World-first Harry Potter Christmas market opens in Munich**: [Link](https://www.reutersconnect.com/item/world-first-harry-potter-christmas-market-opens-in-munich/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwWVBTRE5J)
+
+
 ### عيد الأضحى 2027 (N/A, Sat, 28 Nov 2026 15:00:00 -0800)
 
 - **رغم توضيح الحكومة.. مهنيو المواشي يطالبون بحسم مآل شعيرة نحر الأضاحي**: [Link](https://www.hespress.com/%D8%B1%D8%BA%D9%85-%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%85%D9%87%D9%86%D9%8A%D9%88-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B4%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-1846989.html)
