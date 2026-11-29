@@ -1,3 +1,73 @@
+### أشرف حكيمي (N/A, Sun, 29 Nov 2026 14:40:00 -0800)
+
+- **أشرف حكيمي كاين فقطر وها علاش**: [Link](https://www.goud.ma/%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%83%D8%A7%D9%8A%D9%86-%D9%81%D9%82%D8%B7%D8%B1-%D9%88%D9%87%D8%A7-%D8%B9%D9%84%D8%A7%D8%B4-1057400/)
+- **أشرف حكيمي يكتسح استطلاعا إفريقيا في الكرة الذهبية**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%8A%D9%83%D8%AA%D8%B3%D8%AD-%D8%A7%D8%B3%D8%AA%D8%B7%D9%84%D8%A7%D8%B9%D8%A7-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9/28392)
+- **"كاف" تكشف تفاصيل "حفل الجوائز"**: [Link](https://www.hespress.com/%D9%83%D8%A7%D9%81-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AD%D9%81%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-1847944.html)
+
+
+### classement real sociedad – fc séville (N/A, Sun, 29 Nov 2026 14:20:00 -0800)
+
+- **Real Sociedad vs Sevilla: Spanish La Liga stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cmrlg0d0l015t)
+- **Real Sociedad vs. Sevilla - Game Highlights**: [Link](https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights)
+- **Real Sociedad Face Sevilla in Key LaLiga Clash at Anoeta**: [Link](https://cwibc.co.id/en/real-sociedad-sevilla-laliga-clash)
+
+
+### pedro sánchez (N/A, Sun, 29 Nov 2026 13:20:00 -0800)
+
+- **Spain election: PM Sánchez concedes election defeat with right-wing parties heading for majority**: [Link](https://www.bbc.com/news/live/ck1ew0l2dj6dt)
+- **Spain swings to the right, pushing out Sanchez - who stood up to Trump**: [Link](https://www.npr.org/2026/11/29/nx-s1-6054932/spain-swings-to-the-right-pushing-out-sanchez-who-stood-up-to-trump)
+- **Spain’s rightwing parties set to win majority as Trump celebrates ‘great news’ of socialist Sánchez’s defeat – Europe live**: [Link](https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates)
+
+
+### كومو ضد يوفنتوس (N/A, Sun, 29 Nov 2026 13:20:00 -0800)
+
+- **الدوري الإيطالي.. كومو يسحق يوفنتوس وروما يستعيد الوصافة ونابولي يتعثر**: [Link](https://www.aljazeera.net/sport/2026/11/30/%D8%B1%D9%88%D9%85%D8%A7-%D9%83%D9%88%D9%85%D9%88-%D9%8A%D9%88%D9%81%D9%86%D8%AA%D9%88%D8%B3-%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A)
+- **ما القنوات الناقلة لمباراة كومو ويوفنتوس في الدوري الإيطالي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%83%D9%88%D9%85%D9%88-%D9%88%D9%8A%D9%88%D9%81%D9%86%D8%AA%D9%88%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt8fb1fafe1498b01e)
+- **فابريغاس: أحترم سباليتي كثيرًا.. وأحب اليوفي وأخشى كاريزمته**: [Link](https://twaslnews1.twaslnews.com/8472448/)
+
+
+### ريال سوسيداد ضد إشبيلية (N/A, Sun, 29 Nov 2026 12:40:00 -0800)
+
+- **إشبيلية يهزم ريال سوسيداد برباعية ويقتحم المربع الذهبي**: [Link](https://www.maspero.eg/sport/2026/11/30/1009861/%D8%A5%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A9-%D9%8A%D9%87%D8%B2%D9%85-%D8%B1%D9%8A%D8%A7%D9%84-%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF-%D8%A8%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D9%8A%D9%82%D8%AA%D8%AD%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A)
+- **توقعات مباراة ريال سوسيداد ضد إشبيلية: يواجه الفريق الضيف صعوبات بسبب نقص اللاعبين.**: [Link](https://www.vietnam.vn/ar/nhan-dinh-real-sociedad-vs-sevilla-doi-khach-dau-dau-vi-thieu-nguoi)
+- **الليغا: اشبيلية يعود من ميدان سوسييداد بانتصار كبير**: [Link](https://twaslnews1.twaslnews.com/8509601/)
+
+
+### como vs juventus (N/A, Sun, 29 Nov 2026 12:30:00 -0800)
+
+- **Holo Muani se hizo expulsar comenzando el duelo**: [Link](https://fdpradio.com/holo-muani-se-hizo-expulsar-comenzando-el-duelo/)
+- **Cesc Fàbregas: sus jóvenes sueñan con City o Juventus**: [Link](https://www.tufutbolero.com/novedades/cesc-fabregas-sus-jovenes-suenan-con-city-o-juventus-c30434)
+- **¡Gol de Tasos Douvikas! Como aprovecha un rebote y aumenta su ventaja ante Juventus**: [Link](https://www.telemundo.com/deportes/serie-a/video/gol-de-tasos-douvikas-como-aprovecha-un-rebote-y-aumenta-su-ventaja-ante-juventus-tmvo13249412)
+
+
+### maroc vs paraguay (N/A, Sun, 29 Nov 2026 11:50:00 -0800)
+
+- **Morocco finishes as runner-up after losing people with short stature’s World Cup Final to Paraguay**: [Link](https://en.hespress.com/150184-morocco-finishes-as-runner-up-after-losing-people-with-short-statures-world-cup-final-to-paraguay.html)
+- **Morocco reaches the semifinals of the World Cup for footballers of short stature**: [Link](https://en.yabiladi.com/articles/details/208879/morocco-reaches-semifinals-world-footballers.html)
+- **Morocco reach Dwarf Football World Cup final after thrashing Bolivia (7-2)**: [Link](https://www.elbotola.com/en/article/2026-11-27-20-40-424.html)
+
+
+### دورتموند ضد ليفركوزن (N/A, Sun, 29 Nov 2026 11:40:00 -0800)
+
+- **مازا يشارك في إسقاط دورتموند.. هدية بايرن ميونخ تتحول إلى كابوس**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7%D8%B2%D8%A7-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A7%D9%95%D8%B3%D9%82%D8%A7%D8%B7-%D8%AF%D9%88%D8%B1%D8%AA%D9%85%D9%88%D9%86%D8%AF--%D9%87%D8%AF%D9%8A%D8%A9-%D8%A8%D8%A7%D9%8A%D8%B1%D9%86-%D9%85%D9%8A%D9%88%D9%86%D8%AE-%D8%AA%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%95%D9%84%D9%89-%D9%83%D8%A7%D8%A8%D9%88%D8%B3/blt24f973df5c673f0c)
+- **ليفركوزن يقلب تأخره إلى فوز على دورتموند ويلحق به الخسارة الأولى**: [Link](https://aa.com.tr/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%84%D9%8A%D9%81%D8%B1%D9%83%D9%88%D8%B2%D9%86-%D9%8A%D9%82%D9%84%D8%A8-%D8%AA%D8%A3%D8%AE%D8%B1%D9%87-%D8%A5%D9%84%D9%89-%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%AF%D9%88%D8%B1%D8%AA%D9%85%D9%88%D9%86%D8%AF-%D9%88%D9%8A%D9%84%D8%AD%D9%82-%D8%A8%D9%87-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/4142380)
+- **الدوري الألماني.. ليفركوزن يقلب الطاولة على بوروسيا ويحرمه من توسيع الفارق مع بايرن**: [Link](https://www.yallakora.com/bundesliga/3036/news/575675/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A-%D9%84%D9%8A%D9%81%D8%B1%D9%83%D9%88%D8%B2%D9%86-%D9%8A%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A8%D9%88%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D9%8A%D8%AD%D8%B1%D9%85%D9%87-%D9%85%D9%86-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D9%82-%D9%85%D8%B9-%D8%A8%D8%A7%D9%8A%D8%B1%D9%86)
+
+
+### انتخابات اسبانيا (N/A, Sun, 29 Nov 2026 11:30:00 -0800)
+
+- **الحزب الشعبي يفوز بالانتخابات الإسبانية .. ويحصد الأغلبية مع "فوكس"**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%8A%D9%81%D9%88%D8%B2-%D8%A8%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7-1848055.html)
+- **"تعبئة تاريخية" و"حتى لا يندم أحد".. مشاهد من انتخابات إسبانيا**: [Link](https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%B9%D8%A8%D8%A6%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%88%D8%AD%D8%AA%D9%89-%D9%84%D8%A7-%D9%8A%D9%86%D8%AF%D9%85-%D8%A3%D8%AD%D8%AF-%D9%85%D8%B4%D8%A7%D9%87%D8%AF)
+- **مزور: مصلحة إسبانيا في تطور المغرب ومصلحتنا في أن تكون إسبانيا أكثر قوة**: [Link](https://ar.telquel.ma/%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%A9-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%84%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%84%D8%A9-%D8%A7%D9%84%D8%A7/)
+
+
+### real sociedad – séville (N/A, Sun, 29 Nov 2026 11:20:00 -0800)
+
+- **Real Sociedad 2-4 Séville FC, La Liga : match terminé**: [Link](https://www.lequipe.fr/Football/match-direct/championnat-d-espagne/2026-2027/real-sociedad-seville-fc-live/693215)
+- **Dani Díaz et Kita rejoignent la Real face au Séville**: [Link](https://www.tufutbolero.com/fr/actualites/dani-diaz-et-kita-rejoignent-la-real-face-au-seville-64c0ec)
+- **Pronostic Real Sociedad - Séville : L'équipe visiteuse sera confrontée à des difficultés en raison d'un manque de joueurs.**: [Link](https://www.vietnam.vn/fr/nhan-dinh-real-sociedad-vs-sevilla-doi-khach-dau-dau-vi-thieu-nguoi)
+
+
 ### سعر (N/A, Sun, 29 Nov 2026 08:20:00 -0800)
 
 - **أسعار الذهب اليوم (29 نوفمبر): في نهاية الأسبوع، حقق المشترون ربحًا قدره 2.5 مليون دونغ فيتنامي لكل تايل.**: [Link](https://www.vietnam.vn/ar/gia-vang-hom-nay-29-11-chot-tuan-nguoi-mua-lai-2-5-trieu-dong-luong)
