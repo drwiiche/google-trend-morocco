@@ -1,3 +1,71 @@
+### منتخب تشيلي تحت 17 سنة لكرة القدم (N/A, Mon, 30 Nov 2026 06:20:00 -0800)
+
+- **المنتخب الوطني لأقل من 17 سنة يستعد للقاء الشيلي في دور سدس عشر نهائي كأس العالم**: [Link](https://frmf.ma/articles/coupe-du-monde-fifa-u17-lequipe-nationale-sentraine-en-prevision-du-match-face-au-chili)
+- **ما القنوات الناقلة لمباراة تشيلي والمغرب في كأس العالم للناشئين تحت 17 عامًا 2026؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%AA%D8%B4%D9%8A%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D9%8A-%D9%83%D8%A7%D9%94%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D9%8A%D9%94%D9%8A%D9%86-%D8%AA%D8%AD%D8%AA-17-%D8%B9%D8%A7%D9%85%D9%8B%D8%A7-2026-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/bltab0211ba888ae500)
+- **"منتخب U17" ينهي التحضير للشيلي**: [Link](https://www.hespress.com/%D9%85%D9%86%D8%AA%D8%AE%D8%A8-u17-%D9%8A%D9%86%D9%87%D9%8A-%D8%A7%D9%84%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D9%84%D9%84%D8%B4%D9%8A%D9%84%D9%8A-1848111.html)
+
+
+### séisme (N/A, Mon, 30 Nov 2026 06:00:00 -0800)
+
+- **Deux violents séismes au large de l’Alaska et levée de l’alerte tsunami**: [Link](https://www.nessma.tv/fr/internationale/actu/deux-violents-seismes-au-large-de-lalaska-et-levee-de-lalerte-tsunami/605368)
+- **Séisme en Alaska : un tremblement de terre de magnitude 7,5 déclenche une alerte au tsunami — les autorités de Honolulu évaluent la menace pour Hawaï**: [Link](https://fr.benzinga.com/latest-news/seisme-en-alaska-un-tremblement-de-terre-de-magnitude-75-declenche-une-alerte-au-tsunami-les-autorites-de-honolulu-evaluent-la-menace-pour-hawai/)
+- **Un séisme de magnitude de 7,5 frappe les îles Aléoutiennes au large de l’Alaska**: [Link](https://sana.sy/fr/international/2344722/)
+
+
+### rima hassan (N/A, Mon, 30 Nov 2026 05:40:00 -0800)
+
+- **Rima Hassan condamnée à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme**: [Link](https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html)
+- **DIRECT. Présidentielle: le site de campagne de Teddy Riner mis en ligne**: [Link](https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html)
+- **L'eurodéputée La France insoumise Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d'inéligibilité**: [Link](https://www.franceinfo.fr/faits-divers/l-eurodeputee-de-la-france-insoumise-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-d-ineligibilite_8306607.html)
+
+
+### rayan cherki (N/A, Mon, 30 Nov 2026 05:00:00 -0800)
+
+- **Why Maresca was proven right to omit Rayan Cherki for Arsenal draw**: [Link](https://www.dailymail.com/sport/football/article-16324605/Why-Enzo-Maresca-proven-right-omit-Rayan-Cherki-Arsenal-draw-high-risk-man-management-straight-Pep-Guardiolas-playbook-writes-JACK-GAUGHAN.html)
+- **A warning shot has been fired at a Manchester City marvel**: [Link](https://sports.yahoo.com/soccer/articles/warning-shot-fired-manchester-city-064500634.html)
+- **RMC: Cherki benched, possibly for post-Champions league comments that angered coach**: [Link](https://www.allfootballapp.com/articles/6143498-rmc-cherki-benched-possibly-post-champions)
+
+
+### mohammed vi (N/A, Mon, 30 Nov 2026 04:50:00 -0800)
+
+- **Le Roi Mohammed VI naturalise un héritier Hermès**: [Link](https://ledesk.ma/enoff/le-roi-mohammed-vi-naturalise-un-heritier-hermes/)
+- **Olaf Guerrand-Hermès, arrière-petit-fils du fondateur de la marque, obtient la nationalité marocaine**: [Link](https://telquel.ma/2026/11/30/olaf-guerrand-hermes-arriere-petit-fils-du-fondateur-de-la-marque-obtient-la-nationalite-marocaine_2020488)
+- **Fès : La Fondation Mohammed VI des Ouléma africains récompense 52 lauréats et rend hommage à cinq personnalités**: [Link](https://mapnews.ma/fr/actualites/social/f%C3%A8s-la-fondation-mohammed-vi-des-oul%C3%A9ma-africains-r%C3%A9compense-52-laur%C3%A9ats-et-rend)
+
+
+### سبتة (N/A, Mon, 30 Nov 2026 04:40:00 -0800)
+
+- **لاعبون يحتفلون بفوز اليمين في إسبانيا.. وإيغليسياس يتعهد بمواجهة الفاشية**: [Link](https://www.aljazeera.net/sport/2026/11/30/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D9%8A%D9%86-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA)
+- **مقترح يروم إبعاد "فوكس" عن الحكومة**: [Link](https://www.hespress.com/%D9%85%D9%82%D8%AA%D8%B1%D8%AD-%D9%8A%D8%B1%D9%88%D9%85-%D8%A5%D8%A8%D8%B9%D8%A7%D8%AF-%D9%81%D9%88%D9%83%D8%B3-%D8%B9%D9%86-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-1848163.html)
+- **"الزلزال الإسباني يطرق أبواب برشلونة".. تحذير من تطورات غير متوقعة في قضية نيجريرا**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%B7%D8%B1%D9%82-%D8%A7%D9%94%D8%A8%D9%88%D8%A7%D8%A8-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9--%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D9%86%D9%8A%D8%AC%D8%B1%D9%8A%D8%B1%D8%A7/bltc20a9680f8c1862a)
+
+
+### ليلى المراكشي (N/A, Mon, 30 Nov 2026 04:40:00 -0800)
+
+
+
+
+### frenkie de jong (N/A, Mon, 30 Nov 2026 03:20:00 -0800)
+
+- **Barcelona dealt fresh injury blow during Deportivo clash**: [Link](https://getfootballnewsspain.com/barcelona-dealt-fresh-injury-blow-during-deportivo-clash/)
+- **A blow at the worst possible time: De Jong leaves Flick facing his toughest decision of the season**: [Link](https://www.goal.com/en/news/a-blow-at-the-worst-possible-time-de-jong-leaves-flick-facing-his-toughest-decision-of-the-season/bltf3d328539232edf7)
+- **Frenkie de Jong injured at Riazor just after Rodri's return**: [Link](https://www.tufutbolero.com/en/news/frenkie-de-jong-injured-at-riazor-just-after-rodri-s-return-9ed6a8)
+
+
+### جوزيه مورينيو (N/A, Mon, 30 Nov 2026 03:00:00 -0800)
+
+- **رغم الكوارث.. مورينيو يرفض استبعاد ثنائي ريال مدريد**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%B1%D8%AB--%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D8%AB%D9%86%D8%A7%D9%8A%D9%94%D9%8A-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF/bltb850198ac6e4b030)
+- **الفخ الذي سقط فيه ريال مدريد بسبب هويسين**: [Link](https://twaslnews1.twaslnews.com/8474918/)
+- **هويسن وكوناتي يفرضان نفسيهما على دفاع ريال مدريد ويبعدان ميليتاو وروديجير**: [Link](https://www.youlyou.com/104642)
+
+
+### élections législatives en espagne (N/A, Mon, 30 Nov 2026 01:30:00 -0800)
+
+- **EN DIRECT, élections en Espagne : après sa défaite, le premier ministre sortant Pedro Sanchez démissionne du poste de secrétaire général de son parti**: [Link](https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-defaite-de-pedro-sanchez-et-la-victoire-des-conservateurs-suivez-les-dernieres-informations-et-reactions_6816331_3210.html)
+- **Donald Trump se réjouit, Marine Le Pen salue un "résultat historique"... Les réactions après la victoire de la droite et de l'extrême droite en Espagne**: [Link](https://www.bfmtv.com/international/europe/espagne/donald-trump-se-rejouit-marine-le-pen-salue-un-resultat-historique-les-reactions-apres-la-victoire-de-la-droite-et-de-l-extreme-droite-en-espagne_AV-202611300154.html)
+- **Espagne: Feijóo et Abascal au pouvoir, quel avenir pour les relations avec le Maroc?**: [Link](https://fr.le360.ma/politique/espagne-feijoo-et-abascal-au-pouvoir-quel-avenir-pour-les-relations-avec-le-maroc_D7LFTP43YNFQPNQXVFQVPE3WIM/)
+
+
 ### alberto núñez feijóo (N/A, Sun, 29 Nov 2026 16:00:00 -0800)
 
 - **Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?**: [Link](https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html)
