@@ -1,3 +1,59 @@
+### alberto núñez feijóo (N/A, Sun, 29 Nov 2026 16:00:00 -0800)
+
+- **Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?**: [Link](https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html)
+- **Spain's conservatives and far right head for power, after eight years of Sánchez**: [Link](https://www.bbc.com/news/articles/cmly52nyq0ldo)
+- **Spain’s far right hasn’t governed since Franco. Immigration fears could change that**: [Link](https://apnews.com/article/far-right-spain-vox-election-migration-cb1d921d60bbcdb5b11ec2056f9050a7)
+
+
+### mike love (N/A, Sun, 29 Nov 2026 15:40:00 -0800)
+
+- **Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**: [Link](https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html)
+- **Carnie Wilson Pays Tribute to Beach Boys’ Mike Love, Her Cousin, Following His Death**: [Link](https://www.hollywoodreporter.com/music/music-news/carnie-wilson-beach-boys-mike-love-tribute-death-1236764642/)
+- **Beach Boys singer and co-founder Mike Love dies in Malibu**: [Link](https://www.nbclosangeles.com/news/local/beach-boys-mike-love-dies/3975957/)
+
+
+### classement olympique lyonnais – as monaco (N/A, Sun, 29 Nov 2026 15:10:00 -0800)
+
+- **Un Monaco ressuscité joue un sale coup à Lyon**: [Link](https://www.eurosport.fr/football/ligue-1/2026-2027/ligue-1-monaco-renait-en-championnat-en-simposant-sur-la-pelouse-dun-lyon-qui-quitte-le-top-5-du-classement_sto23360116/story.shtml)
+- **L’OL écoeure Monaco**: [Link](https://www.footmercato.net/a4722693718303652010-lol-ecoeure-monaco)
+- **« Je considère que c'est un vol » : Matthieu Louis-Jean, directeur sportif de l'OL, en furie après l'arbitrage à la suite du revers face à Monaco - Foot - Ligue 1 - OL**: [Link](https://sports.orange.fr/videos/football/je-considere-que-c-est-un-vol-matthieu-louis-jean-directeur-sportif-de-l-ol-en-furie-apres-l-arbitrage-a-la-suite-du-revers-face-a-monaco-foot-ligue-1-ol-CNT000002u70u9.html)
+
+
+### استئناف (N/A, Sun, 29 Nov 2026 15:00:00 -0800)
+
+- **بعد إدانة الدرهم بالسجن النافذ.. الأغلبية مهددة بفقدان أول مقعد برلماني**: [Link](https://ar.le360.ma/politique/4IXWFVRXQZELFOZ6PPDBRMTGJA/)
+- **الدرهم: المحكمة برأتني من تهمة اختلاس الأموال العامة والأحكام الأخرى تم تكييفها قضائيا**: [Link](https://www.goud.ma/%D8%A7%D9%84%D8%AF%D8%B1%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A8%D8%B1%D8%A3%D8%AA%D9%86%D9%8A-%D9%85%D9%86-%D8%AA%D9%87%D9%85%D8%A9-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D8%B3-%D8%A7-1057154/)
+- **أحكام الإدانة بالسجن النافذ والغرامة.. تضع حسن الدرهم أمام فقدان أهلية الترشح للانتخابات المقبلة**: [Link](https://rue20.com/1049119.html)
+
+
+### manette ps5 black friday (N/A, Sun, 29 Nov 2026 15:00:00 -0800)
+
+- **GTA 6 : sur Vinted, des vendeurs proposent des photos ou des dessins de PS5 à la place de la console**: [Link](https://www.leparisien.fr/high-tech/une-photo-ou-un-dessin-a-la-place-de-la-console-sur-vinted-les-arnaques-a-la-ps5-se-multiplient-depuis-la-sortie-de-gta-vi-24-11-2026-3FTQN3M2WNB7VGGZTTGYF4WWRQ.php)
+- **VÉRIF' - "Vous achetez uniquement une photographie de la PS5" : cette annonce virale est-elle attaquable en tant qu'arnaque**: [Link](https://www.tf1info.fr/conso/verif-vous-achetez-uniquement-une-photographie-de-la-ps5-cette-annonce-virale-est-elle-attaquable-en-tant-qu-arnaque-2477895.html)
+- **Quand tout le monde l'augmente, Amazon affiche encore la Playstation 5 à un prix qui met tout le monde d'accord**: [Link](https://www.bfmtv.com/tech/bons-plans/quand-tout-le-monde-l-augmente-amazon-affiche-encore-la-playstation-5-a-un-prix-qui-met-tout-le-monde-d-accord_AB-202611280046.html)
+
+
+### عنبر الموت (N/A, Sun, 29 Nov 2026 14:50:00 -0800)
+
+- **"عنبر الموت" يشعل أزمة في مصر.. نقابة التمريض تلاحق مسلسل منة شلبي**: [Link](https://www.aljazeera.net/arts/2026/11/28/%D8%B9%D9%86%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D9%8A%D8%B4%D8%B9%D9%84-%D8%A3%D8%B2%D9%85%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%86%D9%82%D8%A7%D8%A8%D8%A9)
+- **ممرضة أعاد مسلسل مصري قضيتها إلى الواجهة.. من هي عايدة نور الدين؟ | التلفزيون العربي**: [Link](https://www.alaraby.com/news/%D9%85%D9%85%D8%B1%D8%B6%D8%A9-%D8%A3%D8%B9%D8%A7%D8%AF-%D9%85%D8%B3%D9%84%D8%B3%D9%84-%D9%85%D8%B5%D8%B1%D9%8A-%D9%82%D8%B6%D9%8A%D8%AA%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D9%86-%D9%87%D9%8A-%D8%B9%D8%A7%D9%8A%D8%AF%D8%A9-%D9%86%D9%88%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D9%86)
+- **عايدة نور الدين لم تكن متزوجة.. محاميها يكشف اختلافات صادمة بين الحقيقة و«عنبر الموت»**: [Link](https://www.almasryalyoum.com/news/details/4424077)
+
+
+### porto – sporting (N/A, Sun, 29 Nov 2026 13:50:00 -0800)
+
+- **MUITO FOGO DO DRAGÃO PARA LEÃO MANSINHO (VÍDEO)**: [Link](https://24horas.pt/noticia/muito-fogo-do-dragao-para-leao-mansinho-video)
+- **FC Porto vence clássico com o Sporting e segue imparável no topo**: [Link](https://www.correiodamanhacanada.com/fc-porto-vence-classico-com-o-sporting-e-segue-imparavel-no-topo/)
+- **Farioli: "Luta a dois? A Liga continuará com 18 equipas até ao fim"**: [Link](https://cnnportugal.iol.pt/fc-porto/farioli/farioli-luta-a-dois-a-liga-continuara-com-18-equipas-ate-ao-fim)
+
+
+### match maroc paraguay (N/A, Sun, 29 Nov 2026 13:40:00 -0800)
+
+- **EN DIRECT sur radiomars.ma : Mondial de football pour personnes de petite taille, les Lions de l'Atlas à 90 minutes du titre**: [Link](https://radiomars.ma/fr/?p=8672)
+- **Mondial personnes de petite taille : le Maroc est vice-champion du monde**: [Link](https://fr.hespress.com/498508-mondial-personnes-de-petite-taille-le-maroc-est-vice-champion-du-monde.html)
+- **Diapo. La sélection marocaine de football pour personnes de petite taille**: [Link](https://sport.le360.ma/internal-gallery/diapo-la-selection-marocaine-de-football-pour-personnes-de-petite-taille_ECUOTAYMGRA4XAPBEMHHYZYEJA/)
+
+
 ### أشرف حكيمي (N/A, Sun, 29 Nov 2026 14:40:00 -0800)
 
 - **أشرف حكيمي كاين فقطر وها علاش**: [Link](https://www.goud.ma/%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%83%D8%A7%D9%8A%D9%86-%D9%81%D9%82%D8%B7%D8%B1-%D9%88%D9%87%D8%A7-%D8%B9%D9%84%D8%A7%D8%B4-1057400/)
