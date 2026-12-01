@@ -1,3 +1,73 @@
+### warren buffett (N/A, Tue, 1 Dec 2026 15:20:00 -0800)
+
+- **Warren Buffett Dead at 96**: [Link](https://www.tmz.com/2026/12/01/warren-buffett-dead/)
+- **Warren Buffett, billionaire philanthropist behind Berkshire Hathaway, has died**: [Link](https://www.bostonglobe.com/2026/12/01/business/warren-buffett-obit/)
+- **Warren Buffett, legendary investor, dies at 96**: [Link](https://www.cnn.com/2026/12/01/business/video/warren-buffett-obit-legendary-investor-digvid)
+
+
+### مالية (N/A, Tue, 1 Dec 2026 15:00:00 -0800)
+
+- **لقجع يوافق على خفض ضريبة المشروبات الكحولية ورفع "رسوم الهواتف"**: [Link](https://www.hespress.com/%D9%84%D9%82%D8%AC%D8%B9-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%AE%D9%81%D8%B6-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%83-1849086.html)
+- **مالية 2027.. فريق"الباطرونا" يقترح استثناء شركات المحروقات من ضريبة 40 في المائة**: [Link](https://ar.telquel.ma/%D9%85%D8%A7%D9%84%D9%8A%D8%A9-2027-%D9%81%D8%B1%D9%8A%D9%82%D8%A7%D9%84%D8%A8%D8%A7%D8%B7%D8%B1%D9%88%D9%86%D8%A7-%D9%8A%D9%82%D8%AA%D8%B1%D8%AD-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A1/)
+- **الحكومة تلحق شركات الإسمنت بالمحروقات وتفرض على أرباحهما ضريبة بـ40 في المائة**: [Link](https://al3omk.com/1216055.html)
+
+
+### المجلس الأعلى للسلطة القضائية (N/A, Tue, 1 Dec 2026 14:20:00 -0800)
+
+- **المجلس الأعلى للسلطة القضائية يحذر القضاة من الاعتماد على الذكاء الاصطناعي – اليوم 24**: [Link](https://alyaoum24.com/2061340.html)
+- **المجلس الأعلى للسلطة القضائية يُؤطر الذكاء الاصطناعي في إصدار الأحكام**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9-%D9%8A%D9%8F%D8%A4%D8%B7%D8%B1-%D8%A7-1848426.html)
+- **عبد النباوي يحذر القضاة من مخاطر الاعتماد المفرط على الذكاء الاصطناعي**: [Link](https://ar.lesiteinfo.com/maroc/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D9%88%D9%8A-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A9-%D9%85%D9%86-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA-1036299.html)
+
+
+### reine camilla (N/A, Tue, 1 Dec 2026 13:00:00 -0800)
+
+- **Vidéo. Royal Mint frappe une première pièce commémorative de 5 £ au portrait de la reine Camilla**: [Link](https://fr.euronews.com/video/2026/12/01/royal-mint-frappe-une-premiere-piece-commemorative-de-5-au-portrait-de-la-reine-camilla)
+- **La reine Camilla se voit (déjà) offrir deux cadeaux prestigieux pour ses 80 ans**: [Link](https://www.pointdevue.fr/royal/royaume-uni/la-reine-camilla-se-voit-deja-offrir-deux-cadeaux-prestigieux-pour-ses-80-ans)
+- **Le roi Charles choisit un cadeau exceptionnel pour le 80e anniversaire de Camilla**: [Link](https://www.vanityfair.fr/article/lexceptionnel-cadeau-du-roi-charles-pour-le-80e-anniversaire-de-camilla)
+
+
+### extremadura vs betis (N/A, Tue, 1 Dec 2026 12:20:00 -0800)
+
+- **El Betis renace a tiempo**: [Link](https://as.com/futbol/copa_del_rey/el-betis-renace-a-tiempo-f202612-n/)
+- **Pellegrini reivindica a todo el plantel tras los diez cambios en Almendralejo**: [Link](https://www.mundodeportivo.com/futbol/20261201/1004258115/pellegrini-reivindica-plantel-diez-cambios-almendralejo.html)
+- **Pellegrini: "Nos tomamos la Copa igual que la Champions"**: [Link](https://www.diariodesevilla.es/realbetis/pellegrini-tomamos-copa-igual-champions_0_2008634023.html)
+
+
+### cartagena – elche (N/A, Tue, 1 Dec 2026 12:10:00 -0800)
+
+- **Cartagena - Elche: resumen, resultado y goles**: [Link](https://www.marca.com/futbol/copa-del-rey/cartagena-elche/2026/12/01/01_0105_20261201_3554_954-directo.html)
+- **Remontada para la historia del cartagenerismo: el Efesé levanta un 0-3 y pasa en la prórroga ante un Primera**: [Link](https://murciaplaza.com/murciaplaza/deportes-murcia/una-remontada-para-la-historia-del-cartagenerismo-el-efese-levanta-un-0-3-y-pasa-en-la-prorroga-ante-un-primera)
+- **Gil Manzano echa al Elche CF de la Copa del Rey con un arbitraje escandaloso**: [Link](https://www.superdeporte.es/elche-cf/2026/12/02/gil-manzano-echa-elche-cf-137077608.html)
+
+
+### inter – genoa (N/A, Tue, 1 Dec 2026 11:30:00 -0800)
+
+- **Segna Pavard, Provedel fa l'eroe e para il rigore a Messias al 94'. Inter ai quarti, Genoa a casa**: [Link](https://www.gazzetta.it/Calcio/Serie-A/Inter/01-12-2026/inter-genoa-live-risultato-e-gol-in-diretta-coppa-italia.shtml)
+- **De Rossi e la scuola Gasperini: "Cerco di rubare la sua mentalità, meglio..."**: [Link](https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/01-152977787/de_rossi_e_la_scuola_gasperini_cerco_di_rubare_la_sua_mentalit_meglio_)
+- **Coppa Italia: De Rossi 'l'errore di Messias fa male, ma é parte del gioco'**: [Link](https://www.ansa.it/sito/notizie/sport/calcio/2026/12/01/coppa-italia-de-rossi-lerrore-di-messias-fa-male-ma-e-parte-del-gioco_c57eaee9-ac80-468c-a2ea-01f94fcf23f4.html)
+
+
+### البايرن ضد هرتا برلين (N/A, Tue, 1 Dec 2026 11:10:00 -0800)
+
+- **فيديو: ضربة في الوجه.. حارس بايرن ميونخ يغادر مباراة هيرتا برلين مصابًا | كووورة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%AC%D9%87--%D8%AD%D8%A7%D8%B1%D8%B3-%D8%A8%D8%A7%D9%8A%D8%B1%D9%86-%D9%85%D9%8A%D9%88%D9%86%D8%AE-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%87%D9%8A%D8%B1%D8%AA%D8%A7-%D8%A8%D8%B1%D9%84%D9%8A%D9%86-%D9%85%D8%B5%D8%A7%D8%A8%D9%8B%D8%A7/blt9074c2ac63445067)
+- **مباشر الآن.. مباراة بايرن ميونخ ضد هيرتا برلين في دور الـ16 من كأس ألمانيا لحظة بلحظة**: [Link](https://www.almasryalyoum.com/news/details/4426112)
+- **طموح مصري في برلين.. موهبة جديدة تكشف نفسها**: [Link](https://twaslnews1.twaslnews.com/8614525/)
+
+
+### bayern – hertha bsc (N/A, Tue, 1 Dec 2026 11:00:00 -0800)
+
+- **FC Bayern: Zwei Stars verletzt bei Sieg im Pokal gegen Hertha**: [Link](https://www.bild.de/sport/fussball/fc-bayern-zwei-stars-verletzt-bei-sieg-im-pokal-gegen-hertha-6b0f082839eb86163fa3248c)
+- **„Wir sind nie zurückgewichen“**: [Link](https://www.herthabsc.com/de/nachrichten/2026/12/stimmen-fcbbsc-pokal-2627)
+- **«Gezeigt, wer der FC Bayern ist» - Münchner im Viertelfinale**: [Link](https://www.derpatriot.de/detail/olise-und-pavlovic-fuehren-bayern-ins-viertelfinale.html)
+
+
+### huesca – girona (N/A, Tue, 1 Dec 2026 10:50:00 -0800)
+
+- **Albert Rudé: "Este es el Huesca que yo quiero ver"**: [Link](https://www.aragonplay.es/aragondeporte/futbol/sd-huesca/albert-rude-huesca-quiero-ver.html)
+- **Ver Copa del Rey Mapfre (26/27): Extremadura - Betis (2026)**: [Link](https://www.movistarplus.es/deportes/futbol-espanol/copa-del-rey-mapfre-26-27/extremadura-betis/ficha?tipo=E&id=4467998)
+- **Quique Álvarez: "Los primeros veinte minutos en Elda me dejaron frío"**: [Link](https://www.mundodeportivo.com/futbol/girona-fc/20261130/1004257559/quique-alvarez-primeros-veinte-minutos-elda-me-dejaron-frio.html)
+
+
 ### عنبر الموت (N/A, Mon, 30 Nov 2026 15:00:00 -0800)
 
 - **"عنبر الموت" يشعل أزمة في مصر.. نقابة التمريض تلاحق مسلسل منة شلبي**: [Link](https://www.aljazeera.net/arts/2026/11/28/%D8%B9%D9%86%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D9%8A%D8%B4%D8%B9%D9%84-%D8%A3%D8%B2%D9%85%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%86%D9%82%D8%A7%D8%A8%D8%A9)
