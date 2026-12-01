@@ -1,3 +1,73 @@
+### عنبر الموت (N/A, Mon, 30 Nov 2026 15:00:00 -0800)
+
+- **"عنبر الموت" يشعل أزمة في مصر.. نقابة التمريض تلاحق مسلسل منة شلبي**: [Link](https://www.aljazeera.net/arts/2026/11/28/%D8%B9%D9%86%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D9%8A%D8%B4%D8%B9%D9%84-%D8%A3%D8%B2%D9%85%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%86%D9%82%D8%A7%D8%A8%D8%A9)
+- **من حكم الإعدام إلى السجن عشر سنوات… ما الذي أعاد قضية «ممرضة الإسكندرية» إلى الواجهة؟**: [Link](https://coulissemag.com/%D9%85%D9%86-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%B9%D8%B4%D8%B1-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D8%A7/)
+- **أسرار جديدة عن حياة «ممرضة الإسكندرية» التي نجت من الإعدام**: [Link](https://www.emaratalyoum.com/life/four-sides/XRJVTL5YOVCXRPU7CVSVUAWBOI/)
+
+
+### عطلة (N/A, Mon, 30 Nov 2026 14:30:00 -0800)
+
+- **عطلة مدرسية في انتظار التلاميذ والأطر التربوية**: [Link](https://ar.lesiteinfo.com/maroc/%D8%B9%D8%B7%D9%84%D8%A9-%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D9%85%D9%8A%D8%B0-%D9%88%D8%A7%D9%84%D8%A3%D8%B7%D8%B1-4-1035885.html)
+- **هذا موعد العطلة البينية الثانية بالمؤسسات التعليمية**: [Link](https://barlamane.com/%D9%87%D8%B0%D8%A7-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D8%B7%D9%84%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%A4/)
+- **ارتباك في تدبير الأسبوع الدراسي الأخير قبل العطلة البينية يدفع نقابة تعليمية إلى مراسلة بنعبد الله**: [Link](https://www.akhbarona.com/education/436700.html)
+
+
+### chess (N/A, Mon, 30 Nov 2026 13:30:00 -0800)
+
+- **FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead**: [Link](https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6)
+- **Sindarov puts world chess title match in chokehold with second win over Gukesh**: [Link](https://www.theguardian.com/sport/2026/nov/30/world-chess-championship-game-6-gukesh-sindarov-win)
+- **Daniel King analyses Sindarov's second consecutive win in Geneva**: [Link](https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6)
+
+
+### benfica – famalicão (N/A, Mon, 30 Nov 2026 12:50:00 -0800)
+
+- **Marco Silva: «Voltámos a ser aquilo que temos de ser»**: [Link](https://diadejogo.pt/noticias/marco-silva-voltamos-a-ser-aquilo-que-temos-de-ser-2026-11-30)
+- **2h Futebol: O Benfica goleou o Famalicão na Luz por 4-0**: [Link](https://www.rtp.pt/noticias/noticiario-antena1/2h-futebol-o-benfica-goleou-o-famalicao-na-luz-por-4-0_a1_1782653)
+- **Restauração da essência**: [Link](https://sapo.pt/artigo/restauracao-da-essencia-6b0df39651c078463fa223f2)
+
+
+### منى زكي (N/A, Mon, 30 Nov 2026 12:40:00 -0800)
+
+- **منى زكي تنشر صورة نادرة من طفولتها: قالوا عني وحشة وحولة**: [Link](https://www.alarabiya.net/culture-and-art/2026/11/30/%D9%85%D9%86%D9%89-%D8%B2%D9%83%D9%8A-%D8%AA%D9%86%D8%B4%D8%B1-%D8%B5%D9%88%D8%B1%D8%A9-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D9%86-%D8%B7%D9%81%D9%88%D9%84%D8%AA%D9%87%D8%A7-%D9%82%D8%A7%D9%84%D9%88%D8%A7-%D8%B9%D9%86%D9%8A-%D9%88%D8%AD%D8%B4%D8%A9-%D9%88%D8%AD%D9%88%D9%84%D8%A9)
+- **منى زكي تشارك في تحدي أحمد حلمي وتروي قصتها مع التنمر**: [Link](https://www.alquds.co.uk/%D9%85%D9%86%D9%89-%D8%B2%D9%83%D9%8A-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%AA%D8%AD%D8%AF%D9%8A-%D8%A3%D8%AD%D9%85%D8%AF-%D8%AD%D9%84%D9%85%D9%8A-%D9%88%D8%AA%D8%B1%D9%88%D9%8A-%D9%82%D8%B5/)
+- **أكرم حسني يكشف الكلمة التي أزعجته في طفولته.. ماذا كان يلقبه أصدقاؤه؟**: [Link](https://twaslnews1.twaslnews.com/8501696/)
+
+
+### إسبانيول ضد خيتافي (N/A, Mon, 30 Nov 2026 12:20:00 -0800)
+
+- **التعادل السلبي يحسم لقاء إسبانيول وخيتافي في الدوري الإسباني لكرة القدم**: [Link](https://twaslnews1.twaslnews.com/8575871/)
+- **الليغا: خيتافي يخرج من منطقة الهبوط بفارق نقطة عقب التعادل امام اسبانيول**: [Link](https://elsport.com/news/show/849925/%D8%A7%D9%84%D9%84%D9%8A%D8%BA%D8%A7-%D8%AE%D9%8A%D8%AA%D8%A7%D9%81%D9%8A-%D9%8A%D8%AE%D8%B1%D8%AC-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D9%87%D8%A8%D9%88%D8%B7-%D8%A8%D9%81%D8%A7%D8%B1%D9%82-%D9%86%D9%82%D8%B7%D8%A9-%D8%B9%D9%82%D8%A8-%D8%A7%D9%84%D8%AA)
+- **بور دالاس يرفع شعار المسؤولية لإنقاذ خيتافي: هدفنا قلب الوضع واستعادة الانتصارات**: [Link](https://www.rosaelyoussef.com/1456466)
+
+
+### اتحاد طنجة ضد حسنية أكادير (N/A, Mon, 30 Nov 2026 12:10:00 -0800)
+
+- **اتحاد طنجة يخطف الفوز على الحسنية**: [Link](https://www.hespress.com/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B7%D9%86%D8%AC%D8%A9-%D9%8A%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D8%B3%D9%86%D9%8A%D8%A9-1848637.html)
+- **اتحاد طنجة في مواجهة حسنية أكادير لمواصلة الزحف نحو المقدمة**: [Link](https://radiomars.ma/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B7%D9%86%D8%AC%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AD%D8%B3%D9%86%D9%8A%D8%A9-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D9%84%D9%85%D9%88%D8%A7/)
+- **البطولة: اتحاد طنجة يحقق انتصارا ثمينا على حسنية أكادير في الرمق الأخير من المباراة – اليوم 24**: [Link](https://alyaoum24.com/2061357.html)
+
+
+### cagliari – ac milan (N/A, Mon, 30 Nov 2026 11:40:00 -0800)
+
+- **Cagliari 0-1 Milan (Nov 30, 2026) Game Analysis**: [Link](https://www.espn.com/soccer/report/_/gameId/401875019)
+- **Cagliari vs AC Milan: Italian Serie A stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cx1l0j619815t)
+- **Goalkeeping error helps AC Milan beat Cagliari and Atalanta edges Lecce**: [Link](https://www.foxsports.com/articles/soccer/goalkeeping-error-helps-ac-milan-beat-cagliari-and-atalanta-edges-lecce)
+
+
+### espanyol – getafe (N/A, Mon, 30 Nov 2026 11:20:00 -0800)
+
+- **La defensa del Getafe anula la voluntad ofensiva del Espanyol**: [Link](https://elpais.com/deportes/futbol/2026-11-30/la-defensa-del-getafe-anula-la-voluntad-ofensiva-del-espanyol.html)
+- **Un punto… de inflexión**: [Link](https://www.marca.com/futbol/getafe/2026/12/01/punto-inflexion.html)
+- **El Getafe amortigua el efecto Sarabia**: [Link](https://www.lavanguardia.com/deportes/20261130/11697497/getafe-amortigua-efecto-sarabia.html)
+
+
+### beşiktaş – galatasaray (N/A, Mon, 30 Nov 2026 10:00:00 -0800)
+
+- **Derbide kart görenler: Beşiktaş ve Galatasaray'da cezalı var mı?**: [Link](https://www.habercitv.com.tr/derbide-kart-gorenler-besiktas-ve-galatasarayda-cezali-var-mi)
+- **6.5 ay sonra Dolmabahçe’de**: [Link](https://www.sabah.com.tr/spor/besiktas/65-ay-sonra-dolmabahcede-7712875)
+- **Şampiyonluğu zora soktu!**: [Link](https://www.ahaber.com.tr/yazarlar/omer-urundul/2026/12/01/sampiyonlugu-zora-soktu)
+
+
 ### منتخب تشيلي تحت 17 سنة لكرة القدم (N/A, Mon, 30 Nov 2026 06:20:00 -0800)
 
 - **المنتخب الوطني لأقل من 17 سنة يستعد للقاء الشيلي في دور سدس عشر نهائي كأس العالم**: [Link](https://frmf.ma/articles/coupe-du-monde-fifa-u17-lequipe-nationale-sentraine-en-prevision-du-match-face-au-chili)
