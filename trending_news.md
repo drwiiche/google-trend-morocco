@@ -1,3 +1,72 @@
+### portugalete – deportivo (N/A, Wed, 2 Dec 2026 10:20:00 -0800)
+
+- **2-1 | Portugalete - Deportivo, en directo hoy: partido de la Copa del Rey en vivo | Gol de Noubi en propia puerta**: [Link](https://www.laopinioncoruna.es/deportivo/2026/12/02/portugalete-deportivo-directo-hoy-partido-137107978.html)
+- **O Percebeiro vuelve a salir de faena**: [Link](https://www.lavozdegalicia.es/noticia/torremarathon/2026/12/02/percebeiro-vuelve-salir-faena/0003_202612G2P38993.htm)
+- **Egoitz Bilbao: «No hay que temer a nadie, nosotros también tenemos buenos jugadores»**: [Link](https://www.elcorreo.com/deportes/futbol/copa-del-rey/egoitz-bilbao-temer-buenos-jugadores-20261201173350-nt.html)
+
+
+### بث مباشر (N/A, Wed, 2 Dec 2026 10:20:00 -0800)
+
+- **مباشر حفل جوائز الاتحاد الأفريقي لكرة القدم 2026.. لحظة بلحظة**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/2/%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1)
+- **بث مباشر: شاهد حفل جوائز الأفضل في إفريقيا 2026**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%B4%D8%A7%D9%87%D8%AF-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D8%A7%D9%94%D9%81%D8%B6%D9%84-%D9%81%D9%8A-%D8%A7%D9%95%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-2026/blt42a8857fd9ee7e0f)
+- **بونو يختار الهلال على حساب حفل "كاف"**: [Link](https://www.hespress.com/%D8%A8%D9%88%D9%86%D9%88-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%AD%D9%81%D9%84-%D9%83%D8%A7%D9%81-1849523.html)
+
+
+### kora (N/A, Wed, 2 Dec 2026 10:10:00 -0800)
+
+- **Kora Puckett Announces Debut Album 'That High Lonesome Sound': Hear “What Do I Need”**: [Link](https://stereogum.com/2524156/kora-puckett-announces-debut-album-that-high-lonesome-sound-hear-what-do-i-need/music)
+- **Kora Puckett, Narrow Head Guitarist, to Release Debut Album THAT HIGH LONESOME SOUND**: [Link](https://www.broadwayworld.com/bwwmusic/article/Kora-Puckett-Narrow-Head-Guitarist-to-Release-Debut-Album-THAT-HIGH-LONESOME-SOUND-20261201)
+
+
+### جود بيلينغهام (N/A, Wed, 2 Dec 2026 10:10:00 -0800)
+
+- **رسميا.. لجنة الاستئناف تحسم مصير بيلينجهام من لقاء سوسيداد**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%B3%D9%85%D9%8A%D8%A7--%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%94%D9%86%D8%A7%D9%81-%D8%AA%D8%AD%D8%B3%D9%85-%D9%85%D8%B5%D9%8A%D8%B1-%D8%A8%D9%8A%D9%84%D9%8A%D9%86%D8%AC%D9%87%D8%A7%D9%85-%D9%85%D9%86-%D9%84%D9%82%D8%A7%D8%A1-%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF/blt93dcb534c274f36c)
+- **بعد اتهامه بالتمثيل أمام ألافيس.. تطورات جديدة في قضية بيلينغهام**: [Link](https://www.aljazeera.net/sport/2026/12/2/%D8%A8%D8%B9%D8%AF-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D9%87-%D8%A8%D8%A7%D9%84%D8%AA%D9%85%D8%AB%D9%8A%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%A3%D9%84%D8%A7%D9%81%D9%8A%D8%B3)
+- **مورينيو: والد بيلنغهام شاهد اللقطة أكثر من الحكم**: [Link](https://www.alaraby.co.uk/sport/%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%88%D8%A7%D9%84%D8%AF-%D8%A8%D9%8A%D9%84%D9%86%D8%BA%D9%87%D8%A7%D9%85-%D8%B4%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D9%84%D9%82%D8%B7%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%83%D9%85)
+
+
+### bourse (N/A, Wed, 2 Dec 2026 09:50:00 -0800)
+
+- **Bourse de Casablanca. Le MASI clôture en baisse de 0,56% ce 2 décembre**: [Link](https://medias24.com/2026/12/02/bourse-de-casablanca-le-masi-cloture-en-baisse-de-056-ce-2-decembre-1797978/)
+- **Ouverture: la Bourse de Casablanca entame ses échanges en hausse ce mardi**: [Link](https://www.lesiteinfo.com/economie/687991-ouverture-la-bourse-de-casablanca-entame-ses-echanges-en-hausse-ce-mardi.html)
+- **Chronique Hebdo. La sursouscription ne fait pas le cours**: [Link](https://boursenews.ma/article/marches/bourse-casablanca-ipo-sursouscription-jet-energy-laprophan)
+
+
+### barca vs atletico madrid (N/A, Wed, 2 Dec 2026 09:30:00 -0800)
+
+- **Barcelona - Atlético de Madrid, en directo: última hora de LaLiga EA Sports, hoy en vivo**: [Link](https://as.com/futbol/primera/barcelona-atletico-de-madrid-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202612-d/)
+- **Una novedad para recibir al Atlético**: [Link](https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258331/novedad-recibir-atletico.html)
+- **De Jong es baja y entra Alejandro Balde en la lista de Flick para recibir al Atlético de Madrid**: [Link](https://www.marca.com/futbol/barcelona/2026/12/02/jong-baja-entra-alejandro-balde-lista-flick-recibir-atletico-madrid.html)
+
+
+### ريال سوسيداد ضد الريال (N/A, Wed, 2 Dec 2026 09:20:00 -0800)
+
+- **مورينيو يختار بديل بيلينجهام أمام سوسيداد.. وعودة ثنائية فينيسيوس وديوماندي**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A8%D8%AF%D9%8A%D9%84-%D8%A8%D9%8A%D9%84%D9%8A%D9%86%D8%AC%D9%87%D8%A7%D9%85-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF--%D9%88%D8%B9%D9%88%D8%AF%D8%A9-%D8%AB%D9%86%D8%A7%D9%8A%D9%94%D9%8A%D8%A9-%D9%81%D9%8A%D9%86%D9%8A%D8%B3%D9%8A%D9%88%D8%B3-%D9%88%D8%AF%D9%8A%D9%88%D9%85%D8%A7%D9%86%D8%AF%D9%8A/bltb5e7515970f3e134)
+- **تقارير ترجح غياب بيلينغهام وكوناتي عن مواجهة ريال مدريد وريال سوسيداد**: [Link](https://www.elbotola.com/article/2026-12-01-22-44-947.html)
+- **مباشر.. مباراة ريال مدريد ضد ريال سوسيداد في الدوري الإسباني.. لحظة بلحظة**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/2/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%B1%D9%8A%D8%A7%D9%84-2)
+
+
+### real sociedad – real madrid (N/A, Wed, 2 Dec 2026 09:10:00 -0800)
+
+- **Real Sociedad - Real Madrid, en directo: última hora de LaLiga EA Sports**: [Link](https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/)
+- **El presidente, con el equipo en San Sebastián**: [Link](https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-presidente-con-el-equipo-en-san-sebastian-02-12-2026)
+- **Mbappé aterroriza a la Real Sociedad antes del duelo en Anoeta**: [Link](https://es-us.noticias.yahoo.com/deportes/mbapp%C3%A9-aterroriza-real-sociedad-duelo-140855203.html)
+
+
+### dani carvajal (N/A, Wed, 2 Dec 2026 08:50:00 -0800)
+
+- **Bordalás recupera a Boselli y sigue sin poder contar con Carvajal**: [Link](https://www.marca.com/futbol/getafe/2026/11/29/bordalas-recupera-boselli-sigue-contar-carvajal.html)
+- **Bordalás confirma una nueva lesión de Dani Carvajal**: [Link](https://www.jornadaperfecta.com/blog/nueva-lesion-dani-carvajal/)
+- **Carvajal sufrió una recaída y retrasa su recuperación del sóleo**: [Link](https://www.futbolfantasy.com/laliga/noticias/156113-carvajal-sufrio-una-recaida-y-retrasa-su-recuperacion-del-soleo)
+
+
+### achraf hakimi (N/A, Wed, 2 Dec 2026 08:40:00 -0800)
+
+- **Hakimi conquista 53 de los 60 votos de un sondeo sobre el Balón de Oro africano**: [Link](https://es.rue20.com/2026/12/02/hakimi-conquista-53-de-los-60-votos-de-un-sondeo-sobre-el-balon-de-oro-africano/)
+- **Idah (ex-portero nigeriano): «Hakimi es el mejor de África y merece ganar el premio de la CAF»**: [Link](https://www.elbotola.com/es/article/2026-11-30-22-05-569.html)
+- **Marruecos busca protagonismo en los premios de la CAF 2026 en Lagos**: [Link](https://marruecom.com/2026/12/01/marruecos-busca-protagonismo-en-los-premios-de-la-caf-2026-en-lagos/)
+
+
 ### warren buffett (N/A, Tue, 1 Dec 2026 15:20:00 -0800)
 
 - **Warren Buffett Dead at 96**: [Link](https://www.tmz.com/2026/12/01/warren-buffett-dead/)
