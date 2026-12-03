@@ -1,3 +1,72 @@
+### juventus – sassuolo (N/A, Thu, 3 Dec 2026 11:30:00 -0800)
+
+- **Coppa Italia | Juventus-Sassuolo | Le formazioni ufficiali**: [Link](https://www.juventus.com/it/news/articoli/coppa-italia-juventus-sassuolo-le-formazioni-ufficiali)
+- **Coppa Italia Frecciarossa | Juventus-Sassuolo: il match center live**: [Link](https://www.sassuolocalcio.it/prima-squadra/coppa-italia-frecciarossa-juventus-sassuolo-il-match-center-live/)
+- **LIVE Alle 21 Juve-Sassuolo: Spalletti conferma Kolo Muani, D'Aversa con Bowie e Dominguez**: [Link](https://www.gazzetta.it/Calcio/Serie-A/Juventus/03-12-2026/juve-sassuolo-live-risultato-e-gol-in-diretta-coppa-italia.shtml)
+
+
+### tottenham – fulham (N/A, Thu, 3 Dec 2026 11:20:00 -0800)
+
+- **Confirmed line-ups: Spurs vs Fulham**: [Link](https://www.tottenhamhotspur.com/news/1269980/confirmed-line-ups-spurs-vs-fulham-premier-league-december-2026)
+- **As Well As Williams-Barnett: De Zerbi Must Unleash 'Special' Tottenham Star He Benched**: [Link](https://www.givemesport.com/tottenham-de-zerbi-must-unleash-williams-barnett-fernandes-fulham/)
+- **Udogie starts for Tottenham against Arbeloa's Fulham**: [Link](https://www.tufutbolero.com/en/news/udogie-starts-for-tottenham-against-arbeloa-s-fulham-bcc21d)
+
+
+### لعب (N/A, Thu, 3 Dec 2026 11:20:00 -0800)
+
+- **لعبة The Witcher IV ستتواجد بحفل الجوائز The Game Awards 2026**: [Link](https://www.true-gaming.net/home/645044/%D9%84%D8%B9%D8%A8%D8%A9-the-witcher-iv-%D8%B3%D8%AA%D8%AA%D9%88%D8%A7%D8%AC%D8%AF-%D8%A8%D8%AD%D9%81%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-the-game-awards-2026/)
+- **ظهرت «سيري» في الإعلان التشويقي لـ«The Game Awards»، والمعجبون يترقبون إصدار «The Witcher 4»**: [Link](https://ua.news/ar/world/tsiri-ziavilasia-v-tizeri-the-game-awards-fanati-chekaiut-na-vidmaka-4)
+- **Xbox Game Pass: قائمة الألعاب لشهر ديسمبر 2025 المشمولة في الاشتراك**: [Link](https://www.sortiraparis.com/ar/altarfihi/alalab/articles/281796-aladafat-aljdydt-aly-game-pass-fy-dysmbr-2026-ly-xbox-walkmbywtr-walshabt)
+
+
+### عبد الرزاق حمد الله (N/A, Thu, 3 Dec 2026 10:40:00 -0800)
+
+- **اعتلى عرش السومة.. عبدالرزاق حمدالله الهداف التاريخي لدوري روشن**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%B9%D8%AA%D9%84%D9%89-%D8%B9%D8%B1%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D9%85%D8%A9--%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%B2%D8%A7%D9%82-%D8%AD%D9%85%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt70fbd165b54d2e8f)
+- **المغربي حمد الله يعادل رقم السومة التاريخي في صدارة هدافي الدوري السعودي للمحترفين (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/3/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%AD%D9%85%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D8%A7%D8%AF%D9%84-%D8%B1%D9%82%D9%85-%D8%A7%D9%84%D8%B3%D9%88%D9%85%D8%A9)
+- **رازوفيتش: خطتي لا تكفي.. واللاعبون حققوا الانتصار**: [Link](https://arriyadiyah.com/906211/%D8%B1%D8%A7%D8%B2%D9%88%D9%81%D9%8A%D8%AA%D8%B4-%D8%AE%D8%B7%D8%AA%D9%8A-%D9%84%D8%A7-%D8%AA%D9%83%D9%81%D9%8A..-%D9%88%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%88%D9%86-%D8%AD%D9%82%D9%82%D9%88%D8%A7-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1)
+
+
+### فاطمة الزهراء المنصوري (N/A, Thu, 3 Dec 2026 10:40:00 -0800)
+
+- **القدرة الشرائية تجر المنصوري إلى النواب**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9-%D8%AA%D8%AC%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D9%8A-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%86%D9%88-1850046.html)
+- **انتقادات الحركة الشعبية تسبق تقييم الحصيلة الحكومية.. 48 يوما على التنصيب وإجراءات في عدة قطاعات**: [Link](https://i3lamtv.com/182808)
+- **حكومة فاطمة الزهراء بين التسميات الوزارية والتحديات السياسية**: [Link](https://lemaroc35.ma/139381)
+
+
+### ساديو ماني (N/A, Thu, 3 Dec 2026 10:40:00 -0800)
+
+- **ليلة مغربية في لاغوس.. 9 جوائز تكرس تفوّق الكرة المغربية في أفريقيا**: [Link](https://www.aljazeera.net/sport/2026/12/3/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%87%D9%8A%D9%85%D9%86-%D8%B9%D9%84%D9%89-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84-2026)
+- **بعد الأفضل في أفريقيا.. ياسين بونو يكتب تاريخًا جديدًا مع الهلال**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D9%94%D9%81%D8%B6%D9%84-%D9%81%D9%8A-%D8%A7%D9%94%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7--%D9%8A%D8%A7%D8%B3%D9%8A%D9%86-%D8%A8%D9%88%D9%86%D9%88-%D9%8A%D9%83%D8%AA%D8%A8-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8B%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D9%8B%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/bltcee95b3d7c7155ca)
+- **ليلة مغربية بامتياز في لاغوس .. 9 تتويجات قارية بمختلف مكونات كرة القدم**: [Link](https://www.hespress.com/%D9%84%D9%8A%D9%84%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%85%D8%AA%D9%8A%D8%A7%D8%B2-%D9%81%D9%8A-%D9%84%D8%A7%D8%BA%D9%88%D8%B3-9-%D8%AA%D8%AA%D9%88%D9%8A%D8%AC%D8%A7%D8%AA-1849727.html)
+
+
+### atlético paso ضد إشبيلية (N/A, Thu, 3 Dec 2026 10:30:00 -0800)
+
+- **Ricardo، مشجع Sevilla في La Palma: رؤية Sevilla هنا كهدية الملوك**: [Link](https://m.dongqiudi.com/ar/news/316419)
+- **مشاهدة مباراة أتلتيكو باسو وإشبيلية في كأس ملك إسبانيا بث مباشر**: [Link](https://twaslnews1.twaslnews.com/8771895/)
+
+
+### regragui (N/A, Thu, 3 Dec 2026 10:30:00 -0800)
+
+- **Regragui serait en pole pour succéder à Haise sur le banc de Rennes**: [Link](https://www.eurosport.fr/football/transferts/2026-2027/transferts-walid-regragui-en-pole-pour-succeder-a-franck-haise-sur-le-banc-de-rennes-ligue-1_sto23361119/story.shtml)
+- **Une finale entre Walid Regragui, Thiago Motta et Dino Toppmöller pour succéder à Franck Haise à la tête du Stade Rennais ?**: [Link](https://www.lequipe.fr/Football/Actualites/Une-finale-entre-walid-regragui-thiago-motta-et-dino-toppmoller-pour-succeder-a-franck-haise-a-la-tete-du-stade-rennais/1747853)
+- **Rennes : ça patine pour le nouvel entraîneur…**: [Link](https://www.footmercato.net/a8858896079177405545-rennes-ca-patine-pour-le-nouvel-entraineur)
+
+
+### لامين يامال (N/A, Thu, 3 Dec 2026 10:30:00 -0800)
+
+- **عكس تصريحات فليك.. برشلونة يعلن طبيعة إصابة يامال ومدة غيابه**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%83%D8%B3-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D9%81%D9%84%D9%8A%D9%83--%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%AC%D9%85-%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A9-%D9%8A%D8%A7%D9%85%D8%A7%D9%84-%D9%88%D9%85%D8%AF%D8%A9-%D8%BA%D9%8A%D8%A7%D8%A8%D9%87/blte6ef5801ee75178f)
+- **الإصابة تبعد جمال مؤقتا عن برشلونة**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%AA%D8%A8%D8%B9%D8%AF-%D8%AC%D9%85%D8%A7%D9%84-%D9%85%D8%A4%D9%82%D8%AA%D8%A7-%D8%B9%D9%86-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-1850009.html)
+- **برشلونة يعلن تفاصيل إصابة لامين جمال ومدة غيابه قبل مواجهة مانشستر سيتي**: [Link](https://www.aljazeera.net/sport/2026/12/3/%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%84%D8%A7%D9%85%D9%8A%D9%86-%D8%AC%D9%85%D8%A7%D9%84)
+
+
+### club deportivo atlético paso – séville (N/A, Thu, 3 Dec 2026 09:50:00 -0800)
+
+- **García Plaza cuestiona el formato de la Copa del Rey y la Supercopa**: [Link](https://www.tufutbolero.com/novedades/garcia-plaza-cuestiona-el-formato-de-la-copa-del-rey-y-la-su-49cb8c)
+- **Alineaciones de Atlético Paso vs Sevilla FC: Estadísticas, horarios y dónde ver**: [Link](https://xpectrofm.com/alineaciones-de-atletico-paso-vs-sevilla-fc-estadisticas-horarios-y-donde-ver/)
+- **García Plaza: “Este tipo de partidos es un deporte diferente”**: [Link](https://onefootball.com/es/noticias/garcia-plaza-este-tipo-de-partidos-es-un-deporte-diferente-43884966)
+
+
 ### portugalete – deportivo (N/A, Wed, 2 Dec 2026 10:20:00 -0800)
 
 - **2-1 | Portugalete - Deportivo, en directo hoy: partido de la Copa del Rey en vivo | Gol de Noubi en propia puerta**: [Link](https://www.laopinioncoruna.es/deportivo/2026/12/02/portugalete-deportivo-directo-hoy-partido-137107978.html)
