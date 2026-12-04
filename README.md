@@ -1,3 +1,71 @@
+### bayern – paderborn 07 (N/A, Fri, 4 Dec 2026 10:40:00 -0800)
+
+- **FC Bayern: Upamecano fehlt - Ulreich im Tor**: [Link](https://www.ligaportal.at/international/deutsche-bundesliga/96054-fc-bayern-upamecano-fehlt-ulreich-im-tor)
+- **Bundesliga Tipps: Die große Prognose zum 12. Spieltag 2026/27**: [Link](https://www.tipico.de/wett-tipps/sportwetten-news/bundesliga-tipps-die-grosse-prognose-zum-12-spieltag-2026-27)
+- **FC Bayern ohne Neuer, Kane und Kimmich – wer trägt jetzt die Kapitänsbinde?**: [Link](https://www.welt.de/regionales/bayern/article6b123bda5dd56e60f2c8c5e7/fc-bayern-ohne-neuer-kane-und-kimmich-wer-traegt-jetzt-die-kapitaensbinde.html)
+
+
+### زيتون (N/A, Fri, 4 Dec 2026 09:40:00 -0800)
+
+- **جنيه أغلى من بيعه.. زيتون المغرب يبقى على الأشجار**: [Link](https://www.aljazeera.net/ebusiness/2026/12/4/%D8%AC%D9%86%D9%8A-%D8%A3%D8%BA%D9%84%D9%89-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D8%AA%D8%AF%D9%81%D8%B9)
+- **المغرب يطمح إلى جعل سلسلة إنتاج الزيتون رافعة للسيادة الغذائية وخلق الثروة**: [Link](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B7%D9%85%D8%AD-%D8%A5%D9%84%D9%89-%D8%AC%D8%B9%D9%84-%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D8%B1%D8%A7%D9%81%D8%B9%D8%A9-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-%D9%88%D8%AE%D9%84%D9%82-%D8%A7%D9%84%D8%AB%D8%B1%D9%88%D8%A9)
+- **مراكش.. الدعوة إلى تعزيز استدامة قطاع الزيتون وتطوير إنتاجيته وجودة منتجاته (لقاء)**: [Link](https://2m.ma/ar/news/%D9%85%D8%B1%D8%A7%D9%83%D8%B4-%D8%A7%D9%84%D8%AF%D8%B9%D9%88%D8%A9-%D8%A5%D9%84%D9%89-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%D9%8A%D8%AA%D9%87-%D9%88%D8%AC%D9%88%D8%AF%D8%A9-20261203)
+
+
+### النصر ضد القادسية (N/A, Fri, 4 Dec 2026 09:10:00 -0800)
+
+- **ما القنوات الناقلة لمباراة النصر والقادسية في دوري روشن السعودي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt037ed38c1ba7acc0)
+- **مباشر.. مباراة النصر ضد القادسية في الدوري السعودي**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/4/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-2)
+- **مصطفى حجي: هذا اللاعب أفضل من جواو فيليكس**: [Link](https://twaslnews1.twaslnews.com/8822530/)
+
+
+### al-nassr fc – al qadisiya (N/A, Fri, 4 Dec 2026 08:50:00 -0800)
+
+- **Licensable picture: Saudi Pro League - Al Nassr v Al Qadsiah**: [Link](https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-qadsiah/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzQxRUo2RzI)
+- **Al-Qadsiah have beaten Al-Nassr five league games running, and the champions host them level on 31 points**: [Link](https://www.sportsadda.asia/football/news-football/al-qadsiah-have-beaten-al-nassr-five-league-games-running-and-the-champions-host-them-level-on-31-points/)
+- **Ronaldo, Nacho, Felix, Quinones: Which battles decide Al Nassr title clash with Al Qadsiah?**: [Link](https://onefootball.com/en/news/ronaldo-nacho-felix-quinones-which-battles-decide-al-nassr-title-clash-with-al-qadsiah-43895743)
+
+
+### galatasaray – rizespor (N/A, Fri, 4 Dec 2026 08:50:00 -0800)
+
+
+
+
+### الاتحاد السنغالي لكرة القدم (N/A, Fri, 4 Dec 2026 07:50:00 -0800)
+
+- **خطوة غريبة من الاتحاد السنغالي.. احتجاج رسمي على جوائز "الكاف" والتلويح بالتصعيد بعد التشكيك في نزاهة الجوائز**: [Link](https://www.elbotola.com/article/2026-12-04-16-19-718.html)
+- **الاتحاد السينغالي يصعّد بشأن جوائز الكاف**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D8%BA%D8%A7%D9%84%D9%8A-%D9%8A%D8%B5%D8%B9%D9%91%D8%AF-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84/)
+- **الاتحاد السنغالي يحتج لدى موتسيبي**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84%D9%8A-%D9%8A%D8%AD%D8%AA%D8%AC-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D9%84%D8%AF%D9%89-%D9%85%D9%88%D8%AA%D8%B3%D9%8A-1850661.html)
+
+
+### طقس (N/A, Fri, 4 Dec 2026 07:40:00 -0800)
+
+- **البرد يرافق المغاربة خلال الأسبوع المقبل**: [Link](https://www.hespress.com/%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9-%D8%AA%D8%B1%D8%A7%D9%81%D9%82-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84-1850544.html)
+- **كتل ضبابية وأمطار خفيفة متوقعة اليوم الاثنين**: [Link](https://ar.telquel.ma/%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%85%D8%B5%D8%AD%D9%88%D8%A8-%D8%A8%D8%B5%D9%82%D9%8A%D8%B9-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9/)
+- **الجريحة والبرد راجعين بجهد .. الحرارة غادي تهبط حتى لـ”ناقص درجة” فهاد المناطق بالمغرب**: [Link](https://www.goud.ma/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%B1%D8%A7%D8%AC%D8%B9%D9%8A%D9%86-%D8%A8%D8%AC%D9%87%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%BA-1058334/)
+
+
+### مناخ (N/A, Fri, 4 Dec 2026 07:40:00 -0800)
+
+- **خطر ظاهرة النينيو يلوح في الأفق مجددا وينذر بكوارث مناخية**: [Link](https://www.aljazeera.net/video/2026/12/3/%D8%AE%D8%B7%D8%B1-%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D9%8A%D9%86%D9%8A%D9%88-%D9%8A%D9%84%D9%88%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%81%D9%82-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7)
+- **خبراء المناخ يتوقعون تفاقم تداعيات "إل نينيو" خلال 2027**: [Link](https://www.hespress.com/%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE-%D9%8A%D8%AA%D9%88%D9%82%D8%B9%D9%88%D9%86-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A5%D9%84-1849838.html)
+- **ظاهرة «إل نينيو» القوية قد تعزز إنتاج القمح وتقلص الإمدادات الغذائية العالمية**: [Link](https://www.fxnewstoday.ae/commodities/wheat-news/%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A5%D9%84-%D9%86%D9%8A%D9%86%D9%8A%D9%88-%D8%A7%D9%84%D9%82%D9%88%D9%8A%D8%A9-%D9%82%D8%AF-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%82%D9%85%D8%AD-%D9%88%D8%AA%D9%82%D9%84%D8%B5-%D8%A7%D9%84%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-283447)
+
+
+### كأس الملك (N/A, Fri, 4 Dec 2026 07:40:00 -0800)
+
+- **عمدة آفيلا يتوعد ريال مدريد: سنقصيكم من كأس ملك إسبانيا!**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%93%D9%81%D9%8A%D9%84%D8%A7-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B3%D9%86%D9%82%D8%B5%D9%8A%D9%83%D9%85-%D9%85%D9%86-%D9%83%D8%A7%D9%94%D8%B3-%D9%85%D9%84%D9%83-%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7/bltbfe9a2a63b1925fe)
+- **"المباراة التي لم يرغب بها أحد".. أندورا يلتقي تينيريفي في الكأس**: [Link](https://www.alaraby.co.uk/sport/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D9%84%D9%85-%D9%8A%D8%B1%D8%BA%D8%A8-%D8%A8%D9%87%D8%A7-%D8%A3%D8%AD%D8%AF-%D8%A3%D9%86%D8%AF%D9%88%D8%B1%D8%A7-%D9%8A%D9%84%D8%AA%D9%82%D9%8A-%D8%AA%D9%8A%D9%86%D9%8A%D8%B1%D9%8A%D9%81%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%A3%D8%B3)
+- **«كأس ملك إسبانيا»: القرعة تضع الريال أمام أفيلا... و«مواجهة كلاسيكية» لبرشلونة أمام سرقسطة**: [Link](https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5349012-%D9%83%D8%A3%D8%B3-%D9%85%D9%84%D9%83-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D9%82%D8%B1%D8%B9%D8%A9-%D8%AA%D8%B6%D8%B9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%A3%D9%81%D9%8A%D9%84%D8%A7-%D9%88%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9-%D9%84%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9)
+
+
+### temps (N/A, Fri, 4 Dec 2026 07:40:00 -0800)
+
+- **Les températures attendues ce vendredi 4 décembre 2026**: [Link](https://fr.hespress.com/499109-les-temperatures-attendues-ce-vendredi-4-decembre-2026.html)
+- **Prévisions météo pour le vendredi 4 décembre**: [Link](https://medias24.com/2026/12/03/meteo-maroc-jour-1798484/)
+- **Météo : jusqu’à -1°C samedi, retour possible des pluies dimanche au Maroc**: [Link](https://lematin.ma/regions/meteo-jusqua-1c-samedi-retour-possible-des-pluies-dimanche-au-maroc/379229)
+
+
 ### radio mars (N/A, Fri, 4 Dec 2026 00:20:00 -0800)
 
 - **Ouahbi met en avant Brahim Diaz : « Je suis très satisfait de son rendement avec la sélection**: [Link](https://radiomars.ma/fr/?p=8998)
