@@ -1,3 +1,73 @@
+### radio mars (N/A, Fri, 4 Dec 2026 00:20:00 -0800)
+
+- **Ouahbi met en avant Brahim Diaz : « Je suis très satisfait de son rendement avec la sélection**: [Link](https://radiomars.ma/fr/?p=8998)
+- **CAN 2027 : Ouahbi promet une place à tout joueur performant**: [Link](https://radiomars.ma/fr/?p=8989)
+- **Mohamed Ouahbi se confie sur sa passation avec Walid Regragui**: [Link](https://radiomars.ma/fr/?p=8972)
+
+
+### المغرب (N/A, Thu, 3 Dec 2026 22:20:00 -0800)
+
+- **مارين لوبان: رغم توفير الدعم للبوليساريو .. الجزائر تعلم أن الصحراء مغربية**: [Link](https://www.hespress.com/%D9%85%D8%A7%D8%B1%D9%8A%D9%86-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D8%B1%D8%BA%D9%85-%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D9%84%D9%84%D8%A8%D9%88%D9%84%D9%8A%D8%B3%D8%A7%D8%B1-1850395.html)
+- **فرنسا.. لوبان تتعهد بإلغاء الاعتراف بفلسطين إذا فازت بالرئاسة**: [Link](https://www.aljazeera.net/news/2026/12/3/%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D8%AA%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D9%81)
+- **الانحياز لإسرائيل والانتقاد الحذر لروسيا… مارين لوبان ترسم ملامح سياستها الخارجية**: [Link](https://www.alquds.co.uk/%D8%A7%D9%84%D8%A7%D9%86%D8%AD%D9%8A%D8%A7%D8%B2-%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%A7%D9%84%D8%AD%D8%B0%D8%B1-%D9%84%D8%B1/)
+
+
+### pompe (N/A, Thu, 3 Dec 2026 22:00:00 -0800)
+
+- **Le gazole a-t-il remonté depuis la fin des stocks de l'État ? Ce que coûte un plein de 50 litres**: [Link](https://selectra.info/energie/actualites/marche/gazole-fin-ventes-stocks-etat-prix-pompe)
+- **On vous explique pourquoi les stations-service communales peinent à rester compétitives malgré le déblocage des stocks stratégiques**: [Link](https://france3-regions.franceinfo.fr/pays-de-la-loire/mayenne/laval/on-vous-explique-pourquoi-les-stations-service-communales-peinent-a-rester-competitives-malgre-le-deblocage-des-stocks-strategiques-3459236.html)
+- **L’essence enchaîne neuf semaines de baisse et frôle des prix antérieurs au conflit au Proche-Orient**: [Link](https://www.democrata.es/fr/economie/l-essence-enchaine-neuf-semaines-de-baisse-et-frole-des-prix-anterieurs-au-conflit-au-proche-orient/)
+
+
+### instagram (N/A, Thu, 3 Dec 2026 20:30:00 -0800)
+
+- **Facebook expands AI disclosures**: [Link](https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/)
+- **Instagram bans ‘unlabeled realistic AI content’ from recommendations**: [Link](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
+- **Instagram Tightens Restrictions On AI-Generated Video, Images And Audio**: [Link](https://deadline.com/2026/12/instagram-ai-restrictions-creator-video-images-audio-1237238701/)
+
+
+### elina svitolina (N/A, Thu, 3 Dec 2026 16:40:00 -0800)
+
+- **Elina Svitolina Speaks At Possibly Too Much Length In Bizarre Interview**: [Link](https://defector.com/elina-svitolina-speaks-at-possibly-too-much-length-in-bizarre-interview)
+- **Andreeva, Sabalenka, Losing Her Virginity And Monfils - Elina Svitolina’s Extraordinary Interview**: [Link](https://www.ubitennis.net/2026/12/andreeva-sabalenka-losing-her-virginity-and-monfils-elina-svitolinas-extraordinary-interview/)
+- **Ukrainian tennis star Svitolina talks war and personal life in 2-hour YouTube interview**: [Link](https://www.washingtonpost.com/sports/tennis/2026/12/03/svitolina-sabalenka-ukraine-war-russia/836337be-ef63-11f1-9a60-dca748881cec_story.html)
+
+
+### شرطة (N/A, Thu, 3 Dec 2026 16:00:00 -0800)
+
+- **"شبهة الارتشاء" تطيح بضابط شرطة**: [Link](https://www.hespress.com/%D8%B4%D8%A8%D9%87%D8%A9-%D8%A7%D9%84%D8%A7%D8%B1%D8%AA%D8%B4%D8%A7%D8%A1-%D8%AA%D8%B7%D9%8A%D8%AD-%D8%A8%D8%B6%D8%A7%D8%A8%D8%B7-%D8%B4%D8%B1%D8%B7%D8%A9-1850167.html)
+- **بتهمة طلب رشوة مقابل التدخل في قضية زجرية.. توقيف ضابط شرطة بالرباط**: [Link](https://kifache.com/468308/%D8%A8%D8%AA%D9%87%D9%85%D8%A9-%D8%B7%D9%84%D8%A8-%D8%B1%D8%B4%D9%88%D8%A9-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%84-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D8%B2%D8%AC%D8%B1/)
+- **رشوة تطيح بضابط شرطة بالرباط**: [Link](https://assabah.ma/967872.html)
+
+
+### لخضر بلومي (N/A, Thu, 3 Dec 2026 13:50:00 -0800)
+
+- **اتهام بفضيحة جديدة بعد أزمة المغرب.. غضب سنغالي يفجر الجدل حول جوائز الكاف**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%AA%D9%87%D8%A7%D9%85-%D8%A8%D9%81%D8%B6%D9%8A%D8%AD%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%94%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8--%D8%BA%D8%B6%D8%A8-%D8%B3%D9%86%D8%BA%D8%A7%D9%84%D9%8A-%D9%8A%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%AD%D9%88%D9%84-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81/blt5b3c5e489f124c32)
+- **بلومي يرفض "منصات العار".. كواليس الانسحاب التضامني مع "باب ثياو" التي أربكت حسابات الكاف**: [Link](https://www.echoroukonline.com/%D8%A8%D9%84%D9%88%D9%85%D9%8A-%D9%8A%D8%B1%D9%81%D8%B6-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D8%B1-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD)
+- **جوائز الكاف**: [Link](https://ultraalgeria.ultrasawt.com/tags/%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D9%83%D8%A7%D9%81)
+
+
+### lamine yamal blessure (N/A, Thu, 3 Dec 2026 12:50:00 -0800)
+
+- **Communiqué médical de Lamine Yamal**: [Link](https://www.fcbarcelona.fr/fr/football/equipe-premiere/actualites/4618367/communique-medical-de-lamine-yamal)
+- **FC Barcelone : année terminée pour Lamine Yamal !**: [Link](https://www.footmercato.net/a2356313319612588923-le-barca-annonce-que-lamine-yamal-sera-absent-pendant-plusieurs-semaines)
+- **Lamine Yamal sorti face à l'Atlético de Madrid, Hansi Flick rassurant sur l'état physique de sa star**: [Link](https://www.lequipe.fr/Football/Actualites/Malgre-sa-sortie-inquietante-face-a-l-atletico-de-madrid-hansi-flick-assure-que-lamine-yamal-n-est-pas-blesse/1748080)
+
+
+### twitch (N/A, Thu, 3 Dec 2026 12:50:00 -0800)
+
+- **Twitch's new CEO is chairman of the board at Discord and a former Google executive**: [Link](https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/)
+- **What did Dan Clancy change at Twitch? Payouts, simulcasting, layoffs and viewbots**: [Link](https://www.nacionale.com/en/articles/what-did-dan-clancy-change-at-twitch-ceo-record)
+- **Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO**: [Link](https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo)
+
+
+### توتنهام ضد فولهام (N/A, Thu, 3 Dec 2026 12:50:00 -0800)
+
+- **"آمِن بقدراتك".. نصيحة دي زيربي مدرب توتنهام لمرموش (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/4/%D8%A2%D9%85%D9%86-%D8%A8%D9%82%D8%AF%D8%B1%D8%A7%D8%AA%D9%83-%D9%86%D8%B5%D9%8A%D8%AD%D8%A9-%D8%AF%D9%8A-%D8%B2%D9%8A%D8%B1%D8%A8%D9%8A-%D9%85%D8%AF%D8%B1%D8%A8)
+- **بطولة إنكلترا: فولهام يفرمل زخم توتنهام**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261203-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D9%81%D9%88%D9%84%D9%87%D8%A7%D9%85-%D9%8A%D9%81%D8%B1%D9%85%D9%84-%D8%B2%D8%AE%D9%85-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85)
+- **محترف "حركة الدحرجة" وهذا ما ينقصه ليكون لاعبًا خياليًا .. ردود فعل أداء عمر مرموش بمواجهة توتنهام وفولهام**: [Link](https://www.goal.com/ar/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85/%D8%B1%D8%AF%D9%88%D8%AF-%D9%81%D8%B9%D9%84-%D8%B9%D9%85%D8%B1-%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%81%D9%88%D9%84%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A/blt63412878080662d4)
+
+
 ### juventus – sassuolo (N/A, Thu, 3 Dec 2026 11:30:00 -0800)
 
 - **Coppa Italia | Juventus-Sassuolo | Le formazioni ufficiali**: [Link](https://www.juventus.com/it/news/articoli/coppa-italia-juventus-sassuolo-le-formazioni-ufficiali)
