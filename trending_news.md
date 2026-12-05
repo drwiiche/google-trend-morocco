@@ -1,3 +1,71 @@
+### btc (N/A, Fri, 4 Dec 2026 15:20:00 -0800)
+
+- **Bitcoin hits two-year low over AI encryption fears**: [Link](https://www.bbc.com/news/articles/cw5y12262y5no)
+- **Nvidia Filing Delay Sends Tech Stocks Tumbling**: [Link](https://www.briefs.co/news/nvidia-delay-and-huang-s-testimony-rattle-big-tech-as-bitcoi/)
+- **Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets**: [Link](https://www.pymnts.com/cryptocurrency/2026/crypto-ai-security-threat-could-hit-prices-before-wallets/)
+
+
+### roma (N/A, Fri, 4 Dec 2026 13:10:00 -0800)
+
+- **Le dichiarazioni di Raffaele Palladino**: [Link](https://www.bolognafc.it/le-dichiarazioni-di-raffaele-palladino/)
+- **Prima sconfitta per la Roma**: [Link](https://www.bluewin.ch/it/sport/calcio/prima-sconfitta-per-la-roma-li.3699218)
+- **Formazioni Bologna - Roma: Serie A Calcio**: [Link](https://www.eurosport.it/calcio/serie-a/2026-2027/bologna-roma_mtc21874284/live-lineup.shtml)
+
+
+### revalorisation retraite 2027 (N/A, Fri, 4 Dec 2026 12:40:00 -0800)
+
+- **Le gouvernement acte la revalorisation des pensions de retraite dès janvier 2027**: [Link](https://medias24.com/2026/12/03/le-gouvernement-acte-la-revalorisation-des-pensions-de-retraite-des-janvier-2027-1798317/)
+- **Retraites: plus de 10 milliards de dirhams par an pour les veuves et les petites pensions**: [Link](https://fr.le360.ma/politique/retraites-plus-de-10-milliards-de-dirhams-par-an-pour-les-veuves-et-les-petites-pensions_RJL2TKOVTFF4HC6AFNLSYDSRTY/)
+- **Revue de presse de ce vendredi 4 décembre 2026**: [Link](https://fr.hespress.com/498699-revue-de-presse-de-ce-vendredi-4-decembre-2026.html)
+
+
+### ألافيس ضد إسبانيول (N/A, Fri, 4 Dec 2026 12:00:00 -0800)
+
+- **ألافيس يتعادل مع إسبانيول 2-2 في الدوري الإسباني**: [Link](https://twaslnews1.twaslnews.com/8865103/)
+- **توقعات مباراة ألافيس وإسبانيول: هل سيواصل الفريق المضيف سلسلة انتصاراته؟**: [Link](https://www.vietnam.vn/ar/nhan-dinh-alaves-vs-espanyol-chu-nha-noi-dai-mach-thang-hoa)
+- **الهيلالي في متوسط الدفاع وطرد قاتل في تعادل مجنون**: [Link](https://www.almountakhab.com/node/16233684)
+
+
+### classement al-nassr fc – al qadisiya (N/A, Fri, 4 Dec 2026 11:50:00 -0800)
+
+- **Cristiano Ronaldo scores Al Nassr winner, moves closer to 1000-goal mark**: [Link](https://www.espn.com/soccer/story/_/id/50687251/cristiano-ronaldo-al-nassr-1000-goals)
+- **Video: Another step towards 1,000 as Ronaldo ends Eastern Province curse and celebrates with Saudi Ardah**: [Link](https://www.goal.com/en/news/video-another-step-towards-1-000-as-ronaldo-ends-eastern-province-curse-and-celebrates-with-saudi-ardah/bltf2c1f03ca42d7bee)
+- **Cristiano Ronaldo delivers as Al-Nassr beat Saudi Pro League title rivals**: [Link](https://www.the-independent.com/bulletin/sport/al-nassr-vs-al-qadsiah-cristiano-ronaldo-b3097113.html)
+
+
+### manchester city football club (N/A, Fri, 4 Dec 2026 11:50:00 -0800)
+
+- **Government officials expect Manchester City to lose appeal**: [Link](https://www.thetimes.com/sport/football/article/government-officials-expect-manchester-city-lose-appeal-premier-league-115-charges-pxwr8zzfc)
+- **Premier League club boss wants swift resolution this season to Manchester City case**: [Link](https://news.sky.com/video/premier-league-club-boss-wants-swift-resolution-this-season-to-manchester-city-case-13619269)
+- **Man City FFP: Expert makes huge claim on 'full sale' being forced with City set to lose appeal**: [Link](https://www.football365.com/news/man-city-ffp-expert-makes-huge-claim-full-sale-forced-city-set-lose-appeal)
+
+
+### arrestation (N/A, Fri, 4 Dec 2026 11:40:00 -0800)
+
+
+
+
+### deportivo alavés – espanyol (N/A, Fri, 4 Dec 2026 11:30:00 -0800)
+
+- **El VAR reina en la locura de Mendizorroza**: [Link](https://www.marca.com/futbol/primera-division/cronica/2026/12/04/var-reina-locura-mendizorroza.html)
+- **El Alavés maldice pese a sobrevivir**: [Link](https://www.elcorreo.com/alaves/alaves-espanyol-jornada-15-liga-ea-sports-26-27-20261204115937-nt.html)
+- **"Hemos jugado con mucha personalidad"**: [Link](https://www.rcdespanyol.com/es/noticia/hemos-jugado-con-mucha-personalidad/21140)
+
+
+### إنزو ماريسكا (N/A, Fri, 4 Dec 2026 11:30:00 -0800)
+
+- **ماريسكا: لن أتفاجأ برحيل بعض لاعبي مانشستر سيتي في يناير**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7%D8%B1%D9%8A%D8%B3%D9%83%D8%A7-%D9%84%D9%86-%D8%A7%D9%94%D8%AA%D9%81%D8%A7%D8%AC%D8%A7%D9%94-%D8%A8%D8%B1%D8%AD%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1/blt05103b155c478ee1)
+- **ماريسكا يطوي صفحة الجدل التحكيمي امام ارسنال ويركز على مواجهة برينتفورد**: [Link](https://addiyar.com/article/2421420-%D9%85%D8%A7%D8%B1%D9%8A%D8%B3%D9%83%D8%A7-%D9%8A%D8%B7%D9%88%D9%8A-%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D8%A7%D9%85%D8%A7%D9%85-%D8%A7%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%88%D9%8A%D8%B1%D9%83%D8%B2-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D8%B1%D9%8A%D9%86%D8%AA%D9%81%D9%88%D8%B1%D8%AF)
+- **مدرب السيتي: الجماهير من حقها الاستماع إلى التسجيلات الصوتية لمحادثات الحكام**: [Link](https://darelhilal.com/News/3357339.aspx)
+
+
+### toulouse vs psg (N/A, Fri, 4 Dec 2026 11:20:00 -0800)
+
+- **Toulouse 0-2 PSG (Dec 4, 2026) Game Analysis**: [Link](https://www.espn.com/soccer/report/_/gameId/401876378)
+- **Toulouse vs Paris Saint-Germain: French Ligue 1 stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cmkg51n1xze6t)
+- **Licensable picture: French football Ligue 1 match - FOOTBALL - FRENCH CHAMP - TOULOUSE v PARIS SG**: [Link](https://www.reutersconnect.com/item/french-football-ligue-1-match-football-french-champ-toulouse-v-paris-sg/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEExMg)
+
+
 ### bayern – paderborn 07 (N/A, Fri, 4 Dec 2026 10:40:00 -0800)
 
 - **FC Bayern: Upamecano fehlt - Ulreich im Tor**: [Link](https://www.ligaportal.at/international/deutsche-bundesliga/96054-fc-bayern-upamecano-fehlt-ulreich-im-tor)
