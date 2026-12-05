@@ -1,3 +1,73 @@
+### nottm forest – brighton (N/A, Sat, 5 Dec 2026 09:20:00 -0800)
+
+- **Nottingham Forest vs Brighton LIVE! Premier League match updates, news and score**: [Link](https://www.skysports.com/football/live-blog/13619584/nottingham-forest-vs-brighton-live-premier-league-match-updates-news-and-score)
+- **Licensable picture: Premier League - Nottingham Forest v Brighton & Hove Albion**: [Link](https://www.reutersconnect.com/item/premier-league-nottingham-forest-v-brighton-hove-albion/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzUxOVQzRDE)
+- **Hurzeler tells Albion to keep going as goals remain elusive**: [Link](https://www.theargus.co.uk/sport/26789768.hurzeler-tells-albion-keep-going-goals-will-come/)
+
+
+### فياريال ضد ريال سوسيداد (N/A, Sat, 5 Dec 2026 09:10:00 -0800)
+
+- **القنوات الناقلة لمباراة فياريال وريال سوسيداد في الدوري الإسباني 2026**: [Link](https://twaslnews1.twaslnews.com/8911330/)
+- **مباراة فياريال وريال سوسيداد: نقطة ساخنة في سباق الصدارة**: [Link](https://www.vietnam.vn/ar/nhan-dinh-villarreal-vs-real-sociedad-diem-nong-cuoc-dua-top-dau)
+- **مشاهدة مباراة فياريال وريال سوسيداد في الدوري الإسباني بث مباشر**: [Link](https://www.sadaelomma.com/2026/12/blog-post_811.html)
+
+
+### villarreal – real sociedad (N/A, Sat, 5 Dec 2026 08:40:00 -0800)
+
+- **Mouriño y Moleiro regresan en el Villarreal ante una Real con cinco cambios**: [Link](https://www.infobae.com/espana/agencias/2026/12/05/mourino-y-moleiro-regresan-en-el-villarreal-ante-una-real-con-cinco-cambios/)
+- **Villareal - Real Sociedad, en directo hoy: estadísticas previas y alineaciones probables**: [Link](https://www.europapress.es/deportes/partidos-en-directo/noticia-villareal-real-sociedad-directo-hoy-estadisticas-previas-alineaciones-probables-20261205133110.html)
+- **En busca de la reacción**: [Link](http://www.realsociedad.eus/es/noticias/detalle/hora-de-reaccionar-1)
+
+
+### frosinone – inter (N/A, Sat, 5 Dec 2026 08:40:00 -0800)
+
+- **LIVE Alle 18 Frosinone Inter, le ufficiali: Alvini con l'ex Zerbin, Chivu sceglie Stones e la ThuLa**: [Link](https://www.gazzetta.it/Calcio/Serie-A/Inter/05-12-2026/frosinone-inter-risultato-gol-diretta-serie-a.shtml)
+- **Frosinone-Inter, le formazioni ufficiali: torna la ThuLa**: [Link](https://sport.sky.it/calcio/serie-a/video/2026/12/05/frosinone-inter-formazioni-ufficiali-video-1145441)
+- **Frosinone-Inter 4-1 all'intervallo, clamoroso crollo dei nerazzurri: difesa da incubo allo Stirpe**: [Link](https://www.ilmessaggero.it/video/sport/frosinone_inter_4_1_primo_tempo_errori_difesa-9933698.html)
+
+
+### الرجاء (N/A, Sat, 5 Dec 2026 08:40:00 -0800)
+
+- **إصابة مشجع للرجاء في حادث بأنغولا**: [Link](https://www.hespress.com/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%85%D8%B4%D8%AC%D8%B9-%D9%84%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A8%D8%A3%D9%86%D8%BA%D9%88%D9%84%D8%A7-1851045.html)
+- **حميد بريمل يكشف نقاط قوة وضعف بريميرو دي أغوستو قبل مواجهة الرجاء**: [Link](https://radiomars.ma/%D8%AD%D9%85%D9%8A%D8%AF-%D8%A8%D8%B1%D9%8A%D9%85%D9%84-%D9%8A%D9%83%D8%B4%D9%81-%D9%86%D9%82%D8%A7%D8%B7-%D9%82%D9%88%D8%A9-%D9%88%D8%B6%D8%B9%D9%81-%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%88-%D8%AF/)
+- **كأس الكاف: بريميرو دي أغوسطو - الرجاء الرياضي.. مباراة التعويض • النسور يبحثون عن أول انتصار**: [Link](https://www.almountakhab.com/node/16233691)
+
+
+### lille – auxerre (N/A, Sat, 5 Dec 2026 08:40:00 -0800)
+
+- **DIRECT. Lille - Auxerre, Ligue 1 : Double barre pour Lille !**: [Link](https://www.lequipe.fr/Football/match-direct/ligue-1/2026-2027/lille-auxerre-live/690368)
+- **Lille - Auxerre en direct : suivez la Ligue 1 2026-2027**: [Link](https://www.eurosport.fr/football/ligue-1/2026-2027/lille-osc-aj-auxerre_mtc21875669/live-commentary.shtml)
+- **« Un rôle différent » : Perte de statut au LOSC pour Gaëtan Perrin**: [Link](https://lepetitlillois.com/2026/12/04/different-perte-statut-losc-gaetan-perrin/)
+
+
+### raja match (N/A, Sat, 5 Dec 2026 08:30:00 -0800)
+
+- **Angola trip sparks criticism within Raja over Ziyat's management of African travel**: [Link](https://www.elbotola.com/en/article/2026-12-04-11-44-485.html)
+- **Primeiro de Agosto vs Raja Casablanca Prediction: Raja Can Win Against Misfiring Agosto**: [Link](https://www.telecomasia.net/sports-betting/tips/football/caf-confederations-cup/primeiro-de-agosto-vs-raja-casablanca-match-prediction-5-december-2026/)
+- **Primeiro de Agosto vs Raja Casablanca: Where to Watch, TV Channel, Live Stream and Kick-off Time**: [Link](https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-primeiro-de-agosto-v-raja-casablanca/blt9a9ca085fb27cd44)
+
+
+### botola (N/A, Sat, 5 Dec 2026 08:30:00 -0800)
+
+- **Wydad AC visit CR Khemis Zemamra at 16:00 GMT as Matchday 9 opens**: [Link](https://sportnewsafrica.com/en/news/wydad-ac-visit-cr-khemis-zemamra-at-16-00-gmt-as-matchday-9-opens/)
+- **FUS de Rabat - Ittihad Tanger betting tip & best odds | 06.12.2026**: [Link](https://www.futbol24.com/betting-tips/preview/06-12-2026-fus-de-rabat-ittihad-tanger-betting-tip/)
+- **Line-ups FUS Rabat vs Ittihad Riadi Tanger: team news and injuries | Moroccan Botola**: [Link](https://m.dongqiudi.com/en/lineups/54583128)
+
+
+### rca (N/A, Sat, 5 Dec 2026 08:20:00 -0800)
+
+- **Un bărbat din județul Brașov a plătit pentru a înmatricula o mașină în Polonia, dar a primit o poliță RCA...**: [Link](https://www.digi24.ro/stiri/actualitate/evenimente/un-barbat-din-judetul-brasov-a-platit-pentru-a-inmatricula-o-masina-in-polonia-dar-a-primit-o-polita-rca-pentru-alt-autovehicul-4048059)
+- **A dat 1.500 de euro ca să nu-i mai apară mașina pe acte în România. Țeapă**: [Link](https://bzb.ro/stire/a-dat-1500-de-euro-ca-sa-nu-i-mai-apara-masina-pe-acte-in-romania-teapa-a225998)
+- **Un brașovean ar fi fost păcălit în încercarea de a înmatricula o mașină în Polonia**: [Link](https://www.radiobrasovfm.ro/stiri-din-brasov/un-brasovean-ar-fi-fost-pacalit-in-incercarea-de-a-inmatricula-o-masina-in-polonia-id220946.html)
+
+
+### مانشستر يونايتد (N/A, Sat, 5 Dec 2026 08:20:00 -0800)
+
+- **لم يكد ينجو من حصار الجماهير.. مانشستر يونايتد يتلقى ضربة موجعة بعد 3 دقائق فقط!**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%85-%D9%8A%D9%83%D8%AF-%D9%8A%D9%86%D8%AC%D9%88-%D9%85%D9%86-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%85%D9%88%D8%AC%D8%B9%D8%A9-%D8%A8%D8%B9%D8%AF-3-%D8%AF%D9%82%D8%A7%D9%8A%D9%94%D9%82-%D9%81%D9%82%D8%B7/blt2787d26571363a92)
+- **مانشستر يونايتد يلحق بمباراة كوفنتري**: [Link](https://www.hespress.com/%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D9%84%D8%AD%D9%82-%D8%A8%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%83%D9%88%D9%81%D9%86%D8%AA%D8%B1%D9%8A-1851134.html)
+- **احتجاجات جماهير مانشستر يونايتد تعطل حافلة الفريق وتؤجل مواجهة كوفنتري**: [Link](https://www.aljazeera.net/sport/2026/12/5/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%83%D9%88%D9%81%D9%86%D8%AA%D8%B1%D9%8A)
+
+
 ### الجزائر (N/A, Fri, 4 Dec 2026 23:00:00 -0800)
 
 - **الزليج المغربي والتهريج الجزائري .. من العداء السياسي إلى الهوس المرضي**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B2%D9%84%D9%8A%D8%AF%D8%AC-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-1850568.html)
