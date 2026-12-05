@@ -1,3 +1,73 @@
+### الجزائر (N/A, Fri, 4 Dec 2026 23:00:00 -0800)
+
+- **الزليج المغربي والتهريج الجزائري .. من العداء السياسي إلى الهوس المرضي**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B2%D9%84%D9%8A%D8%AF%D8%AC-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-1850568.html)
+- **بنطلحة الدكالي: الجزائر ومحاولة السطو على التراث**: [Link](https://ar.le360.ma/culture/BEDOSBRW6RBQPO2RRQUZ4Z7KEI/)
+- **حرفيو الزليج المغاربة: تسجيل اليونسكو لا يمنح الجزائر حق الملكية الحصرية للزليج**: [Link](https://kifache.com/468390/%D8%AD%D8%B1%D9%81%D9%8A%D9%88-%D8%A7%D9%84%D8%B2%D9%84%D9%8A%D8%AC-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88/)
+
+
+### أشرف حكيمي (N/A, Fri, 4 Dec 2026 22:40:00 -0800)
+
+- **حكيمي أولًا وماني خامسًا.. لمن صوّت صلاح وحسام حسن في جوائز كاف؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D8%A7%D9%94%D9%88%D9%84%D9%8B%D8%A7-%D9%88%D9%85%D8%A7%D9%86%D9%8A-%D8%AE%D8%A7%D9%85%D8%B3%D9%8B%D8%A7--%D9%84%D9%85%D9%86-%D8%B5%D9%88%D9%91%D8%AA-%D8%B5%D9%84%D8%A7%D8%AD-%D9%88%D8%AD%D8%B3%D8%A7%D9%85-%D8%AD%D8%B3%D9%86-%D9%81%D9%8A-%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D9%83%D8%A7%D9%81/blta336b6458ba9a103)
+- **تفاعل جدة مغربية مع رد أشرف حكيمي على فرحتها بتتويجه بالكرة الذهبية الأفريقية (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/5/%D8%AA%D9%81%D8%A7%D8%B9%D9%84-%D8%AC%D8%AF%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D8%B9-%D8%B1%D8%AF-%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D8%B9%D9%84%D9%89)
+- **بونو يبلغ "100 مباراة" في السعودية**: [Link](https://www.hespress.com/%D8%A8%D9%88%D9%86%D9%88-%D9%8A%D8%A8%D9%84%D8%BA-100-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-1850277.html)
+
+
+### 2030 (N/A, Fri, 4 Dec 2026 22:30:00 -0800)
+
+- **Can Europe Hit 25% Recycling by 2030? EU CRM Recycling Tested**: [Link](https://rareearthexchanges.com/eu-critical-raw-materials-recycling-target-2030/)
+- **Spokane churches team up to plant 400 new congregations by 2030**: [Link](https://www.spokesman.com/stories/2026/dec/04/spokane-churches-team-up-to-plant-400-new-congrega/)
+- **‘Great use of land’: Public gets first look at proposed New England Revolution stadium in Everett**: [Link](https://sports.yahoo.com/soccer/articles/great-land-public-gets-first-205044741.html)
+
+
+### nicolas sarkozy (N/A, Fri, 4 Dec 2026 22:20:00 -0800)
+
+- **Affaire du financement libyen : Nicolas Sarkozy clame son innocence, après sa condamnation en appel**: [Link](https://www.lemonde.fr/societe/article/2026/12/04/affaire-du-financement-libyen-nicolas-sarkozy-clame-son-innoncence-apres-sa-condamnation-en-appel_6818275_3224.html)
+- **Paul Amar salue «un texte très fort d'un homme qui est très atteint» après la réaction de Nicolas Sarkozy suite à sa condamnation**: [Link](https://www.europe1.fr/politique/paul-amar-salue-un-texte-tres-fort-dun-homme-qui-est-tres-atteint-apres-la-reaction-de-nicolas-sarkozy-suite-a-sa-condamnation-1251335)
+- **VIDÉO. Affaire du financement libyen: 15 ans de rebondissements judiciaires**: [Link](https://information.tv5monde.com/international/video/affaire-du-financement-libyen-15-ans-de-rebondissements-judiciaires-2847512)
+
+
+### rayan cherki (N/A, Fri, 4 Dec 2026 22:20:00 -0800)
+
+- **Man City 2-0 Leeds: Enzo Fernandez unlocked after Cherki dropping**: [Link](https://www.bbc.com/sport/football/articles/c5n4el4kj237o)
+- **Maresca hits out at Man City star: ‘We don’t play tennis, we play football!’**: [Link](https://twaslnews1.twaslnews.com/8705403/)
+- **Bertrand Latour defends Rayan Cherki: “I prefer to see him play than 1m90 guys pushing 100 kilos on the bar! »**: [Link](https://frenchfootballweekly.com/2026/12/03/bertrand-latour-defends-rayan-cherki-i-prefer-to-see-him-play-than-1m90-guys-pushing-100-kilos-on-the-bar/)
+
+
+### روسيا (N/A, Fri, 4 Dec 2026 22:10:00 -0800)
+
+- **روسيا ترصد 140 نوعا بحريا بالمغرب**: [Link](https://www.hespress.com/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%B1%D8%B5%D8%AF-140-%D9%86%D9%88%D8%B9%D8%A7-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A7-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-1850496.html)
+- **بعثة روسية تحصي أكثر من 140 نوعا بحريا قبالة المغرب**: [Link](https://www.attasiaa.com/%D8%A8%D8%B9%D8%AB%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B5%D9%8A-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-140-%D9%86%D9%88%D8%B9%D8%A7-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A7-%D9%82%D8%A8%D8%A7/)
+- **أوكرانيا تراهن على استنزاف القوة البشرية الروسية.. خيارات صعبة أمام الكرملين**: [Link](https://www.turkpress.co/node/113604)
+
+
+### dangote (N/A, Fri, 4 Dec 2026 21:50:00 -0800)
+
+- **Exclusive: South Africa’s PIC among four bidders who asked for more than the whole Dangote IPO**: [Link](https://www.theafricareport.com/438530/exclusive-south-africas-pic-among-four-bidders-who-asked-for-more-than-the-whole-dangote-ipo/)
+- **Aliko Dangote and the rise of Nigeria**: [Link](https://defence24.com/other/aliko-dangote-and-the-rise-of-nigeria)
+- **Owoturo: Digital Technology And AI Are The Way To Manage Millions Of Shareholders**: [Link](https://www.arise.tv/owoturo-digital-technology-and-ai-are-the-way-to-manage-millions-of-shareholders/)
+
+
+### صناعة المركبات (N/A, Fri, 4 Dec 2026 21:40:00 -0800)
+
+- **قيود "صنع في أوروبا" تهدد تنافسية صناعة السيارات والبطاريات بالمغرب**: [Link](https://www.hespress.com/%D9%82%D9%8A%D9%88%D8%AF-%D8%B5%D9%86%D8%B9-%D9%81%D9%8A-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D9%87%D8%AF%D8%AF-%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%8A%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-1850628.html)
+- **شركة صينية تنقل مشروع مصنع بـ105 ملايين يورو من سلوفاكيا إلى المغرب**: [Link](https://al3omk.com/1216974.html)
+- **صناعة البطاريات الكهربائية في المغرب.. دراسة أوروبية تكشف ثقل المملكة رغم استبعادها من «قانون تسريع الصناعة**: [Link](https://ar.le360.ma/economie/QT7BI7R4XVAK7DQX62FIS3E4AU/)
+
+
+### خبر (N/A, Fri, 4 Dec 2026 21:10:00 -0800)
+
+- **يين "لا أعلم" و"لا أتذكر".. الكونغرس ينشر نص شهادة رئيس شركة إنفيديا**: [Link](https://www.aljazeera.net/news/2026/12/5/%D9%8A%D9%8A%D9%86-%D9%84%D8%A7-%D8%A3%D8%B9%D9%84%D9%85-%D9%88%D9%84%D8%A7-%D8%A3%D8%AA%D8%B0%D9%83%D8%B1-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D9%8A%D9%86%D8%B4%D8%B1-%D9%86%D8%B5)
+- **200 "لا أعرف" و"لا أذكر".. كيف راوغ هوانغ مجلس النواب؟**: [Link](https://www.skynewsarabia.com/world/1909149-200-%D9%84%D8%A7-%D8%A3%D8%B9%D8%B1%D9%81-%D9%88-%D9%84%D8%A7-%D8%A3%D8%B0%D9%83%D8%B1-%D8%B1%D8%A7%D9%88%D8%BA-%D9%87%D9%88%D8%A7%D9%86%D8%BA-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8)
+- **بكين تندد بـ"ستار حديدي تكنولوجي" وتدافع عن حرية التصدير في مواجهة القيود الأمريكية**: [Link](https://arabic.euronews.com/2026/12/04/china-united-states-nvidia-jensen-huang-microchips-artificial-intelligence-export-co)
+
+
+### test (N/A, Fri, 4 Dec 2026 17:40:00 -0800)
+
+- **EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say**: [Link](https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/)
+- **China space weapons test puts spotlight on Trump's Golden Dome**: [Link](https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space)
+- **Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space**: [Link](https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/)
+
+
 ### btc (N/A, Fri, 4 Dec 2026 15:20:00 -0800)
 
 - **Bitcoin hits two-year low over AI encryption fears**: [Link](https://www.bbc.com/news/articles/cw5y12262y5no)
