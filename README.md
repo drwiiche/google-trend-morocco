@@ -1,3 +1,73 @@
+### وليد الركراكي (N/A, Sun, 6 Dec 2026 08:30:00 -0800)
+
+- **قبل تعيينه رسميا.. الركراكي يختار مساعده في رين الفرنسي**: [Link](https://www.aljazeera.net/sport/2026/12/6/%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A)
+- **كونسيساو "يزاحم" الركراكي على تدريب رين الفرنسي**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%D8%A7%D8%AA/%D9%83%D9%88%D9%86%D8%B3%D9%8A%D8%B3%D8%A7%D9%88-%D9%8A%D8%B2%D8%A7%D8%AD%D9%85-%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D8%B9%D9%84%D9%89-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A/28684)
+- **ناد فرنسي يضعه ضمن حساباته.. الركراكي يقترب من العودة إلى الملعب**: [Link](https://kifache.com/468054/%D9%86%D8%A7%D8%AF-%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D9%8A%D8%B6%D8%B9%D9%87-%D8%B6%D9%85%D9%86-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D9%8A%D9%82/)
+
+
+### real madrid match (N/A, Sun, 6 Dec 2026 08:30:00 -0800)
+
+- **15e journée de Liga : Suivez Athletic Bilbao - Real Madrid EN DIRECT.**: [Link](https://www.eurosport.fr/football/la-liga/2026-2027/athletic-bilbao-real-madrid_mtc21891513/live-commentary.shtml)
+- **Real Madrid : Kylian Mbappé s’est blessé**: [Link](https://www.footmercato.net/a1884055334315378349-real-madrid-kylian-mbappe-sest-blesse)
+- **Liste des joueurs du Real Madrid contre l'Athletic Club**: [Link](https://www.realmadrid.com/fr-FR/actualites/football/equipe-premiere/convocations/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026)
+
+
+### real vs (N/A, Sun, 6 Dec 2026 08:10:00 -0800)
+
+- **Athletic Club vs Real Madrid: Spanish La Liga stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/c60rk9vvqnert)
+- **Breaking: injury keeps Mbappe out of starting line-up against Bilbao**: [Link](https://twaslnews1.twaslnews.com/8973521/)
+- **"We had no luck with refereeing decisions in the Champions League final against Madrid"**: [Link](https://www.besoccer.com/new/we-had-no-luck-with-refereeing-decisions-in-the-champions-league-final-against-madrid-1445745)
+
+
+### rca zemamra vs wydad ac (N/A, Sun, 6 Dec 2026 08:00:00 -0800)
+
+- **After a month-long break.. Wydad resume their Botola campaign with a match against Nahdat Zemamra**: [Link](https://www.elbotola.com/en/article/2026-12-05-16-44-812.html)
+- **Wydad AC visit CR Khemis Zemamra at 16:00 GMT as Matchday 9 opens**: [Link](https://sportnewsafrica.com/en/news/wydad-ac-visit-cr-khemis-zemamra-at-16-00-gmt-as-matchday-9-opens/)
+- **Wydad announces Adil El Khaloufi suffered a broken nose and will miss the match against Renaissance Zemamra**: [Link](https://www.elbotola.com/en/article/2026-12-05-23-14-869.html)
+
+
+### توتنهام ضد آرسنال (N/A, Sun, 6 Dec 2026 08:00:00 -0800)
+
+- **ما موقف مرموش؟.. التشكيل الرسمي لديربي توتنهام وآرسنال**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D9%85%D9%88%D9%82%D9%81-%D9%85%D8%B1%D9%85%D9%88%D8%B4--%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%88%D8%A7%D9%93%D8%B1%D8%B3%D9%86%D8%A7%D9%84/bltfed554b69ddda099)
+- **بطولة إنكلترا: أرتيتا يطمح لتحويل "غضب اللاعبين" إلى فوز أمام توتنهام**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261204-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D8%A3%D8%B1%D8%AA%D9%8A%D8%AA%D8%A7-%D9%8A%D8%B7%D9%85%D8%AD-%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%BA%D8%B6%D8%A8-%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D9%81%D9%88%D8%B2-%D8%A3%D9%85%D8%A7%D9%85-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85)
+- **ديكلان رايس: "عندما تسيطر على المباراة عليك حسمها"**: [Link](https://www.elbotola.com/article/2026-12-05-15-47-316.html)
+
+
+### نهضة خميس الزمامرة ضد الوداد الرياضي (N/A, Sun, 6 Dec 2026 07:50:00 -0800)
+
+- **ما القنوات الناقلة لمباراة نهضة الزمامرة والوداد في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%86%D9%87%D8%B6%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%85%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt540101dafd318890)
+- **الوداد يعلن عن قائمة اللاعبين المدعويين لمواجهة نهضة الزمامرة**: [Link](https://assabah.ma/968450.html)
+- **​غياب اضطراري في صفوف الوداد أمام نهضة الزمامرة**: [Link](https://radiomars.ma/blessure-khalloufi-wydad-zemamra/)
+
+
+### مصر (N/A, Sun, 6 Dec 2026 07:50:00 -0800)
+
+- **رجعت الشتوية.. الأرصاد: تقدم السحب الممطرة إلى القاهرة الكبرى**: [Link](https://www.youm7.com/story/2026/12/6/%D8%B1%D8%AC%D8%B9%D8%AA-%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%85%D9%85%D8%B7%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89/7645236)
+- **"رجعت الشتوية".. أمطار متفاوتة وسحب رعدية في مصر (فيديو)**: [Link](https://www.eremnews.com/environment/g78ogul)
+- **تحذير عاجل من الأرصاد الجوية عن طقس الساعات المقبلة.. ما القصة؟**: [Link](https://twaslnews1.twaslnews.com/8967331/)
+
+
+### tottenham – arsenal (N/A, Sun, 6 Dec 2026 07:40:00 -0800)
+
+- **Team news: Rice, Havertz and Eze start the derby**: [Link](https://www.arsenal.com/news/team-news-rice-havertz-and-eze-start-the-derby-a26SR1O39zJQ)
+- **Paddy Power Tottenham v Arsenal Offer | Get 50/1 for Over 0.5 Goals**: [Link](https://www.live-darts.com/betting-offers/paddy-power-spurs-arsenal-welcome-offer-dec-2026/)
+- **Tottenham vs Arsenal: Will Spurs close the gap? Does derby still matter to their rivals? - The Athletic**: [Link](https://www.nytimes.com/athletic/7836748/2026/12/06/tottenham-arsenal-north-london-derby-de-zerbi-arteta/)
+
+
+### madrid vs (N/A, Sun, 6 Dec 2026 07:40:00 -0800)
+
+- **Atlético de Madrid vs Betis: previa, predicciones y alineaciones**: [Link](https://www.si.com/es-us/atletico-de-madrid-vs-betis-previa-predicciones-y-alineaciones-6-12-2026)
+- **Un nuevo reto para el Betis tras quitarse la 'losa' del Metropolitano**: [Link](https://www.marca.com/futbol/betis/2026/12/06/nuevo-reto-betis-quitarse-losa-metropolitano.html)
+- **LaLiga EA Sports/LaLiga Hypermotion: At. Madrid – Betis / Girona – Valladolid**: [Link](https://www.pensadordeapuestas.com/laliga-ea-sports-laliga-hypermotion-at-madrid-betis-girona-valladolid/)
+
+
+### renaissance club athletic zemamra – wydad ac (N/A, Sun, 6 Dec 2026 07:20:00 -0800)
+
+- **Botola Pro : le Hassania d’Agadir renoue avec la victoire face au Wydad de Témara (2-1)**: [Link](https://radiomars.ma/fr/?p=9055)
+- **Botola Pro Inwi: quatre matchs reportés, le Wydad et l’IRT ont un coup à jouer**: [Link](https://sport.le360.ma/football/botola/botola-pro-inwi-quatre-matchs-reportes-le-wydad-et-lirt-ont-un-coup-a-jouer_Y4AWLBYENRBHJEXLG3EREDHMNQ/)
+- **Botola : le Wydad et l'Ittihad de Tanger entendent se rapprocher de la tête du classement**: [Link](https://lematin.ma/sports/botola-le-wydad-et-littihad-de-tanger-visent-la-tete-du-classement/379341)
+
+
 ### منخفض جوي (N/A, Sat, 5 Dec 2026 23:40:00 -0800)
 
 - **بالأرقام.. ملخص التأثيرات المتوقعة للمنخفض الجوي المصنف من الدرجة الثالثة**: [Link](http://www.arabiaweather.com/ar/content/%D8%A8%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%85%D9%84%D8%AE%D8%B5-%D8%A7%D9%84%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%84%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D9%86%D9%81-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9)
