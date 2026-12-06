@@ -1,3 +1,73 @@
+### classement atlético madrid – real betis balompié (N/A, Sun, 6 Dec 2026 14:20:00 -0800)
+
+- **Preview: Atletico Madrid vs Real Betis - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/atletico-madrid/race-for-the-la-liga-title/preview/atletico-vs-betis-prediction-team-news-lineups_610568.html)
+- **ATLETICO DE MADRID Vs. REAL BETIS BALOMPIE Liga EA Sport 26/27, MATCHDAY 15 (12.06.26)**: [Link](https://www.reutersconnect.com/item/atletico-de-madrid-vs-real-betis-balompie-liga-ea-sport-2627-matchday-15-120626/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDAyWU5US0o)
+- **Atlético Madrid Vs Real Betis: Real Betis won 6-5 after an 11-goal thriller in Madrid**: [Link](https://twaslnews1.twaslnews.com/8998595/)
+
+
+### classement olympique de marseille – ogc nice (N/A, Sun, 6 Dec 2026 14:10:00 -0800)
+
+- **Un éclair pour une place de dauphin : Pierre-Emile Höjbjerg offre à l'OM une victoire sur le gong contre Nice**: [Link](https://www.lequipe.fr/Football/Actualites/Un-eclair-pour-une-place-de-dauphin-pierre-emile-hojbjerg-offre-a-l-om-une-victoire-sur-le-gong-contre-nice/1748973)
+- **OM - OGC Nice : les notes du match**: [Link](https://www.footmercato.net/a5042459501627837140-om-ogc-nice-les-notes-du-match)
+- **Soirée contrastée pour les joueurs arabes : Abdelmonem et le duo marocain brillent, Gouiri et Boudaoui déçoivent**: [Link](https://www.goal.com/fr/news/soiree-contrastee-pour-les-joueurs-arabes-abdelmonem-et-le-duo-marocain-brillent-gouiri-et-boudaoui-decoivent/blt7ef586e384cc8f13)
+
+
+### ac milan (N/A, Sun, 6 Dec 2026 14:10:00 -0800)
+
+- **GdS: A chance to go second – Moreira and Rabiot lead Milan’s mission under Ancelotti’s gaze**: [Link](https://sempremilan.com/moreira-rabiot-mission-second-ancelotti-gaze)
+- **Video: Late bicycle kick hands Milan precious win in the Serie A title race**: [Link](https://twaslnews1.twaslnews.com/8997445/)
+- **Licensable picture: AC Milan v Parma Calcio - Serie A 2026/27**: [Link](https://www.reutersconnect.com/item/ac-milan-v-parma-calcio-serie-a-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFIwNTNKSQ)
+
+
+### الفتح الرباطي ضد اتحاد طنجة (N/A, Sun, 6 Dec 2026 13:00:00 -0800)
+
+- **اتحاد طنجة يفرض التعادل على الفتح**: [Link](https://www.hespress.com/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B7%D9%86%D8%AC%D8%A9-%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%AA%D8%AD-1851792.html)
+- **الفتح الرياضي واتحاد طنجة في مواجهة بطموحات متباينة**: [Link](https://radiomars.ma/%D8%A7%D9%84%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A-%D9%88%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B7%D9%86%D8%AC%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D8%B7/)
+- **البطولة: الفتح الرياضي يتعادل سلبا مع اتحاد طنجة – اليوم 24**: [Link](https://alyaoum24.com/2062914.html)
+
+
+### wetter morgen (N/A, Sun, 6 Dec 2026 12:40:00 -0800)
+
+- **Wetterwoche im Schnellcheck: Wind, Regen und Schnee bringen ab Dienstag Wetterumschwung**: [Link](https://www.n-tv.de/panorama/Wind-Regen-und-Schnee-bringen-ab-Dienstag-Wetterumschwung-id31615422.html)
+- **Wetter - In der Nacht meist bedeckt - örtlich Glatteis möglich**: [Link](https://www.deutschlandfunk.de/in-der-nacht-meist-bedeckt-oertlich-glatteis-moeglich-102.html)
+- **Offenbach | Vorsicht Autofahrer: Mancherorts Glatteisgefahr ab Dienstag**: [Link](https://www.radiobielefeld.de/nachrichten/nrw-und-die-welt/offenbach-vorsicht-autofahrer-mancherorts-glatteisgefahr-ab-dienstag.html)
+
+
+### météo demain (N/A, Sun, 6 Dec 2026 12:00:00 -0800)
+
+- **Alerte météo. Temps froid et fortes pluies dans certaines provinces dès ce lundi 7 décembre**: [Link](https://medias24.com/2026/12/06/alerte-meteo-vigilance-orange-bulletin-239-2026-1799324/)
+- **Bulletin d’alerte : pluies et froid annoncés dans plusieurs provinces du Maroc**: [Link](https://www.leconomiste.com/flash-infos/bulletin-dalerte-pluies-et-froid-annonces-dans-plusieurs-provinces-du-maroc/)
+- **Alerte météo : Jusqu’à 35 mm de pluie et gelées jusqu’à -6 °C dès lundi**: [Link](https://h24info.ma/maroc/alerte-meteo-jusqua-35-mm-de-pluie-et-gelees-jusqua-6-c-des-lundi/)
+
+
+### الطقس غدًا (N/A, Sun, 6 Dec 2026 12:00:00 -0800)
+
+- **حالة الطقس اليوم الإثنين 7 ديسمبر.. أمطار غزيرة ورعدية وتحذير لهذه المحافظات**: [Link](https://www.youm7.com/story/2026/12/7/%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-7-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1/7645050)
+- **أمواج تصل إلى 4 أمتار.. الأرصاد تحذر من استمرار فرص سقوط الأمطار الغزيرة**: [Link](https://www.youlyou.com/111041)
+- **درجات الحرارة المتوقعة الأحد في مدن مصرية وعربية وعالمية**: [Link](https://www.akhbrna.ae/services/drjat-alhrara-almtwqaa-alahd-fy/)
+
+
+### classement getafe – valencia club de fútbol (N/A, Sun, 6 Dec 2026 12:00:00 -0800)
+
+- **Getafe vs Valencia: Spanish La Liga stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cwe85n33yx80t)
+- **Danjuma: "We have to build on this result"**: [Link](https://onefootball.com/en/news/danjuma-we-have-to-build-on-this-result-43911049)
+- **Danjuma ends 14-month goal drought with a brace at Getafe**: [Link](https://www.tufutbolero.com/en/news/danjuma-ends-14-month-goal-drought-with-a-brace-at-getafe-70684c)
+
+
+### weather tomorrow (N/A, Sun, 6 Dec 2026 11:50:00 -0800)
+
+- **Maui Weather Forecast for December 06, 2026**: [Link](https://mauinow.com/2026/12/06/maui-weather-forecast-for-december-06-2026/)
+- **Hawaii County Weather Forecast for December 06, 2026**: [Link](https://bigislandnow.com/2026/12/05/hawaii-county-weather-forecast-for-december-06-2026/)
+- **Maui Weather Forecast for December 05, 2026**: [Link](https://mauinow.com/2026/12/05/maui-weather-forecast-for-december-05-2026/)
+
+
+### fus rabat – ittihad tanger (N/A, Sun, 6 Dec 2026 11:50:00 -0800)
+
+- **Line-ups FUS Rabat vs Ittihad Riadi Tanger: team news and injuries | Moroccan Botola**: [Link](https://m.dongqiudi.com/en/lineups/54583128)
+- **FUS Rabat vs Ittihad Riadi Tanger Prediction Market Odds – Yes/No Contract Fair Value & Strategy | All Football**: [Link](https://m.dongqiudi.com/en/prediction-markets/match/54583128)
+- **FUS Rabat vs Ittihad Tanger Live Stream – Where to Watch Botola Pro Free in HD | All Football**: [Link](https://m.dongqiudi.com/en/live/4632895)
+
+
 ### وليد الركراكي (N/A, Sun, 6 Dec 2026 08:30:00 -0800)
 
 - **قبل تعيينه رسميا.. الركراكي يختار مساعده في رين الفرنسي**: [Link](https://www.aljazeera.net/sport/2026/12/6/%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A)
