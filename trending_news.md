@@ -1,3 +1,66 @@
+### منخفض جوي (N/A, Sat, 5 Dec 2026 23:40:00 -0800)
+
+- **بالأرقام.. ملخص التأثيرات المتوقعة للمنخفض الجوي المصنف من الدرجة الثالثة**: [Link](http://www.arabiaweather.com/ar/content/%D8%A8%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%85%D9%84%D8%AE%D8%B5-%D8%A7%D9%84%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%84%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D9%86%D9%81-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9)
+- **تحذير من أمطار غزيرة وفيضانات خلال الأيام المقبلة.. الشرطة تنشر قائمة بالمناطق المعرّضة للخطر وتدعو للحذر**: [Link](https://kul-alarab.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D9%86%D8%B4%D8%B1-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%85/1133457)
+- **الأردن على موعد مع عاصفة قطبية .. رياح تلامس 100 كم وأمطار غزيرة وفرص للثلوج**: [Link](https://twaslnews1.twaslnews.com/8933826/)
+
+
+### hibapress (N/A, Sat, 5 Dec 2026 23:10:00 -0800)
+
+- **أمن انزكان يوقف طبيبا ضمن عصابة تتاجر في الشواهد الطبية**: [Link](https://ar.le360.ma/societe/WGBK2KXG7FCIHLYK7RR4LVP4HY/)
+- **المغرب: كمين أمني يطيح بطبيب ووسيطين.. كيف تورطوا في التزوير؟**: [Link](https://www.okaz.com.sa/variety/na/2278493)
+- **إنزكان: إيداع طبيب وشخصين السجن بتهمة التلاعب في الشواهد الطبية**: [Link](https://daralkhabar.com/%D8%A5%D9%86%D8%B2%D9%83%D8%A7%D9%86-%D8%A5%D9%8A%D8%AF%D8%A7%D8%B9-%D8%B7%D8%A8%D9%8A%D8%A8-%D9%88%D8%B4%D8%AE%D8%B5%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A8%D8%AA%D9%87%D9%85%D8%A9-%D8%A7/)
+
+
+### match football féminin france maroc (N/A, Sat, 5 Dec 2026 23:00:00 -0800)
+
+- **Football : la victoire facile de l’équipe de France féminine face au Maroc ne lève pas toutes les incertitudes**: [Link](https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html)
+- **Match amical: Composition des Lionnes de l’Atlas face à la France**: [Link](https://frmf.ma/fr/articles/match-amical-composition-des-lionnes-de-latlas-face-a-la-france)
+- **France-Maroc: les Bleues terminent l'année sur un carton, Joseph et Mateo brillent**: [Link](https://rmcsport.bfmtv.com/football/feminin/equipe-de-france-feminine/direct-france-maroc-suivez-en-live-le-match-amical-des-bleues-a-sochaux_LS-202612050324.html)
+
+
+### علم الأرصاد الجوية (N/A, Sat, 5 Dec 2026 22:30:00 -0800)
+
+- **حتى الاثنين.. خريطة المحافظات الأكثر تعرضًا للأمطار وموعد تحسن الأحوال الجوية**: [Link](https://twaslnews1.twaslnews.com/8943362/)
+- **درجات الحرارة المتوقعة الأحد في مدن مصرية وعربية وعالمية**: [Link](https://www.akhbrna.ae/services/drjat-alhrara-almtwqaa-alahd-fy/)
+- **الأرصاد المصرية تحذر من أسبوع قاسٍ.. أمطار رعدية وحبات برد**: [Link](https://www.alhadath.net/egypt/2026/12/06/%D8%A7%D9%84%D8%A7%D8%B1%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D9%82%D8%A7%D8%B3-%D8%A7%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%AD%D8%A8%D8%A7%D8%AA-%D8%A8%D8%B1%D8%AF-%D9%88%D8%A7%D9%85%D9%88%D8%A7%D8%AC-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D9%89-4-%D8%A7%D9%85%D8%AA%D8%A7%D8%B1)
+
+
+### إسبانيول (N/A, Sat, 5 Dec 2026 22:20:00 -0800)
+
+- **صدمة كتالونية.. الرباط الصليبي يزيد أحزان باريس**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D8%AF%D9%85%D8%A9-%D9%83%D8%AA%D8%A7%D9%84%D9%88%D9%86%D9%8A%D8%A9--%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%A8%D9%8A-%D9%8A%D8%B2%D9%8A%D8%AF-%D8%A7%D9%94%D8%AD%D8%B2%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3/blte98342468960e377)
+- **ضربة موجعة لإسبانيول.. جابرييل موسكاردو ينهي موسمه بسبب إصابة بقطع في الرباط الصليبي**: [Link](https://twaslnews1.twaslnews.com/8921806/)
+- **إسبانيول يعلن إصابة غابرييل موسكاردو بتمزق في الرباط الصليبي**: [Link](https://www.elbotola.com/article/2026-12-05-19-05-658.html)
+
+
+### ياسر زبيري (N/A, Sat, 5 Dec 2026 22:10:00 -0800)
+
+- **بالفيديو.. رابطة الليجا تحتفل بالزابيري للمرة الثانية في شهرين**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D8%AC%D8%A7-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%A7%D9%84%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B4%D9%87%D8%B1%D9%8A%D9%86/blt0532dbb4f32cb61a)
+- **زابيري أفضل لاعب في نونبر بـ"الليغا"**: [Link](https://www.hespress.com/%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D8%A3%D9%81%D8%B6%D9%84-%D9%84%D8%A7%D8%B9%D8%A8-%D9%81%D9%8A-%D9%86%D9%88%D9%86%D8%A8%D8%B1-%D8%A8%D9%80%D8%A7%D9%84%D9%84%D9%8A%D8%BA%D8%A7-1850729.html)
+- **اختيار الزابيري أفضل لاعب بـ”الليغا” خلال نونبر.. وحمد الله يحقق رقما تاريخيا بالدوري السعودي**: [Link](https://al3omk.com/1216991.html)
+
+
+### محمد وهبي (N/A, Sat, 5 Dec 2026 21:30:00 -0800)
+
+- **وهبي يكشف تفاصيل العلاقة بين آيت بنيدر و الزهواني**: [Link](https://radiomars.ma/%D9%88%D9%87%D8%A8%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A2%D9%8A%D8%AA-%D8%A8%D9%86%D9%8A%D8%AF%D8%B1/)
+- **محمد وهبي: وجود لاعبي المنتخب الأول مع الأولمبي ليس موضوعا للمساومة**: [Link](https://www.almountakhab.com/node/16233721)
+- **اسم ثقيل يعود للواجهة.. تحرك مغربي قبل موقعة السنغال**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%B3%D9%85-%D8%AB%D9%82%D9%8A%D9%84-%D9%8A%D8%B9%D9%88%D8%AF-%D9%84%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9--%D8%AA%D8%AD%D8%B1%D9%83-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84/blta09a4291a185d627)
+
+
+### الصحراء الغربية (N/A, Sat, 5 Dec 2026 21:20:00 -0800)
+
+- **الانتخابات الفرنسية: لوبان تدعم سيادة المغرب على الصحراء الغربية وترغب بـ"تطبيع العلاقات" مع الجزائر**: [Link](https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261203-%D9%85%D8%A7%D8%B1%D9%8A%D9%86-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9)
+- **فرنسا.. لوبان تتعهد بإلغاء الاعتراف بفلسطين إذا فازت بالرئاسة**: [Link](https://www.aljazeera.net/news/2026/12/3/%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D8%AA%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D9%81)
+- **مارين لوبان: رغم توفير الدعم للبوليساريو .. الجزائر تعلم أن الصحراء مغربية**: [Link](https://www.hespress.com/%D9%85%D8%A7%D8%B1%D9%8A%D9%86-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D8%B1%D8%BA%D9%85-%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D9%84%D9%84%D8%A8%D9%88%D9%84%D9%8A%D8%B3%D8%A7%D8%B1-1850395.html)
+
+
+### test (N/A, Sat, 5 Dec 2026 19:10:00 -0800)
+
+- **China Tested a Space-Based Weapon, U.S. Official Says**: [Link](https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html)
+- **China's 'brazen' weapon test lifts veil on space warfare, US admiral says**: [Link](https://www.reuters.com/business/aerospace-defense/chinas-brazen-weapon-test-lifts-veil-space-warfare-us-admiral-says-2026-12-05/)
+- **Chinese satellite offers clues to Beijing’s space weapons ambitions**: [Link](https://spacenews.com/chinese-satellite-offers-clues-to-beijings-space-weapons-ambitions/)
+
+
 ### مصفاة النفط (N/A, Sat, 5 Dec 2026 15:30:00 -0800)
 
 - **مشروع نفطي عملاق يضع المغرب ضمن الوجهات الاستثمارية للمجموعة النيجيرية "دانغوتي" - تليكسبريس**: [Link](https://telexpresse.com/515769.html)
