@@ -1,3 +1,73 @@
+### مصفاة النفط (N/A, Sat, 5 Dec 2026 15:30:00 -0800)
+
+- **مشروع نفطي عملاق يضع المغرب ضمن الوجهات الاستثمارية للمجموعة النيجيرية "دانغوتي" - تليكسبريس**: [Link](https://telexpresse.com/515769.html)
+- **مجموعة نيجيرية تدرس إنشاء مصفاة نفط عملاقة في مصر بطاقة 700 ألف برميل يوميا**: [Link](https://www.youm7.com/story/2026/12/5/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%B5%D9%81%D8%A7%D8%A9-%D9%86%D9%81%D8%B7-%D8%B9%D9%85%D9%84%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9/7644065)
+- **طلبات اكتتاب بـ 5.85 تريليون نيرة في طرح مصفاة "دانجوتي"**: [Link](https://almashhadalaraby.com/news/596288)
+
+
+### rapatriement (N/A, Sat, 5 Dec 2026 14:50:00 -0800)
+
+- **Le Maroc mobilise onze rotations aériennes pour le rapatriement de 2.800 Sénégalais**: [Link](https://h24info.ma/maroc/le-maroc-mobilise-onze-rotations-aeriennes-pour-le-rapatriement-de-2-800-senegalais/)
+- **Drames de pirogues sénégalaises au large de la Mauritanie : 2 800 Sénégalais accueillis dans des centres d’hébergement à Dakhla**: [Link](https://www.maroc-hebdo.com/article/drames-de-pirogues-senegalaises-au-large-de-la-mauritanie-2-800-senegalais-accueillis-dans-des-centres-dhebergement-a-dakhla)
+- **Dakhla : le Sénégal annonce le calendrier du retour de ses ressortissants**: [Link](https://www.thiesinfo.com/Dakhla-le-Senegal-annonce-le-calendrier-du-retour-de-ses-ressortissants_a15519.html)
+
+
+### fc barcelona vs rc celta de vigo standings (N/A, Sat, 5 Dec 2026 14:20:00 -0800)
+
+- **Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead**: [Link](https://www.bbc.com/sport/football/live/cwdr1z4162p2t)
+- **'We are the best team in the world' | Adeyemi after Barca's dominant win vs. Celta Vigo | ESPN FC**: [Link](https://www.espn.com/video/clip/_/id/50696729/we-best-team-world-adeyemi-barca-dominant-win-vs-celta-vigo-espn-fc)
+- **The squad to face Celta**: [Link](https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta)
+
+
+### barca vs celta vigo (N/A, Sat, 5 Dec 2026 14:20:00 -0800)
+
+- **Un diciembre con tres competiciones**: [Link](https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4615401/un-diciembre-con-tres-competiciones)
+- **El calendario de los próximos 5 partidos del Barcelona tras ganarle 4-1 al Celta de Vigo**: [Link](https://www.si.com/es-us/el-calendario-de-los-proximos-5-partidos-del-barcelona-tras-ganarle-4-1-al-celta-de-vigo)
+- **Un diciembre que puede marcar una temporada: el Barça, ante un fin de año sin tregua**: [Link](https://www.elnacional.cat/es/deportes/diciembre-puede-marcar-temporada-barca-fin-ano-sin-tregua_1734104_102.html)
+
+
+### classement brentford – manchester city (N/A, Sat, 5 Dec 2026 14:10:00 -0800)
+
+- **Brentford 1-1 Manchester City, Premier League : City gâche tout à Brentford**: [Link](https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/brentford-manchester-city-live/691427)
+- **Premier League : Manchester City se fait surprendre sur la pelouse de Brentford**: [Link](https://www.footmercato.net/a3304432966905506741-premier-league-manchester-city-se-fait-surprendre-sur-la-pelouse-de-brentford)
+- **Brentford - Manchester City : Revivez le nul concédé sur le fil par les Skyblues sur une boulette**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/brentford-manchester-city_mtc21883102/live-commentary.shtml)
+
+
+### ayyoub bouaddi (N/A, Sat, 5 Dec 2026 14:10:00 -0800)
+
+- **Ayyoub Bouaddi wins Manchester City’s Player of the Month award**: [Link](https://en.yabiladi.com/articles/details/209714/ayyoub-bouaddi-wins-manchester-city.html)
+- **Maresca continues to praise El Aynaoui: "It is a pleasure to have a player like him"**: [Link](https://www.elbotola.com/en/article/2026-12-04-11-00-83.html)
+- **Bouaddi voted Etihad Player of the Month**: [Link](https://www.mancity.com/news/mens/ayyoub-bouaddi-has-been-voted-the-etihad-player-of-the-month-for-november-63931987)
+
+
+### barca match (N/A, Sat, 5 Dec 2026 13:40:00 -0800)
+
+- **Concern for Hansi Flick? Barcelona star finished Celta Vigo clash ‘a bit banged up’**: [Link](https://sports.yahoo.com/soccer/articles/concern-hansi-flick-barcelona-star-225600355.html)
+- **Barcelona suffer Pedri injury scare ahead of Champions League clash with Man City**: [Link](https://www.barcablaugranes.com/barcelona-la-liga/140074/suffer-pedri-injury-scare-champions-league-clash-with-man-city)
+- **Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead**: [Link](https://www.bbc.com/sport/football/live/cwdr1z4162p2t)
+
+
+### gavi (N/A, Sat, 5 Dec 2026 13:30:00 -0800)
+
+- **Doble recompensa para Gavi: sale de titular y se estrena como goleador**: [Link](https://www.marca.com/futbol/barcelona/2026/12/05/doble-recompensa-gavi-sale-titular-estrena-goleador.html)
+- **Sorpresa: el consejo del padre de la estrella del Barcelona, detrás de su espectacular gol**: [Link](https://es-us.noticias.yahoo.com/deportes/sorpresa-consejo-padre-estrella-barcelona-225423695.html)
+- **Gavi, de prodigio a revulsivo**: [Link](https://elpais.com/deportes/futbol/2026-12-05/gavi-de-prodigio-a-revulsivo.html)
+
+
+### city (N/A, Sat, 5 Dec 2026 13:10:00 -0800)
+
+- **Omaha City Council agenda notes for December 8**: [Link](https://www.wowt.com/2026/12/05/omaha-city-council-agenda-notes-december-8/)
+- **Kansas City asks residents to help set budget priorities amid $140 million shortfall**: [Link](https://www.kctv5.com/2026/12/05/kansas-city-asks-residents-help-set-budget-priorities-amid-140-million-shortfall/)
+- **Let your voice be heard at upcoming meetings on Kansas City 2028 budget**: [Link](https://www.yahoo.com/news/politics/articles/let-voice-heard-upcoming-meetings-164803936.html)
+
+
+### الجيش الملكي (N/A, Sat, 5 Dec 2026 12:50:00 -0800)
+
+- **كيف يرى حسام البدري مواجهة أهلي طرابلس والجيش الملكي؟**: [Link](https://www.aljazeera.net/sport/2026/12/5/%D9%83%D9%8A%D9%81-%D9%8A%D8%B1%D9%89-%D8%AD%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D8%AF%D8%B1%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A3%D9%87%D9%84%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3)
+- **مدرب الجيش الملكي: متحمسون لهزم الأهلي والعودة بالنقاط الثلاث**: [Link](https://radiomars.ma/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%85%D8%AA%D8%AD%D9%85%D8%B3%D9%88%D9%86-%D9%84%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A/)
+- **كاس الكاف: ليفار خسرو مع اهلي طرابلس فليبيا**: [Link](https://www.goud.ma/%D9%83%D8%A7%D8%B3-%D8%A7%D9%84%D9%83%D8%A7%D9%81-%D9%84%D9%8A%D9%81%D8%A7%D8%B1-%D8%AE%D8%B3%D8%B1%D9%88-%D9%85%D8%B9-%D8%A7%D9%87%D9%84%D9%8A-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D9%81%D9%84%D9%8A-1058860/)
+
+
 ### nottm forest – brighton (N/A, Sat, 5 Dec 2026 09:20:00 -0800)
 
 - **Nottingham Forest vs Brighton LIVE! Premier League match updates, news and score**: [Link](https://www.skysports.com/football/live-blog/13619584/nottingham-forest-vs-brighton-live-premier-league-match-updates-news-and-score)
