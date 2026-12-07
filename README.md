@@ -1,3 +1,17 @@
+### test (N/A, Sun, 6 Dec 2026 18:10:00 -0800)
+
+- **EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say**: [Link](https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/)
+- **China's space weapons test puzzles analysts**: [Link](https://www.axios.com/2026/12/03/china-space-weapons-test-reaction)
+- **Top U.S. Pacific commander confirms China fired a weapon from orbit**: [Link](https://spacenews.com/top-u-s-pacific-commander-confirms-china-fired-a-weapon-from-orbit/)
+
+
+### المديرية العامة للضرائب (N/A, Sun, 6 Dec 2026 11:40:00 -0800)
+
+- **المديرية العامة للضرائب تدعو إلى الاستفادة من تدابير التسوية الجبائية الطوعية وإلغاء الديون الجبائية قبل 31 ديسمبرالجاري**: [Link](https://www.elbilad.net/national/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D8%A9-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D8%B9%D9%8A%D8%A9-%D9%88%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D9%82%D8%A8%D9%84-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A-146865)
+- **تسوية جبائية جديدة في 2027.. ضريبة موحدة بـ 12% لهذه الفئة**: [Link](https://www.echoroukonline.com/%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%AC%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-2027-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D8%A8%D9%80-12)
+- **وزارة المالية تحدد تدابير التسوية الجبائية وآليات تسديد الديون**: [Link](https://www.algeriedirect.dz/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AF%D8%AF-%D8%AA%D8%AF%D8%A7%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC/)
+
+
 ### classement atlético madrid – real betis balompié (N/A, Sun, 6 Dec 2026 14:20:00 -0800)
 
 - **Preview: Atletico Madrid vs Real Betis - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/atletico-madrid/race-for-the-la-liga-title/preview/atletico-vs-betis-prediction-team-news-lineups_610568.html)
