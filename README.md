@@ -1,3 +1,73 @@
+### إيطاليا تحت 17 ضد البرازيل تحت 17 (N/A, Mon, 7 Dec 2026 06:20:00 -0800)
+
+- **كأس العالم تحت 17 سنة 2026 - نيانغ: مالي تضع نصب عينيها التتويج باللقب**: [Link](https://www.cafonline.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D8%AD%D8%AA-17-%D8%B3%D9%86%D8%A9-2026-%D9%86%D9%8A%D8%A7%D9%86%D8%BA-%D9%85%D8%A7%D9%84%D9%8A-%D8%AA%D8%B6%D8%B9-%D9%86%D8%B5%D8%A8-%D8%B9%D9%8A%D9%86%D9%8A%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D8%A8%D8%A7%D9%84%D9%84%D9%82%D8%A8/)
+- **مونديال "U17".. غياب عربي عن ربع النهائي وست منتخبات تبحت عن لقبها الأول**: [Link](https://radiomars.ma/%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-u17-%D8%BA%D9%8A%D8%A7%D8%A8-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B9%D9%86-%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%88%D8%B3%D8%AA/)
+- **كأس العالم لأقل من 17 سنة - قطر 2026 (ربع النهائي).. قمم كروية واعدة في سباق بلوغ المربع الذهبي**: [Link](https://2m.ma/fr/news/%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D8%A3%D9%82%D9%84-%D9%85%D9%86-17-%D8%B3%D9%86%D8%A9-%D9%82%D8%B7%D8%B1-2026-%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%82%D9%85%D9%85-%D9%83%D8%B1%D9%88%D9%8A%D8%A9-%D9%88%D8%A7%D8%B9%D8%AF%D8%A9-20261206)
+
+
+### vincent bolloré (N/A, Mon, 7 Dec 2026 06:10:00 -0800)
+
+- **Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo**: [Link](https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html)
+- **Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo**: [Link](https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html)
+- **Procès Bolloré : cette phrase des juges d'instruction qui disent tout des accusations de corruption**: [Link](https://www.linternaute.com/actualite/societe/11318669-cette-phrase-des-juges-d-instruction-qui-disent-tout-des-accusations-de-corruption/)
+
+
+### مانشستر سيتي (N/A, Mon, 7 Dec 2026 06:10:00 -0800)
+
+- **"نعم.. نعم.. نعم".. فليك يحلم بتدريب نجم السيتي.. ويكشف عن لاعب برشلونة الذي لا يُمس!**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%86%D8%B9%D9%85--%D9%86%D8%B9%D9%85--%D9%86%D8%B9%D9%85--%D9%81%D9%84%D9%8A%D9%83-%D9%8A%D8%AD%D9%84%D9%85-%D8%A8%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%AA%D9%8A--%D9%88%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D8%B0%D9%8A-%D9%84%D8%A7-%D9%8A%D9%8F%D9%85%D8%B3/blt6ac3a8666d824b7a)
+- **قبل مواجهة دوري الأبطال.. مليار يورو يكشف فجوة الإنفاق بين برشلونة والسيتي**: [Link](https://www.aljazeera.net/sport/2026/12/7/%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D9%8A%D9%88%D8%B1%D9%88)
+- **دوري أبطال أوروبا: لحظة غوردون اقتربت مع برشلونة بزيارة مانشستر سيتي**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261207-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%84%D8%AD%D8%B8%D8%A9-%D8%BA%D9%88%D8%B1%D8%AF%D9%88%D9%86-%D8%A7%D9%82%D8%AA%D8%B1%D8%A8%D8%AA-%D9%85%D8%B9-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%A8%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A)
+
+
+### أمطار وثلوج (N/A, Mon, 7 Dec 2026 05:50:00 -0800)
+
+- **أمطار وثلوج مرتقبة بمناطق مغربية**: [Link](https://www.hespress.com/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%AB%D9%84%D9%88%D8%AC-%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9-%D8%A8%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-2-1851907.html)
+- **نشرة إنذارية.. أمطار أو زخات مطرية قوية محليا وطقس بارد مرتقبان من الاثنين إلى الأربعاء بعدة مناطق بالمملكة**: [Link](https://maadialna.ma/ar/nshrt-andharyt-amtar-aw-zkhat-mtryt-qwyt-mhlya-wtqs-bard-mrtqban-mn-alathnyn-aly-alarba-bdt-mnatq)
+- **الشتا والبرد والجريحة.. أمطار قوية وحرارة تحت الصفر في عدة مناطق**: [Link](https://kifache.com/468534/%D8%A7%D9%84%D8%B4%D8%AA%D8%A7-%D9%88%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D9%88%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D8%AD%D8%A9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%82%D9%88%D9%8A%D8%A9-%D9%88%D8%AD%D8%B1%D8%A7/)
+
+
+### italie u-17 – brésil u-17 (N/A, Mon, 7 Dec 2026 05:30:00 -0800)
+
+- **Italie U-17 - Brésil U-17 en direct - Coupe du monde -17 ans : Football Scores & Résultats - 07/12/2026**: [Link](https://www.eurosport.fr/football/coupe-du-monde-17-ans/2026/italie-u-17-bresil-u-17_mtc21873780/live.shtml)
+- **L’Italie face à un monument du football pour une place dans le dernier carré de la Coupe du Monde**: [Link](https://www.calciomio.fr/litalie-face-a-un-monument-du-football-pour-une-place-dans-le-dernier-carre-de-la-coupe-du-monde-id-183452)
+- **Italie U17 contre Brésil U17 : Aperçu du match : Score prévu, compositions des équipes et lien de diffusion en direct.**: [Link](https://www.vietnam.vn/fr/nhan-dinh-u17-y-vs-u17-brazil-du-doan-ty-so-doi-hinh-va-link-xem-truc-tiep)
+
+
+### achraf hakimi (N/A, Mon, 7 Dec 2026 05:30:00 -0800)
+
+- **Achraf: "Hubo contactos con España, pero siempre quise jugar con Marruecos"**: [Link](https://www.marca.com/futbol/2026/12/07/achraf-hubo-contactos-espana-siempre-quise-jugar-marruecos.html)
+- **«Nunca pensé en jugar con España»: Achraf Hakimi desvela por qué eligió Marruecos**: [Link](https://es-us.noticias.yahoo.com/deportes/pens%C3%A9-jugar-espa%C3%B1a-achraf-hakimi-102443913.html)
+- **Achraf Hakimi, nacido en Madrid: "Mi cultura es marroquí: en casa hablamos, comíamos marroquí, yo soy musulmán practicante. Hubo contactos con España pero siempre me gustó jugar con Marruecos"**: [Link](https://www.sport.es/es/noticias/futbol/achraf-hakimi-nacido-madrid-cultura-marruecos-137235029)
+
+
+### إلهام علييف (N/A, Mon, 7 Dec 2026 05:10:00 -0800)
+
+- **تصريحات علييف أمام ترمب تدفع إيران لاستدعاء سفير أذربيجان**: [Link](https://www.aljazeera.net/news/2026/12/7/%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%B9%D9%84%D9%8A%D9%8A%D9%81-%D8%A3%D9%85%D8%A7%D9%85-%D8%AA%D8%B1%D9%85%D8%A8-%D8%AA%D8%AF%D9%81%D8%B9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86)
+- **أذربيجان تسلم إيران مذكرة احتجاج على تصريحات نائب برلماني**: [Link](https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A3%D8%B0%D8%B1%D8%A8%D9%8A%D8%AC%D8%A7%D9%86-%D8%AA%D8%B3%D9%84%D9%85-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D8%B9%D9%84%D9%89-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A/4148268)
+- **تصريحات الرئيس الأذري في البيت الأبيض تفجر أزمة دبلوماسية مع إيران**: [Link](https://middle-east-online.com/%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D8%B0%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%AA%D9%81%D8%AC%D8%B1-%D8%A3%D8%B2%D9%85%D8%A9-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%85%D8%B9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86)
+
+
+### المنتخب (N/A, Mon, 7 Dec 2026 05:00:00 -0800)
+
+- **أسود القاعة في اختبار آسيوي بالكويت.. الدكيك يجهز "الجيل الذهبي" لعبور حاجز ربع نهائي المونديال**: [Link](https://radiomars.ma/%D8%A3%D8%B3%D9%88%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A2%D8%B3%D9%8A%D9%88%D9%8A-%D8%A8%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D9%84/)
+- **الكويت تختبر منتخب "فوتسال المغرب"**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-1851741.html)
+- **الكويت.. مباراتان وديتان للمنتخب الوطني المغربي لكرة القدم داخل القاعة ونظيره الكويتي يومي 7 و 9 دجنبر**: [Link](https://2m.ma/ar/news/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D8%A7%D9%86-%D9%88%D8%AF%D9%8A%D8%AA%D8%A7%D9%86-%D9%84%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%AF%D8%A7%D8%AE%D9%84-20261206)
+
+
+### نقابة (N/A, Mon, 7 Dec 2026 04:20:00 -0800)
+
+- **آسفي .. نقابة “ك د ش” تطالب بإعادة النظر في تدبير المصايد الوطنية**: [Link](https://albahrnews.com/%D8%A2%D8%B3%D9%81%D9%8A-%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D9%83-%D8%AF-%D8%B4-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D8%B1-%D9%81%D9%8A/)
+- **الكونفدرالية تراسل مزواري ملتمسة إنهاء التنقل المكلف للمشاركة في قرعة الأخطبوط**: [Link](https://albahrnews.com/%D8%A7%D9%84%D9%83%D9%88%D9%86%D9%81%D8%AF%D8%B1%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B1%D8%A7%D8%B3%D9%84-%D9%85%D8%B2%D9%88%D8%A7%D8%B1%D9%8A-%D9%85%D9%84%D8%AA%D9%85%D8%B3%D8%A9-%D8%A5%D9%86%D9%87/)
+- **ضغط تصحيح الامتحانات بمؤسسات الريادة يجر وزير التعليم إلى المساءلة البرلمانية**: [Link](https://febrayer.com/1171972.html)
+
+
+### هاني مهنا (N/A, Mon, 7 Dec 2026 03:40:00 -0800)
+
+- **وفاة الموسيقار هاني مهنا.. حكاية عازف الأورغ بين "ليلة حب" و"قارئة الفنجان"**: [Link](https://www.aljazeera.net/arts/2026/12/7/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D8%A7%D8%B1-%D9%87%D8%A7%D9%86%D9%8A-%D9%85%D9%87%D9%86%D8%A7-%D8%B9%D8%A7%D8%B2%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%BA)
+- **رحيل هاني مهنا.. رفيق عمالقة الطرب ومبدع موسيقى السينما**: [Link](https://www.skynewsarabia.com/varieties/1909516-%D8%B1%D8%AD%D9%8A%D9%84-%D9%87%D8%A7%D9%86%D9%8A-%D9%85%D9%87%D9%86%D8%A7-%D8%B1%D9%81%D9%8A%D9%82-%D8%B9%D9%85%D8%A7%D9%84%D9%82%D8%A9-%D8%A7%D9%84%D8%B7%D8%B1%D8%A8-%D9%88%D9%85%D8%A8%D8%AF%D8%B9-%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7)
+- **هنا الزاهد وهدى المفتي تساندان هنادي مهنا في جنازة والدها بالشيخ زايد - صور**: [Link](https://www.masrawy.com/arts/zoom/details/2026/12/7/3090420/%D9%87%D9%86%D8%A7-%D8%A7%D9%84%D8%B2%D8%A7%D9%87%D8%AF-%D9%88%D9%87%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%8A-%D8%AA%D8%B3%D8%A7%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D9%86%D8%A7%D8%AF%D9%8A-%D9%85%D9%87%D9%86%D8%A7-%D9%81%D9%8A-%D8%AC%D9%86%D8%A7%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B2%D8%A7%D9%8A%D8%AF-%D8%B5%D9%88%D8%B1)
+
+
 ### test (N/A, Sun, 6 Dec 2026 18:10:00 -0800)
 
 - **EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say**: [Link](https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/)
