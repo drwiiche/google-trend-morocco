@@ -1,3 +1,71 @@
+### لامين يامال (N/A, Tue, 8 Dec 2026 06:30:00 -0800)
+
+- **أبرز المواهب التهديفية في أوروبا قبل سن الـ20**: [Link](https://tembah.net/news?nid=102146)
+- **لامين يامال يتفوق على راؤول ومبابي.. ملك المراهقين فى البيج 5**: [Link](https://www.youm7.com/story/2026/12/8/%D9%84%D8%A7%D9%85%D9%8A%D9%86-%D9%8A%D8%A7%D9%85%D8%A7%D9%84-%D9%8A%D8%AA%D9%81%D9%88%D9%82-%D8%B9%D9%84%D9%89-%D8%B1%D8%A7%D8%A4%D9%88%D9%84-%D9%88%D9%85%D8%A8%D8%A7%D8%A8%D9%8A-%D9%85%D9%84%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%82%D9%8A%D9%86-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%8A%D8%AC/7646413)
+- **ثنائية مرعبة في برشلونة.. رافينيا ويامال خارج المنافسة**: [Link](https://twaslnews1.twaslnews.com/8946552/)
+
+
+### لويس إنريكي (N/A, Tue, 8 Dec 2026 06:30:00 -0800)
+
+- **رغم إصابة كفاراتسخيليا ودويه.. إنريكي يرفض تغيير خطط باريس سان جيرمان في الميركاتو الشتوي**: [Link](https://www.aljazeera.net/sport/2026/12/7/%D8%B1%D8%BA%D9%85-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%83%D9%81%D8%A7%D8%B1%D8%A7%D8%AA%D8%B3%D8%AE%D9%8A%D9%84%D9%8A%D8%A7-%D9%88%D8%AF%D9%88%D9%8A%D9%87-%D8%A5%D9%86%D8%B1%D9%8A%D9%83%D9%8A)
+- **نجم باريس سان جيرمان يكشف حقيقة غيرته من أشرف حكيمي**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%86%D8%AC%D9%85-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D9%83%D8%B4%D9%81-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%BA%D9%8A%D8%B1%D8%AA%D9%87-%D9%85%D9%86-%D8%A7%D9%94%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A/blt638e0798064a38ca)
+- **دوري أبطال أوروبا: إنريكي يؤكد أن سان جرمان "منفتح على تحسين الفريق" في سوق الانتقالات**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261207-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%A5%D9%86%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A3%D9%86-%D8%B3%D8%A7%D9%86-%D8%AC%D8%B1%D9%85%D8%A7%D9%86-%D9%85%D9%86%D9%81%D8%AA%D8%AD-%D8%B9%D9%84%D9%89-%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA)
+
+
+### raphaël glucksmann (N/A, Tue, 8 Dec 2026 06:00:00 -0800)
+
+- **Présidentielle 2027 : Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon lors de son meeting à La Villette**: [Link](https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-la-villette-raphael-glucksmann-accentue-son-virage-a-gauche-pour-s-immiscer-dans-le-duel-le-pen-melenchon_6819061_823448.html)
+- **« Fureur contre fureur » : cette comparaison « abjecte » de Glucksmann ulcère LFI**: [Link](https://www.huffingtonpost.fr/politique/video/fureur-contre-fureur-cette-comparaison-abjecte-de-glucksmann-ulcere-lfi_370724.html)
+- **"On attendait un crash, mais..." : sur LCI, Christophe Barbier analyse le premier meeting de campagne de Raphaël Glucksmann**: [Link](https://www.tf1info.fr/politique/elections/presidentielle/video-on-attendait-un-crash-mais-sur-lci-christophe-barbier-analyse-le-premier-meeting-de-campagne-de-raphael-glucksmann-2480341.html)
+
+
+### tribunal (N/A, Tue, 8 Dec 2026 05:50:00 -0800)
+
+
+
+
+### barca vs city (N/A, Tue, 8 Dec 2026 05:30:00 -0800)
+
+- **La convocatoria oficial del FC Barcelona ante el Manchester City para el partido de la UEFA Champions League**: [Link](https://www.sport.es/es/noticias/barca/convocatoria-oficial-fc-barcelona-manchester-137278426)
+- **De Rodri a Agüero: los futbolistas que jugaron en el Barcelona y en el Manchester City**: [Link](https://www.si.com/es-us/de-rodri-a-aguero-los-futbolistas-que-jugaron-en-el-barcelona-y-en-el-manchester-city-08-12-2026)
+- **Haaland: sus goles y estadísticas frente al Barcelona**: [Link](https://www.365scores.com/es/news/haaland-goles-estadisticas-barcelona/)
+
+
+### طائرة (N/A, Tue, 8 Dec 2026 05:20:00 -0800)
+
+- **من المقاتلات الشبحية إلى الذئاب الروبوتية.. الصين تستعرض ترسانتها الضاربة في "تشوهاي"**: [Link](https://www.aljazeera.net/tech/2026/12/7/%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%A8%D8%AD%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B0%D8%A6%D8%A7%D8%A8)
+- **"روستيخ" الروسية تدخل قائمة الثلاثة الكبار في إنتاج السلاح عالميا**: [Link](https://twaslnews1.twaslnews.com/9091215/)
+- **طلبات شراء لأكثر من 200 طائرة صينية محلية الصنع من طراز "سي 919" في معرض الصين للطيران**: [Link](http://arabic.peopledaily.com.cn/n3/2026/1208/c31664-20527310.html)
+
+
+### إعفاء ضريبي (N/A, Tue, 8 Dec 2026 04:30:00 -0800)
+
+- **إعفاء استثنائي لأصحاب السيارات التي تجاوز عمرها 10 سنوات من متأخرات “لافينييت” وغرامات التأخير**: [Link](https://al3omk.com/1217568.html)
+- **"لافينييت"..لقجع يعلن عن إعفاء ضريبي لأصحاب السيارات القديمة**: [Link](https://nichan.ma/379165/)
+- **بشرى لأصحاب السيارات القديمة بالناظور.. إعفاء مرتقب من ديون "لافينييت" وغرامات التأخير**: [Link](https://www.nadorcity.com/%D8%A8%D8%B4%D8%B1%D9%89-%D9%84%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D9%86%D8%A7%D8%B8%D9%88%D8%B1-%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D9%85%D9%86-%D8%AF%D9%8A%D9%88%D9%86_a160071.html)
+
+
+### نادي الرجاء الرياضي (N/A, Tue, 8 Dec 2026 04:10:00 -0800)
+
+- **انفراج في أزمة مشجعي الرجاء بأنغولا**: [Link](https://assabah.ma/968754.html)
+- **ليلة أفريقية صعبة للأندية المغربية.. هزيمتان في الكونفدرالية وتعادل مثير في دوري الأبطال (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/6/%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A)
+- **شرطة أنغولا توقف مشجعين للرجاء**: [Link](https://www.hespress.com/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D9%86%D8%BA%D9%88%D9%84%D8%A7-%D8%AA%D9%88%D9%82%D9%81-%D9%85%D8%B4%D8%AC%D8%B9%D9%8A%D9%86-%D9%84%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-1851743.html)
+
+
+### القوات المسلحة الأمريكية (N/A, Tue, 8 Dec 2026 03:40:00 -0800)
+
+- **البنتاغون يستعد لسحب قوات من أوروبا ووقف المساعدات لأوكرانيا في حال حدوث إغلاق حكومي**: [Link](https://www.bbc.com/arabic/articles/c5kg7pmmm0rwo)
+- **هيغسيث يخطط لوقف دعم أوكرانيا وسحب آلاف الجنود من أوروبا في حال الإغلاق الحكومي**: [Link](https://www.aljazeera.net/news/2026/12/8/%D8%B9%D8%A7%D8%AC%D9%84-%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%AC%D9%88%D8%B1%D9%86%D8%A7%D9%84-%D8%B9%D9%86-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB)
+- **ترامب يهدد بسحب القوات الأمريكية من حول العالم ووقف دعم أوكرانيا.. ما السبب؟**: [Link](https://arabic.cnn.com/world/video/2026/12/08/v206715-trump-government-shutdown-troops-ukraine-michaelson)
+
+
+### pologne (N/A, Tue, 8 Dec 2026 03:20:00 -0800)
+
+- **Incredible moment nine trapped bison rescued from swamp in Poland - video**: [Link](https://www.theguardian.com/world/video/2026/dec/08/incredible-moment-nine-trapped-bison-rescued-from-swamp-in-poland-video)
+- **Herd of bison rescued in Poland after getting stuck up to their necks in mud**: [Link](https://notesfrompoland.com/2026/12/07/herd-of-bison-rescued-in-poland-after-getting-stuck-up-to-their-necks-in-mud/)
+- **Nine European bison rescued after getting trapped in Polish swamp**: [Link](https://tvpworld.com/96919403/poland-nine-european-bison-rescued-from-swampy-forest-near-miroslawiec)
+
+
 ### huile d'olive (N/A, Mon, 7 Dec 2026 14:10:00 -0800)
 
 - **Huile d’olive : Démarrage des achats auprès des petits producteurs**: [Link](https://www.mosaiquefm.net/fr/national-tunisie/1539578/huile-d-olive-demarrage-des-achats-aupres-des-petits-producteurs)
