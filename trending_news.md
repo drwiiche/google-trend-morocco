@@ -1,3 +1,73 @@
+### huile d'olive (N/A, Mon, 7 Dec 2026 14:10:00 -0800)
+
+- **Huile d’olive : Démarrage des achats auprès des petits producteurs**: [Link](https://www.mosaiquefm.net/fr/national-tunisie/1539578/huile-d-olive-demarrage-des-achats-aupres-des-petits-producteurs)
+- **AOVE WORLD CUP: La Tunisie représentée dans la sélection des meilleurs huiles d'olive vierge du monde**: [Link](https://espacemanager.com/aove-world-cup-la-tunisie-representee-dans-la-selection-des-meilleurs-huiles-dolive-vierge-du-monde/)
+- **A partir du 9 decembre: l’Office national de l’huile recoit l’huile**: [Link](https://www.nessma.tv/fr/nationale/actu/a-partir-du-9-decembre-loffice-national-de-lhuile-recoit-lhuile/607680)
+
+
+### gta vi pc (N/A, Mon, 7 Dec 2026 14:10:00 -0800)
+
+- **GTA 6 PC port hits 50 fps at 4K with ray tracing on RTX 5090**: [Link](https://www.gizmochina.com/2026/12/07/gta-6-pc-port-hits-50-fps-at-4k-with-ray-tracing-on-rtx-5090/)
+- **Rockstar made GTA 6. The players are making GTA 7**: [Link](https://blog.adafruit.com/2026/12/03/rockstar-made-gta-6-the-players-are-making-gta-7/)
+- **An unofficial build of GTA VI has launched on the Lenovo Legion Go S portable console.**: [Link](https://en.gamegpu.com/news/igry/neofitsialnuyu-sborku-gta-vi-zapustili-na-portativnoj-konsoli-lenovo-legion-go-s)
+
+
+### sevilla vs málaga (N/A, Mon, 7 Dec 2026 13:50:00 -0800)
+
+- **Sevilla 6 - 1 Málaga: resumen, goles y resultado de LaLiga EA Sports**: [Link](https://as.com/futbol/primera/sevilla-malaga-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/)
+- **El Sevilla no tiene piedad del colista**: [Link](https://www.marca.com/futbol/primera-division/cronica/2026/12/07/sevilla-piedad-colista.html)
+- **García Plaza: “Han cogido mi idea y van con ella hasta la extenuación”**: [Link](https://www.infobae.com/espana/agencias/2026/12/07/garcia-plaza-han-cogido-mi-idea-y-van-con-ella-hasta-la-extenuacion/)
+
+
+### نادي ليفربول (N/A, Mon, 7 Dec 2026 13:40:00 -0800)
+
+- **رسميًا.. ليفربول يعلن صفقة كبرى**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%B3%D9%85%D9%8A%D9%8B%D8%A7--%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D8%B9%D9%84%D9%86-%D8%B5%D9%81%D9%82%D8%A9-%D9%83%D8%A8%D8%B1%D9%89/blt1ad577556d2ee9a5)
+- **رسميا.. تحالف يضم جيف بيزوس مؤسس أمازون يستحوذ على حصة أقلية في ليفربول**: [Link](https://www.aljazeera.net/sport/2026/12/7/%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B6%D9%85-%D8%AC%D9%8A%D9%81-%D8%A8%D9%8A%D8%B2%D9%88%D8%B3-%D9%85%D8%A4%D8%B3%D8%B3-%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86)
+- **بيزوس مؤسس شركة أمازون يستحوذ على حصة أقلية في نادي ليفربول**: [Link](https://www.alquds.co.uk/%D8%A8%D9%8A%D8%B2%D9%88%D8%B3-%D9%85%D8%A4%D8%B3%D8%B3-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86-%D9%8A%D8%B3%D8%AA%D8%AD%D9%88%D8%B0-%D8%B9%D9%84%D9%89-%D8%AD%D8%B5%D8%A9-%D8%A3/)
+
+
+### ميشيل كوكا مبولادينغا (N/A, Mon, 7 Dec 2026 12:30:00 -0800)
+
+- **عاقبوه على الشهرة.. الاعتداء على أشهر مشجع في أمم أفريقيا 2025**: [Link](https://www.aljazeera.net/sport/2026/12/7/%D8%A7%D9%84%D9%85%D8%B4%D8%AC%D8%B9-%D9%83%D8%A3%D8%B3-%D9%84%D9%88%D9%85%D9%88%D9%85%D8%A8%D8%A7-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88)
+- **فيديو: ناكر لجميل ناديه.. اعتداء عنيف على لومومبا أيقونة "كان" المغرب**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%86%D8%A7%D9%83%D8%B1-%D9%84%D8%AC%D9%85%D9%8A%D9%84-%D9%86%D8%A7%D8%AF%D9%8A%D9%87--%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%B9%D9%86%D9%8A%D9%81-%D8%B9%D9%84%D9%89-%D9%84%D9%88%D9%85%D9%88%D9%85%D8%A8%D8%A7-%D8%A7%D9%94%D9%8A%D9%82%D9%88%D9%86%D8%A9-%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8/blteaf7d0b66adcc071)
+- **جماهير فيتا كلوب تعتدي على أشهر مشجع كونغولي**: [Link](https://www.yallakora.com/friendly-matches-club/2541/reels/576921/%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D9%81%D9%8A%D8%AA%D8%A7-%D9%83%D9%84%D9%88%D8%A8-%D8%AA%D8%B9%D8%AA%D8%AF%D9%8A-%D8%B9%D9%84%D9%89-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B4%D8%AC%D8%B9-%D9%83%D9%88%D9%86%D8%BA%D9%88%D9%84%D9%8A)
+
+
+### إشبيلية ضد مالقا (N/A, Mon, 7 Dec 2026 12:10:00 -0800)
+
+- **إشبيلية يتألق وينتصر بسداسية على ضيفه ملقا**: [Link](https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/la-liga/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D8%A5%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A9-%D9%8A%D9%86%D8%AA%D8%B5%D8%B1-%D8%A8%D8%B3%D8%AF%D8%A7%D8%B3%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B6%D9%8A%D9%81%D9%87-%D9%85%D9%84%D9%82%D8%A7-2026-12-07)
+- **إشبيلية يستقبل مالقة الغارق في 4 هزائم متتالية بحثًا عن سابع انتصار في المواجهات الـ8 الأخيرة**: [Link](https://twaslnews1.twaslnews.com/9052919/)
+- **إشبيلية يقسو على ملقة بسداسية ويعزز موقعه بالدوري الإسباني**: [Link](https://www.alghad.tv/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D8%A5%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A9-%D9%8A%D9%82%D8%B3%D9%88-%D8%B9%D9%84%D9%89-%D9%85%D9%84%D9%82%D8%A9-%D8%A8%D8%B3%D8%AF%D8%A7%D8%B3%D9%8A%D8%A9-%D9%88%D9%8A%D8%B9%D8%B2%D8%B2-%D9%85%D9%88%D9%82%D8%B9%D9%87-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A)
+
+
+### الموسيقار هاني مهنا (N/A, Mon, 7 Dec 2026 12:00:00 -0800)
+
+- **وفاة الموسيقار هاني مهنا.. حكاية عازف الأورغ بين "ليلة حب" و"قارئة الفنجان"**: [Link](https://www.aljazeera.net/arts/2026/12/7/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D8%A7%D8%B1-%D9%87%D8%A7%D9%86%D9%8A-%D9%85%D9%87%D9%86%D8%A7-%D8%B9%D8%A7%D8%B2%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%BA)
+- **رحيل هاني مهنا، الموسيقار الذي جدّد صوت الطرب الشرقي**: [Link](https://www.bbc.com/arabic/articles/ckm2m9r931q3o)
+- **مصر تودِّع هاني مهنى... آخر الموسيقيين من «جيل الكبار»**: [Link](https://aawsat.com/%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D9%82/5350076-%D9%85%D8%B5%D8%B1-%D8%AA%D9%88%D8%AF%D9%91%D9%90%D8%B9-%D9%87%D8%A7%D9%86%D9%8A-%D9%85%D9%87%D9%86%D9%89-%D8%A2%D8%AE%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1)
+
+
+### séville – málaga (N/A, Mon, 7 Dec 2026 11:20:00 -0800)
+
+- **Who won Sevilla vs Málaga? Sevilla 6-1, leaving Málaga still winless at the bottom of La Liga**: [Link](https://www.nacionale.com/en/articles/who-won-sevilla-vs-malaga-6-1-la-liga-standings-malaga-winless)
+- **Malaga CF handed 6-1 humiliation at the home of bitter rivals Sevilla FC**: [Link](https://www.surinenglish.com/sport/malagacf/malaga-handed-humiliation-the-home-bitter-rivals-20261208021916-nt.html)
+- **Sevilla beat Malaga 6-1 in Andalusian derby as Fofana scores again**: [Link](https://www.goal.com/en/news/sevilla-beat-malaga-6-1-in-andalusian-derby-as-fofana-scores-again/blt89e05cf620e515ab)
+
+
+### classement al wasl – al ittihad (N/A, Mon, 7 Dec 2026 10:20:00 -0800)
+
+- **Video: Questions over En-Nesyri being overlooked as Wijnaldum is a recurring name in Al-Ittihad's collapses**: [Link](https://www.yardbarker.com/soccer/articles/video_questions_over_en_nesyri_being_overlooked_as_wijnaldum_is_a_recurring_name_in_al_ittihads_collapses/s1_17790_44679050)
+- **Bergwijn scores first ACL goal but Al-Ittihad lose 4-2 to Al-Wasl**: [Link](https://m.dongqiudi.com/en/news/361911)
+- **Not the first time: Al-Wasl’s four goals revive Al-Ittihad’s Asian nightmares**: [Link](https://twaslnews1.twaslnews.com/9058687/)
+
+
+### الهلال ضد العين (N/A, Mon, 7 Dec 2026 10:00:00 -0800)
+
+- **إنزاجي يحرج العين بتصريح مثير.. ويكشف سر تألق واتكينز وسالم الدوسري!**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%95%D9%86%D8%B2%D8%A7%D8%AC%D9%8A-%D9%8A%D8%AD%D8%B1%D8%AC-%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D8%A8%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D9%85%D8%AB%D9%8A%D8%B1--%D9%88%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%B1-%D8%AA%D8%A7%D9%94%D9%84%D9%82-%D9%88%D8%A7%D8%AA%D9%83%D9%8A%D9%86%D8%B2-%D9%88%D8%B3%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D8%B3%D8%B1%D9%8A/bltf0bd35ce02d55ec4)
+- **شاهد نتيجة وملخص مباراة الهلال ضد العين في دوري أبطال آسيا للنخبة**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/7/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
+- **جمال الشريف يحسم الجدل في هدف انتصار الهلال على العين**: [Link](https://www.alaraby.co.uk/sport/%D8%AC%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D9%81%D9%8A-%D9%87%D8%AF%D9%81-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D9%8A%D9%86)
+
+
 ### إيطاليا تحت 17 ضد البرازيل تحت 17 (N/A, Mon, 7 Dec 2026 06:20:00 -0800)
 
 - **كأس العالم تحت 17 سنة 2026 - نيانغ: مالي تضع نصب عينيها التتويج باللقب**: [Link](https://www.cafonline.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D8%AD%D8%AA-17-%D8%B3%D9%86%D8%A9-2026-%D9%86%D9%8A%D8%A7%D9%86%D8%BA-%D9%85%D8%A7%D9%84%D9%8A-%D8%AA%D8%B6%D8%B9-%D9%86%D8%B5%D8%A8-%D8%B9%D9%8A%D9%86%D9%8A%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D8%A8%D8%A7%D9%84%D9%84%D9%82%D8%A8/)
