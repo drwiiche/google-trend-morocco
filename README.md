@@ -1,3 +1,73 @@
+### iran (N/A, Wed, 9 Dec 2026 02:20:00 -0800)
+
+- **Shafaq News..Mandali–Somar border crossing reopens after weeks-long closure**: [Link](https://shafaq.com/en/Economy/Mandali-Somar-border-crossing-reopens-after-weeks-long-closure)
+- **Shafaq News..Iran to reopen Somar border crossing with Iraq**: [Link](https://shafaq.com/en/Economy/Iran-to-reopen-Somar-border-crossing-with-Iraq)
+- **Shafaq News..Mandali-Sumar border crossing to reopen this week**: [Link](https://shafaq.com/en/society/Mandali-Sumar-border-crossing-to-reopen-this-week)
+
+
+### نتائج مباراة التعليم 2026 (N/A, Wed, 9 Dec 2026 02:20:00 -0800)
+
+- **لوائح المدعوين لاجتياز الاختبارات الشفوية لمباراة التعليم دورة نونبر 2026**: [Link](https://www.dreamjob.ma/emploi-public/resultats-concours/liste-des-convoques-oral-concours-taalim-novembre-2026/)
+- **بنعبد الله يتابع ميدانيا ترتيبات مباراة تكوين الأطر التربوية والاجتماعية بأكادير**: [Link](https://akherkhabar.ma/%D8%A8%D9%86%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D8%A7%D8%AA-%D9%85%D8%A8%D8%A7%D8%B1/)
+- **أكادير.. وزير التربية الوطنية يتفقد ظروف إجراء مباراة ولوج مسالك التكوين**: [Link](https://kifache.com/468471/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%8A%D8%AA%D9%81%D9%82%D8%AF-%D8%B8%D8%B1%D9%88/)
+
+
+### مانشستر يونايتد (N/A, Wed, 9 Dec 2026 00:20:00 -0800)
+
+- **فيديو: العارضة تلعب دور البطولة.. مانشستر يونايتد ولايبزيج يرتضيان بنقطة التعادل**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%AA%D9%84%D8%B9%D8%A8-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D9%84%D8%A7%D9%8A%D8%A8%D8%B2%D9%8A%D8%AC-%D9%8A%D8%B1%D8%AA%D8%B6%D9%8A%D8%A7%D9%86-%D8%A8%D9%86%D9%82%D8%B7%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84/blt918be42427d32c94)
+- **«أبطال أوروبا»: مان يونايتد يتعادل مع لايبزيغ... وروما يتعادل مع سبورتنغ لشبونة**: [Link](https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5350658-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%85%D8%A7%D9%86-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%B9-%D9%84%D8%A7%D9%8A%D8%A8%D8%B2%D9%8A%D8%BA-%D9%88%D8%B1%D9%88%D9%85%D8%A7-%D9%8A%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%B9-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA%D9%86%D8%BA)
+- **تعثر لمانشستر يونايتد وروما في دوري الأبطال... ونابولي يخطف فوزاً ثميناً على كلوب بروج**: [Link](https://addiyar.com/article/2422674-%D8%AA%D8%B9%D8%AB%D8%B1-%D9%84%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D8%B1%D9%88%D9%85%D8%A7-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%88%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%8A-%D9%8A%D8%AE%D8%B7%D9%81-%D9%81%D9%88%D8%B2%D8%A7-%D8%AB%D9%85%D9%8A%D9%86%D8%A7-%D8%B9%D9%84%D9%89-%D9%83%D9%84%D9%88%D8%A8)
+
+
+### حكومة (N/A, Tue, 8 Dec 2026 23:30:00 -0800)
+
+- **الحكومة تطلق دفعة جديدة لدعم النقل**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%81%D8%B1%D8%AC-%D8%B9%D9%86-%D8%AF%D9%81%D8%B9%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D9%84-1852928.html)
+- **لمواجهة تقلبات أسعار المحروقات.. إطلاق دفعة جديدة من دعم مهنيي النقل**: [Link](https://kifache.com/468800/%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%A5%D8%B7%D9%84%D8%A7%D9%82/)
+- **واش مكاينش حل من غير الدعم؟. اللايقين فالأسعار الدولية دفعات الحكومة تواصل مسار دعم مهنيي النقل فـدجنبر**: [Link](https://www.goud.ma/%D9%88%D8%A7%D8%B4-%D9%85%D9%83%D8%A7%D9%8A%D9%86%D8%B4-%D8%AD%D9%84-%D9%85%D9%86-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D8%B9%D9%85%D8%9F-%D8%A7%D9%84%D9%84%D8%A7%D9%8A%D9%82%D9%8A%D9%86-%D9%81%D8%A7-1059601/)
+
+
+### hibapress (N/A, Tue, 8 Dec 2026 22:40:00 -0800)
+
+- **اليمن.. 13 جريحا في استهداف برج بالرياض وتحذيرات من المجاعة في تعز**: [Link](https://www.aljazeera.net/news/liveblog/2026/12/9/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%AD%D8%B7%D8%A9-%D8%BA%D8%A7%D8%B2)
+- **"التحالف" يعلن "تعرض برج في الرياض لأضرار".. والوليد بن طلال يعلّق | CNN Arabic | CNN**: [Link](https://arabic.cnn.com/middle-east/article/2026/12/09/kingdom-centre-in-riyadh-waleed-bin-talal-houthi)
+- **تضرر برج المملكة بالسعودية وإصابة 13 في هجوم للحوثيين**: [Link](https://www.reuters.com/ar/world/5HZM5C43HRN6VDG24IANJBO6OA-2026-12-08/)
+
+
+### الجامعة الملكية المغربية لكرة القدم (N/A, Tue, 8 Dec 2026 22:20:00 -0800)
+
+- **"فيفا" والجامعة تقيمان مكونين بالكاف**: [Link](https://www.hespress.com/%D9%81%D9%8A%D9%81%D8%A7-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%AA%D9%82%D9%8A%D9%85%D8%A7%D9%86-%D9%85%D9%83%D9%88%D9%86%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%81-1852858.html)
+- **المغرب يحتضن التقييم النهائي لـ"فيفا" و"كاف" لتكوين مكوني المدربين بمشاركة 18 مترشحاً**: [Link](https://radiomars.ma/%D8%A8%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D9%81%D9%8A%D9%81%D8%A7-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA/)
+- **المغرب يؤهل 15 مكوناً لنقل خبرة تكوين المدربين إلى الاتحادات الإفريقية**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%A4%D9%87%D9%84-15-%D9%85%D9%83%D9%88%D9%86%D8%A7-%D9%84%D9%86%D9%82%D9%84-%D8%AE%D8%A8%D8%B1%D8%A9-%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%A8%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9/28832)
+
+
+### fatima-zahra mansouri (N/A, Tue, 8 Dec 2026 22:00:00 -0800)
+
+- **Fatima Ezzahra Mansouri représente le Roi à la Conférence de l’ONU sur l’eau**: [Link](https://medias24.com/2026/12/07/fatima-ezzahra-el-mansouri-represente-le-roi-a-la-conference-de-lonu-sur-leau-1799422/)
+- **Sa valeur économique est estimée à 58.000 milliards de dollars par an: face aux pénuries et épisodes de sécheresse à répétition, l’eau douce devient la grande ressource stratégique mondiale**: [Link](https://www.bfmtv.com/economie/sa-valeur-economique-est-estimee-a-58-000-milliards-de-dollars-par-an-face-aux-penuries-et-episodes-de-secheresse-a-repetition-l-eau-douce-devient-la-grande-ressource-strategique-mondiale_AV-202612090351.html)
+- **Rencontre à 3 à Abou Dhabi : Ghazouani, Abdoullah Boyé et Bassirou Diomaye Faye**: [Link](https://fr.saharamedias.net/rencontre-a-3-a-abou-dhabi-ghazouani-abdoullah-boye-et-bassirou-diomaye-faye/)
+
+
+### patrick sébastien (N/A, Tue, 8 Dec 2026 21:10:00 -0800)
+
+- **Une figure emblématique du Plus grand cabaret du monde nous a quittés : ému, Patrick Sébastien rend un hommage à celui qui l’a accompagné pendant 30 ans**: [Link](https://www.gala.fr/l_actu/news_de_stars/une-figure-emblematique-du-plus-grand-cabaret-du-monde-nous-a-quittes-emu-patrick-sebastien-rend-un-hommage-a-celui-qui-l-a-accompagne-pendant-30-ans-20261207)
+- **Patrick Sébastien en deuil, ses condoléances à Vincent Lagaf’**: [Link](https://toutelatele.ouest-france.fr/patrick-sebastien-en-deuil-ses-condoleances-a-vincent-lagaf-192002)
+- **Toute l'actualité "Fred Leroux"**: [Link](https://www.jeanmarcmorandini.com/actualite-fred-leroux.html)
+
+
+### ساديو ماني (N/A, Tue, 8 Dec 2026 20:50:00 -0800)
+
+- **هذا ما قاله السنغالي ساديو ماني عن المنتخب الجزائري**: [Link](https://www.echoroukonline.com/%D9%87%D8%B0%D8%A7-%D9%85%D8%A7-%D9%82%D8%A7%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84%D9%8A-%D8%B3%D8%A7%D8%AF%D9%8A%D9%88-%D9%85%D8%A7%D9%86%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%86)
+- **السنغال: «الجزائر تُصيبني بصدمة كبيرة»، ساديو ماني**: [Link](https://foot-africa.com/ar/news/%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA-%D8%B5%D9%8A%D8%A8%D9%86%D9%8A-%D8%A8%D8%B5%D8%AF%D9%85%D8%A9-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D8%B3%D8%A7%D8%AF%D9%8A%D9%88-%D9%85%D8%A7%D9%86%D9%8A-1444427/)
+- **ساديو ماني يعترف بمعاناته من عقدة منتخب الجزائر (فيديو)**: [Link](https://al-ain.com/article/sadio-mane-algeria-complex-senegal)
+
+
+### x (N/A, Tue, 8 Dec 2026 20:50:00 -0800)
+
+- **‘Godzilla x Kong: Supernova’ Trailer: Godzilla Fights SpaceGodzilla as King Kong Turns Evil From Infection**: [Link](https://variety.com/2026/film/news/godzilla-x-kong-supernova-trailer-spacegodzilla-king-kong-1236852243/)
+- **Godzilla x Kong: Supernova Film Reveals Teaser Trailer, Poster**: [Link](https://www.crunchyroll.com/news/latest/2026/12/8/godzilla-kong-supernova-teaser-trailer-poster)
+- **Godzilla x Kong: Supernova’s first teaser is out, and Kong may need a sick day**: [Link](https://digg.com/entertainment/cq0rfuac)
+
+
 ### fc barcelona vs man city (N/A, Tue, 8 Dec 2026 15:40:00 -0800)
 
 - **Hansi Flick: 'I trust the team'**: [Link](https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team)
