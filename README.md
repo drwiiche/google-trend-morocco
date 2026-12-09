@@ -1,3 +1,73 @@
+### fc barcelona vs man city (N/A, Tue, 8 Dec 2026 15:40:00 -0800)
+
+- **Hansi Flick: 'I trust the team'**: [Link](https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team)
+- **Spanish fitness coach: Yamal's next injury will be to his cruciate ligament, and I'd advise selling him!**: [Link](https://www.goal.com/en/news/spanish-fitness-coach-yamal-s-next-injury-will-be-to-his-cruciate-ligament-and-i-d-advise-selling-him/blt0bbc73975b8d07e7)
+- **Bad news for Barcelona from Lamine Yamal**: [Link](https://en.haberler.com/bad-news-for-barcelona-from-lamine-yamal-2352057/)
+
+
+### guardiola (N/A, Tue, 8 Dec 2026 14:30:00 -0800)
+
+- **La nueva vida del Manchester City: "Ya no es el equipo de Guardiola"**: [Link](https://www.marca.com/radio/2026/12/08/nueva-vida-manchester-city-equipo-guardiola.html)
+- **Planchart, exayudante de Pep: "El Barça está por encima de muchos en Europa"**: [Link](https://es.besoccer.com/noticia/carles-planchart-pep-guardiola-ciclo-manchester-city-barcelona-1446068)
+- **Guardiola: 18 palabras sobre Maresca a fans del City antes de la apelación**: [Link](https://onefootball.com/es/noticias/guardiola-18-palabras-sobre-maresca-a-fans-del-city-antes-de-la-apelacion-43920483)
+
+
+### ترتيب دوري أبطال أوروبا 2026 (N/A, Tue, 8 Dec 2026 14:30:00 -0800)
+
+- **تغطية مباشرة لمباراة نابولي وكلوب بروج في دوري أبطال أوروبا**: [Link](https://twaslnews1.twaslnews.com/9138870/)
+- **مباراة أيك أثينا ضد غلطة سراي بث مباشر اليوم – القنوات الناقلة ومشاهدة دوري أبطال أوروبا مجانًا HD | All Football**: [Link](https://m.dongqiudi.com/ar/live/4628357)
+- **روما يتعثر أمام لشبونة ونابولي يهزم كلوب بروج في دوري أبطال أوروبا**: [Link](https://www.youm7.com/story/2026/12/9/%D8%B1%D9%88%D9%85%D8%A7-%D9%8A%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D9%84%D8%B4%D8%A8%D9%88%D9%86%D8%A9-%D9%88%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%8A-%D9%8A%D9%87%D8%B2%D9%85-%D9%83%D9%84%D9%88%D8%A8-%D8%A8%D8%B1%D9%88%D8%AC-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A/7648482)
+
+
+### حفيظ دراجي (N/A, Tue, 8 Dec 2026 14:20:00 -0800)
+
+- **حفيظ دراجي يؤكد موقف الجزائر من تنظيم أمم أفريقيا: كرامتنا ليست ورقة تفاوض**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%81%D9%8A%D8%B8-%D8%AF%D8%B1%D8%A7%D8%AC%D9%8A-%D9%8A%D9%88%D9%94%D9%83%D8%AF-%D9%85%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D9%8A%D9%94%D8%B1-%D9%85%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%94%D9%85%D9%85-%D8%A7%D9%94%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%83%D8%B1%D8%A7%D9%85%D8%AA%D9%86%D8%A7-%D9%84%D9%8A%D8%B3%D8%AA-%D9%88%D8%B1%D9%82%D8%A9-%D8%AA%D9%81%D8%A7%D9%88%D8%B6/blte6330ab551ea062d)
+- **جائزة خارج المستطيل الأخضر .. الرئيس تبون يتوج إخفاقات الكرة الجزائرية**: [Link](https://www.hespress.com/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AA%D8%A8%D9%88-1850762.html)
+- **winwin يكشف موقف الجزائر من تنظيم كأس أمم أفريقيا**: [Link](https://twaslnews1.twaslnews.com/9137874/)
+
+
+### classement bayern munich – slavia prague (N/A, Tue, 8 Dec 2026 14:10:00 -0800)
+
+- **La manita du Slavia, coup de froid sur l'Allianz Arena**: [Link](https://www.eurosport.fr/football/ligue-des-champions/2026-2027/ligue-des-champions-surprise-le-bayern-munich-humilie-chez-lui-par-le-slavia-prague_sto23362864/story.shtml)
+- **David Jurásek guide le Slavia Praha vers une victoire 5-3 au Bayern Munich**: [Link](https://www.sofascore.com/fr/news/david-jurasek-guide-le-slavia-praha-vers-une-victoire-5-3-au-bayern-munich)
+- **Après une mi-temps catastrophique : la réaction de Kompany au 1-3**: [Link](https://onefootball.com/fr/news/apres-une-mi-temps-catastrophique-la-reaction-de-kompany-au-1-3-43924352)
+
+
+### 2m (N/A, Tue, 8 Dec 2026 14:10:00 -0800)
+
+- **£121 million to drive clean shipping and revitalise coastal communities**: [Link](https://www.wired-gov.net/wg/news.nsf/articles/121+million+to+drive+clean+shipping+and+revitalise+coastal+communities+07122026151000?open)
+- **Southampton port projects win backing to cut shipping emissions**: [Link](https://www.dailyecho.co.uk/news/26796035.southampton-shipping-projects-win-backing-cut-emissions/)
+- **H-Power Awarded £2 Million to Lead MARS Project**: [Link](https://wisevoter.com/world/uk/2026/12/08/h-power-awarded-mars-maritime-power-funding)
+
+
+### achraf hakimi (N/A, Tue, 8 Dec 2026 14:00:00 -0800)
+
+- **أشرف حكيمي دخل شريك مع منصف بالخياط**: [Link](https://www.goud.ma/%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D8%AF%D8%AE%D9%84-%D8%B4%D8%B1%D9%8A%D9%83-%D9%85%D8%B9-%D9%85%D9%86%D8%B5%D9%81-%D8%A8%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B7-1059225/)
+- **Achraf Hakimi fait son entrée dans le monde des affaires et de l'investissement au Maroc**: [Link](https://inews.ma/news/8847654)
+- **رجال أعمال.. الوجه الآخر لنجوم «الأسود»**: [Link](https://www.alakhbar.press.ma/%D8%B1%D8%AC%D8%A7%D9%84-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%88%D8%AC%D9%87-%D8%A7%D9%84%D8%A2%D8%AE%D8%B1-%D9%84%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF-305983.html)
+
+
+### city (N/A, Tue, 8 Dec 2026 13:50:00 -0800)
+
+- **Iowa City School District elects new Board president and vice president**: [Link](https://www.kcrg.com/2026/12/09/iowa-city-school-district-elects-new-board-president-vice-president/)
+- **Former City of Papillion employee arrested, charged for allegedly recording people without consent**: [Link](https://www.wowt.com/2026/12/09/former-city-papillion-employee-arrested-charged-allegedly-recording-people-without-consent/)
+- **Papillion Police say 13 new charges filed against former city communications specialist**: [Link](https://www.ketv.com/article/13-new-charges-filed-against-city-papillion-employee/74644811)
+
+
+### champions league games (N/A, Tue, 8 Dec 2026 13:50:00 -0800)
+
+- **Champions League starting and predicted line-ups: Matchday 6 team news, injuries, suspensions**: [Link](https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-/)
+- **UCL Fantasy: Expert team reveals for Matchday 6**: [Link](https://www.fantasyfootballscout.co.uk/2026/12/08/ucl-fantasy-expert-team-reveals-for-matchday-6/)
+- **UCL Fantasy GW 6: Best Picks and Captaincy Candidates**: [Link](https://www.whoscored.com/articles/Qy924KHuQEC8i_I1mOt7Xw/show/ucl-fantasy-gw-6-best-picks-and-captaincy-candidates)
+
+
+### man city vs barcelona (N/A, Tue, 8 Dec 2026 13:50:00 -0800)
+
+- **"Box of surprises": Celta Vigo match lays bare Adeyemi's contradictions at Barcelona**: [Link](https://www.goal.com/en-in/news/box-of-surprises-celta-vigo-match-lays-bare-adeyemi-s-contradictions-at-barcelona/bltd60996fea523851b)
+- **‘Like Lamine himself’ – Barcelona fans hail one player during Man City clash**: [Link](https://getfootballnewsspain.com/like-lamine-himself-barcelona-fans-hail-one-player-during-man-city-clash/)
+- **Here's how Barcelona winger can influence Manchester City clash to overcome his finishing struggles**: [Link](https://barcauniversal.com/heres-how-barcelona-winger-can-influence-manchester-city-clash-to-overcome-his-finishing-struggles/)
+
+
 ### لامين يامال (N/A, Tue, 8 Dec 2026 06:30:00 -0800)
 
 - **أبرز المواهب التهديفية في أوروبا قبل سن الـ20**: [Link](https://tembah.net/news?nid=102146)
