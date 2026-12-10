@@ -1,3 +1,71 @@
+### fromage (N/A, Wed, 9 Dec 2026 15:40:00 -0800)
+
+- **L’UE finance une campagne italienne pour le vin et le fromage à hauteur de 8,7 millions d’euros**: [Link](https://www.vinetur.com/fr/20261209112879/eu-funds-italian-wine-and-cheese-campaign-with-euro87-million.html)
+- **Fromage et crème fraiche entière : un risque de démence plus faible selon une étude suédoise sur 25 ans**: [Link](https://www.aladom.fr/actualites/secteur-service/11461/fromage-et-creme-fraiche-entiere-un-risque-de-demence-plus-faible-selon-une-etude-suedoise-sur-25-ans/)
+- **Alzheimer : une étude sur 27 000 personnes donne les 3 fromages qui réduisent le risque de démence**: [Link](https://sante.journaldesfemmes.fr/id/3284631-3-fromages-demence-58-ans/)
+
+
+### kick (N/A, Wed, 9 Dec 2026 15:20:00 -0800)
+
+- **Kick for Footballers Codes (December 2026)**: [Link](https://beebom.com/kick-for-footballers-codes/)
+- **Crypto Casino Stake Winds Down US Operations Amid Scrutiny**: [Link](https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny)
+- **The stinky guys just lost their biggest sponsor**: [Link](https://www.garbageday.email/p/the-stinky-guys-just-lost-their-biggest-sponsor)
+
+
+### رايو فاليكانو ضد أتلتيك بيلباو (N/A, Wed, 9 Dec 2026 14:30:00 -0800)
+
+- **Five-star Athletic Club thrash Rayo Vallecano in rearranged LaLiga clash**: [Link](https://www.flashscore.com/news/soccer-laliga-rayo-vallecano-athletic-bilbao-report-09-12-2026/nusgL77L/)
+- **Licensable picture: Rayo Vallecano de Madrid v Athletic Club - LaLiga EA Sports 2026/27**: [Link](https://www.reutersconnect.com/item/rayo-vallecano-de-madrid-v-athletic-club-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFg5SUlLOA)
+- **Terzic: playing without fans in Vallecas is like the pandemic**: [Link](https://www.tufutbolero.com/en/news/terzic-playing-without-fans-in-vallecas-is-like-the-pandemic-bf65d8)
+
+
+### botola (N/A, Wed, 9 Dec 2026 14:20:00 -0800)
+
+
+
+
+### classement ligue des champions (N/A, Wed, 9 Dec 2026 13:50:00 -0800)
+
+- **Après le Real Madrid, le PSG et Barcelone assurent à leur tour leur qualification pour les play-offs de la Ligue des champions**: [Link](https://www.lequipe.fr/Football/Actualites/Apres-le-real-madrid-le-psg-et-barcelone-assurent-a-leur-tour-leur-qualification-pour-les-play-offs-de-la-ligue-des-champions/1749544)
+- **Ligue des Champions : les premières équipes qualifiées**: [Link](https://www.footmercato.net/a2426250168791035837-ligue-des-champions-les-premieres-equipes-qualifiees)
+- **Dernier classement de la Ligue des champions 2026/2027 : Arsenal sort du top 8.**: [Link](https://www.vietnam.vn/fr/bang-xep-hang-cup-c1-chau-au-2026-2027-moi-nhat-arsenal-bat-khoi-top-8)
+
+
+### dortmund (N/A, Wed, 9 Dec 2026 13:50:00 -0800)
+
+- **Dimarco bringt Inter in Dortmund per Hacke von Lautaro in Führung**: [Link](https://www.tufutbolero.com/de/nachrichten/dimarco-bringt-inter-in-dortmund-per-hacke-von-lautaro-in-ffa084)
+- **„Weltspieler“: BVB-Fans feiern 17-jähriges Wunderkind nach Inter-Sieg**: [Link](https://www.absolutfussball.com/deutschland/borussia-dortmund/bvb-fans-jubeln-ueber-cl-auftritt-von-wunderkind-riedl-94631644.html)
+- **„Bin froh, dass Maxi wieder aufgestanden ist“**: [Link](https://www.sport1.de/tv-video/video/bin-froh-dass-maxi-wieder-aufgestanden-ist__03cc7477-56fd-4a08-960a-ee1f710cedd8)
+
+
+### arda güler (N/A, Wed, 9 Dec 2026 13:50:00 -0800)
+
+- **Rakamlarla: Real Madrid kasırgası 70 yıldır bu kadar sert esmemişti!**: [Link](https://twaslnews1.twaslnews.com/9228676/)
+- **Arda Güler'e İngiliz futbolunun efsaneleri övgüler yağdırdı: 'Ne oyuncu ama'**: [Link](https://www.yenicaggazetesi.com/arda-gulere-ingiliz-futbolunun-efsaneleri-ovguler-yagdirdi-ne-oyuncu-ama-1097274h.htm)
+- **Mbappe, Şampiyonlar Ligi'nde Raul'u geride bıraktı**: [Link](https://operativmm.az/tr/post/mbappe-sampiyonlar-liginde-raulu-geride-birakti/91365)
+
+
+### martin ødegaard (N/A, Wed, 9 Dec 2026 13:50:00 -0800)
+
+- **Jose Mourinho keeps punishing Arda Guler for Real Madrid's imperfections**: [Link](https://therealchamps.com/jose-mourinho-keeps-punishing-arda-guler-for-real-madrid-s-imperfections-01m97eytfps6)
+- **Güler Inspires Real Madrid Rout As Barcelona Maintain Six-Point Lead**: [Link](https://www.telecomasia.net/ke/blog/gueler-inspires-real-madrid-rout-as-barcelona-maintain-six-point-lead/)
+- **Guler Earns Madrid Status as Odegaard Reunion Looms**: [Link](https://demokratis.co.id/en/guler-odegaard-madrid-reunion)
+
+
+### igamane (N/A, Wed, 9 Dec 2026 13:20:00 -0800)
+
+- **Hamza Igamane’s Lille return delayed**: [Link](https://sports.yahoo.com/soccer/articles/hamza-igamane-lille-return-delayed-151000037.html)
+- **Lille manager: “Igamane's return to the pitch could be delayed until January”**: [Link](https://www.elbotola.com/en/article/2026-12-09-15-46-481.html)
+- **Hamza Igamane's Lille return could slip to January**: [Link](https://www.tufutbolero.com/en/news/hamza-igamane-s-lille-return-could-slip-to-january-3fde56)
+
+
+### rial (N/A, Wed, 9 Dec 2026 13:20:00 -0800)
+
+- **People in Iran: how are soaring costs affecting your daily lives?**: [Link](https://www.theguardian.com/world/2026/dec/09/people-in-iran-how-are-you-affected-by-soaring-costs)
+- **How Trump’s War Is Squeezing Iran’s Economy**: [Link](https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade)
+- **Iran’s workers earn barely a quarter of minimum living costs**: [Link](https://www.iranintl.com/en/202612074174)
+
+
 ### iran (N/A, Wed, 9 Dec 2026 02:20:00 -0800)
 
 - **Shafaq News..Mandali–Somar border crossing reopens after weeks-long closure**: [Link](https://shafaq.com/en/Economy/Mandali-Somar-border-crossing-reopens-after-weeks-long-closure)
