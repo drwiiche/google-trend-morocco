@@ -1,3 +1,73 @@
+### ghazl el mahallah – al ahly (N/A, Thu, 10 Dec 2026 10:00:00 -0800)
+
+- **Live score: Ghazl El-Mahalla v Ahly (Egyptian Premier League) - Egyptian Football - Sports**: [Link](https://english.ahram.org.eg/NewsContentP/6/585578/Sports/Live-score-Ghazl-ElMahalla-v-Ahly-Egyptian-Premier.aspx)
+- **Ghazl El-Mehalla**: [Link](https://www.vavel.com/en-us/data/ghazl-el-mehalla/)
+- **Ghazl El Mahallah vs El Ahly Cairo odds & lines**: [Link](https://m.dongqiudi.com/en/odds/54557954)
+
+
+### rennes – dinamo zagreb (N/A, Thu, 10 Dec 2026 09:50:00 -0800)
+
+- **Rennes vs Dinamo Zagreb Confirmed Lineups**: [Link](https://www.whoscored.com/news/AbiqCROAa02RMxiahwluuw/show/cng112-20261210-rennes-vs-dinamo-zagreb-confirmed-lineup-1796921466)
+- **Rennes vs Dinamo Zagreb - Prediction, where to watch, kick-off time and line-ups 10-12-2026**: [Link](https://onefootball.com/en/betting/predictions/rennes-vs-dinamo-zagreb-10-12-2026)
+- **Rennes without four players for Dinamo Zagreb trip**: [Link](https://www.tufutbolero.com/en/news/rennes-without-four-players-for-dinamo-zagreb-trip-261242)
+
+
+### jagiellonia białystok – crystal palace (N/A, Thu, 10 Dec 2026 09:40:00 -0800)
+
+- **O to grają polskie drużyny. Arcytrudne zadanie Lecha i Jagiellonii w LE**: [Link](https://przegladsportowy.onet.pl/pilka-nozna/liga-europy/o-to-graja-polskie-druzyny-arcytrudne-zadanie-lecha-i-jagiellonii-w-le/qg79ebf)
+- **Jagiellonia Białystok - Crystal Palace: transmisja za darmo. Gdzie oglądać w TV i online? (10.12.2026)**: [Link](https://sportowefakty.wp.pl/bukmacherzy/1288574/jagiellonia-bialystok-crystal-palace-transmisja-za-darmo-gdzie-ogladac-w-tv-i-on)
+- **Przed Jagiellonią drugi sprawdzian z Premier League**: [Link](https://www.laczynaspilka.pl/aktualnosci/europejskie-puchary/przed-jagiellonia-drugi-sprawdzian-z-premier-league)
+
+
+### police (N/A, Thu, 10 Dec 2026 09:40:00 -0800)
+
+- **Polish Police Chief Signs Cooperation Memorandum With Morocco at INTERPOL Assembly**: [Link](https://wisevoter.com/world/2026/12/10/poland-morocco-police-cooperation-interpol-memorandum)
+- **Interpol adds Silver Notice to track criminal assets across borders**: [Link](https://www.ncnewsonline.com/news/national/interpol-adds-silver-notice-to-track-criminal-assets-across-borders/article_9aba65cb-0f1d-57ee-b72c-22b4c770c1aa.html)
+- **UK NGOs snubbed by INTERPOL at General Assembly**: [Link](https://www.bastillepost.com/global/article/6438173-uk-ngos-snubbed-by-interpol-at-general-assembly)
+
+
+### أولمبيك مارسيليا ضد سلتا فيغو (N/A, Thu, 10 Dec 2026 09:30:00 -0800)
+
+- **مشاهدة مباراة أولمبيك مارسيليا وسيلتا فيجو في الدوري الأوروبي بث مباشر**: [Link](https://www.sadaelomma.com/2026/12/blog-post_973.html)
+- **أوغو القادميري.. موهبة مغربية تقترب من التألق مع مارسيليا**: [Link](https://twaslnews1.twaslnews.com/9292688/)
+- **موهبة مغربية صاعدة في لائحة مارسيليا لمواجهة سيلطا فيغو اليوم**: [Link](https://inews.ma/news/8853972)
+
+
+### h. beer sheva – juventus (N/A, Thu, 10 Dec 2026 09:20:00 -0800)
+
+- **Licensable picture: Hapoel Beer-Sheva FC v Juventus - UEFA Europa League**: [Link](https://www.reutersconnect.com/item/hapoel-beer-sheva-fc-v-juventus-uefa-europa-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWOEIx)
+- **'Nella Gioia e nel Dolore' Photocall in Rome**: [Link](https://www.reutersconnect.com/item/nella-gioia-e-nel-dolore-photocall-in-rome/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWNk9K)
+- **'Nella Gioia e nel Dolore' Photocall in Rome**: [Link](https://www.reutersconnect.com/item/nella-gioia-e-nel-dolore-photocall-in-rome/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwSFlWNk9H)
+
+
+### europa league (N/A, Thu, 10 Dec 2026 09:20:00 -0800)
+
+- **France Europa League Soccer**: [Link](http://www.idahopress.com/sports/national/france-europa-league-soccer/image_6705f9ff-b0c8-56a5-bfcd-f30c5445e05c.html)
+- **France Europa League Soccer**: [Link](https://www.chronicleonline.com/sports/soccer/france-europa-league-soccer/image_0a3c6a11-455c-579f-a11b-44b6174825bf.html)
+- **France Europa League Soccer**: [Link](https://www.corsicanadailysun.com/sports/national_sports/france-europa-league-soccer/image_7b28db36-a078-5486-945b-225dd848419f.html)
+
+
+### getafe – inter escaldes (N/A, Thu, 10 Dec 2026 09:10:00 -0800)
+
+- **Lamine Diaby, de Tercera RFEF a hacer historia en la Conference ante el Getafe**: [Link](https://as.com/futbol/uefa/lamine-diaby-de-tercera-rfef-a-hacer-historia-en-conference-f202612-n/)
+- **"Recién me entero de que hay rumores y lo que puedo decir es que estamos fuertes"**: [Link](https://www.mundodeportivo.com/futbol/getafe/20261209/1004261036/recien-me-entero-hay-rumores-decir-fuertes.html)
+- **Davinchi, Francho e Iván Azón, novedades del Getafe ante el Inter Escaldes**: [Link](https://www.infobae.com/espana/agencias/2026/12/10/davinchi-francho-e-ivan-azon-novedades-del-getafe-ante-el-inter-escaldes/)
+
+
+### marseille – celta vigo (N/A, Thu, 10 Dec 2026 09:00:00 -0800)
+
+- **Marseille vs Celta Vigo: UEFA Europa League stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cm782xqd61p5t)
+- **Football Bet of the Day: Dan Childs has a 6-5 selection from the Europa League**: [Link](https://www.racingpost.com/sport/football-tips/europa-league/football-bet-of-the-day-for-thursday-december-10-a18OF1U2mqA9/)
+- **Marseille predicted XI v Celta Vigo: Angel Gomes and Keyliane Abdallah to start**: [Link](https://www.getfootballnewsfrance.com/2026/marseille-predicted-xi-v-celta-vigo-angel-gomes-and-keyliane-abdallah-to-start/)
+
+
+### viande rouge (N/A, Thu, 10 Dec 2026 09:00:00 -0800)
+
+- **Viandes rouges : une feuille de route pour ramener les prix entre 85 et 105 DH/kg d’ici 2028**: [Link](https://lematin.ma/economie/viandes-rouges-comment-ramener-les-prix-entre-85-et-105-dhkg-dici-2028/380352)
+- **Casablanca: la viande rouge décroche, les légumes évoluent en ordre dispersé**: [Link](https://h24info.ma/economie/casablanca-viande-rouge-decroche-legum-dispers/)
+- **Viandes rouges: vers une baisse des prix dès janvier ?**: [Link](https://www.lesiteinfo.com/maroc/688261-viandes-rouges-vers-une-baisse-des-prix-des-janvier.html)
+
+
 ### fromage (N/A, Wed, 9 Dec 2026 15:40:00 -0800)
 
 - **L’UE finance une campagne italienne pour le vin et le fromage à hauteur de 8,7 millions d’euros**: [Link](https://www.vinetur.com/fr/20261209112879/eu-funds-italian-wine-and-cheese-campaign-with-euro87-million.html)
