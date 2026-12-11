@@ -1,3 +1,73 @@
+### جوزيف بلاتر (N/A, Fri, 11 Dec 2026 00:30:00 -0800)
+
+- **"يجب أن يقام في إسبانيا".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030**: [Link](https://www.aljazeera.net/sport/2026/12/9/%D8%AF%D9%8A-%D9%84%D8%A7-%D9%81%D9%88%D9%8A%D9%86%D8%AA%D9%8A-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2030)
+- **مونديال 2030: دي لا فوينتي يغذي الإصرار الإسباني على استضافة المباراة النهائية**: [Link](https://radiomars.ma/%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2030-%D8%AF%D9%8A-%D9%84%D8%A7-%D9%81%D9%88%D9%8A%D9%86%D8%AA%D9%8A-%D9%8A%D8%BA%D8%B0%D9%8A-%D8%A7%D9%84%D8%A5%D8%B5%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5/)
+- **الانسحابات تتواصل بالملف الإسباني**: [Link](https://assabah.ma/969166.html)
+
+
+### tgv (N/A, Thu, 10 Dec 2026 23:30:00 -0800)
+
+- **C'est nouveau : un TGV Ouigo desservira chaque jour la Franche-Comté en 2027**: [Link](https://www.ici.fr/bourgogne-franche-comte/doubs-25/c-est-nouveau-un-tgv-ouigo-desservira-chaque-jour-la-franche-comte-en-2027-5539133)
+- **SNCF : un trajet direct Lyon-Bordeaux en Ouigo pour l’été 2027**: [Link](https://www.lyonpremiere.fr/faits-divers/sncf-un-trajet-direct-lyon-bordeaux-en-ouigo-pour-lete-2027/)
+- **Le TGV Ouigo reliera de nouveau Nancy à Paris et Strasbourg dès décemb ...**: [Link](https://www.lagazettefrance.fr/article/letgv-ouigo-reliera-de-nouveau-nancy-a-paris-et-strasbourg-des-decembre-2026)
+
+
+### عبد الصمد الزلزولي (N/A, Thu, 10 Dec 2026 23:10:00 -0800)
+
+- **سان جيرمان يوجه بوصلته نحو نجم المغرب.. وبرشلونة يترقب نصيبه**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D9%88%D8%AC%D9%87-%D8%A8%D9%88%D8%B5%D9%84%D8%AA%D9%87-%D9%86%D8%AD%D9%88-%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8--%D9%88%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8-%D9%86%D8%B5%D9%8A%D8%A8%D9%87/bltf4b66988702acad4)
+- **سيبايوس: التفريط في الزلزولي خطأ كبير**: [Link](https://www.hespress.com/%D8%B3%D9%8A%D8%A8%D8%A7%D9%8A%D9%88%D8%B3-%D8%A7%D9%84%D8%AA%D9%81%D8%B1%D9%8A%D8%B7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-%D8%AE%D8%B7%D8%A3-%D9%83%D8%A8%D9%8A%D8%B1-1853060.html)
+- **الزلزولي يقترب من مجاورة حكيمي في باريس سان جيرمان**: [Link](https://kech24.com/%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D9%85%D8%AC%D8%A7%D9%88%D8%B1%D8%A9-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%81%D9%8A-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86.html)
+
+
+### pompe (N/A, Thu, 10 Dec 2026 22:30:00 -0800)
+
+- **En Allemagne, l’essor des pompes à chaleur pourrait réduire fortement les factures d’énergie**: [Link](https://fr.euronews.com/2026/12/11/en-allemagne-lessor-des-pompes-a-chaleur-pourrait-reduire-fortement-les-factures-denergie)
+- **Les bonus CEE doublent la prime des revenus intermédiaires et remplacent MaPrimeRénov' pour la pompe à chaleur dès le 11 décembre**: [Link](https://www.jechange.fr/energie/electricite/news/pompe-a-chaleur-bonus-cee-doublent-prime-revenus-intermediaires-11-decembre)
+- **Pompes à chaleur hybrides : pourquoi elles n'ont plus droit aux aides**: [Link](https://www.revolution-energetique.com/actus/pompes-a-chaleur-hybrides-pourquoi-elles-nont-plus-droit-aux-aides/)
+
+
+### abdelwahab doukkali (N/A, Thu, 10 Dec 2026 22:20:00 -0800)
+
+- **Décès d’Abdelwahab Doukkali : le procès de deux médecins et d’une clinique privée reporté au 24 décembre**: [Link](https://fr.hespress.com/499941-deces-dabdelwahab-doukkali-le-proces-de-deux-medecins-et-dune-clinique-privee-reporte-au-24-decembre.html)
+- **Dossier du décès du musicien Doukkali.. La justice attend l'expertise de l'Institut des sciences forensiques de la Gendarmerie Royale**: [Link](https://fr.hibapress.com/news-290201.html)
+- **Décès d’Abdelwahab Doukkali: deux médecins et une clinique poursuivis pour homicide involontaire, prochaine audience le 24 décembre**: [Link](https://fr.le360.ma/culture/deces-dabdelwahab-doukkali-deux-medecins-et-une-clinique-poursuivis-pour-homicide-involontaire_YZJMYVLZEBG5ZDMBVIFP3J2PCU/)
+
+
+### منتخب المغرب لكرة القدم (N/A, Thu, 10 Dec 2026 22:00:00 -0800)
+
+- **الجامعة الملكية المغربية لكرة القدم تحصل على جائزتين من الاتحاد العربي للثقافة الرياضية**: [Link](https://frmf.ma/articles/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%AA%D8%AD%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%AC%D8%A7%D8%A6%D8%B2%D8%AA%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%84%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9)
+- **تتويـج جديـد للكـرة المغربيـة**: [Link](https://assabah.ma/969818.html)
+- **جائزتان عربيتان.. كرة القدم المغربية تحصد المجد مرتين في ليلة واحدة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%A7%D9%8A%D9%94%D8%B2%D8%AA%D8%A7%D9%86-%D8%B9%D8%B1%D8%A8%D9%8A%D8%AA%D8%A7%D9%86--%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D8%AC%D8%AF-%D9%85%D8%B1%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9/bltee2043aa8d917919)
+
+
+### تقاعد (N/A, Thu, 10 Dec 2026 22:00:00 -0800)
+
+- **قبيل تنزيل الزيادة المرتقبة.. ضبابية تحيط بمصير أصحاب المعاشات الهزيلة دون 1000 درهم**: [Link](https://al3omk.com/1217810.html)
+- **لقجع وتفاصيل إصلاح المعاشات**: [Link](https://www.hespress.com/%D9%84%D9%82%D8%AC%D8%B9-%D9%88%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B4%D8%A7%D8%AA-1850074.html)
+- **معاشات المتوفين.. تغيير مرتقب في المبالغ التي ستحصل عليها الأرامل وذوو الحقوق.**: [Link](https://expresstv.ma/en-vedette/158448/)
+
+
+### موريتانيا (N/A, Thu, 10 Dec 2026 21:00:00 -0800)
+
+- **الصحراء المغربية.. الجمعية العامة تدير ظهرها لمنظور تصفية الاستعمار**: [Link](https://2m.ma/ar/news/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D8%AF%D9%8A%D8%B1-%D8%B8%D9%87%D8%B1%D9%87%D8%A7-%D9%84%D9%85%D9%86%D8%B8%D9%88%D8%B1-%D8%AA%D8%B5%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D8%B1-20261210)
+- **سيمبريرو "الكذاب" يواصل استهداف المغرب.. ونشطاء مغاربة يتصدون لخرجاته بشأن الصحراء والتصويت الأممي**: [Link](https://barlamane.com/%D8%B3%D9%8A%D9%85%D8%A8%D8%B1%D9%8A%D8%B1%D9%88-%D8%A7%D9%84%D9%83%D8%B0%D8%A7%D8%A8-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8/)
+- **في انتظار موقف رسمي من مدريد، 44 دولة تحسم كلمتها في الأمم المتحدة**: [Link](https://www.cawalisse.com/243733/)
+
+
+### espagne maroc (N/A, Thu, 10 Dec 2026 15:30:00 -0800)
+
+- **Poussée de la droite en Espagne : Rabat prend acte, sans commentaire**: [Link](https://mobile.telquel.ma/instant-t/2026/12/10/poussee-de-la-droite-en-espagne-rabat-prend-acte-sans-commentaire_2022355/)
+- **Maroc-Espagne: les élections passent, le détroit de Gibraltar demeure**: [Link](https://fr.le360.ma/politique/maroc-espagne-les-elections-passent-le-detroit-de-gibraltar-demeure_6SXFYRZHPBEF7INUC3M5X6DKOU/)
+- **Le Maroc et l’Espagne poursuivent leur coopération, avec 14,2 milliards d’euros d’échanges en sept mois**: [Link](https://barlamane.com/fr/le-maroc-et-lespagne-poursuivent-leur-cooperation-avec-142-milliards-deuros-dechanges-en-sept-mois/)
+
+
+### classement ac milan – sunderland (N/A, Thu, 10 Dec 2026 14:30:00 -0800)
+
+- **AC Milan 3-0 Sunderland, Ligue Europa : match terminé**: [Link](https://www.lequipe.fr/Football/match-direct/ligue-europa/2026-2027/ac-milan-sunderland-live/702258)
+- **Amorim, le nouveau "Top Gun" du Milan**: [Link](https://www.eurosport.fr/football/ligue-europa/2026-2027/ligue-europa-i-ac-milan-sunderland-i-ruben-amorim-le-nouveau-top-gun-de-lac-milan_sto23362926/story.shtml)
+- **Milan, Camarda écrit l’histoire : son premier but sous le maillot milanais arrive en Europe**: [Link](https://www.goal.com/fr/news/milan-camarda-ecrit-l-histoire-son-premier-but-sous-le-maillot-milanais-arrive-en-europe/blte732e0849333ec81)
+
+
 ### ghazl el mahallah – al ahly (N/A, Thu, 10 Dec 2026 10:00:00 -0800)
 
 - **Live score: Ghazl El-Mahalla v Ahly (Egyptian Premier League) - Egyptian Football - Sports**: [Link](https://english.ahram.org.eg/NewsContentP/6/585578/Sports/Live-score-Ghazl-ElMahalla-v-Ahly-Egyptian-Premier.aspx)
