@@ -1,3 +1,67 @@
+### classement widad sportive de témara – fus rabat (N/A, Fri, 11 Dec 2026 15:30:00 -0800)
+
+
+
+
+### وزارة التربية الوطنية والتعليم الأولي والرياضة (N/A, Fri, 11 Dec 2026 15:10:00 -0800)
+
+- **وزارة التربية تعلن لوائح شفوي مباريات التعليم**: [Link](https://madar21.com/470512.html)
+- **وزارة التربية الوطنية تفرج عن لوائح الناجحين في المباريات الكتابية للتعليم**: [Link](https://www.hespress.com/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D9%81%D8%B1%D8%AC-%D8%B9%D9%86-%D9%84%D9%88%D8%A7%D8%A6%D8%AD-%D8%A7%D9%84-1853576.html)
+- **نتائج الاختبارات الكتابية لمباراة ولوج أطر المختصين دورة دجنبر 2026**: [Link](https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-ecrit-concours-mokhtassin-decembre-2026/)
+
+
+### كأس العالم للسيدات 2027 (N/A, Fri, 11 Dec 2026 15:00:00 -0800)
+
+- **قرعة كأس العالم للسيدات 2027: المنتخب المغربي في المجموعة الثانية**: [Link](https://frmf.ma/articles/tirage-au-sort-coupe-du-monde-feminine-2027-le-maroc-est-loge-dans-le-groupe)
+- **الجزائر والمغرب في مجموعتين صعبتين.. قرعة مونديال السيدات عام 2027 تسفر عن مواجهات قوية**: [Link](https://www.aljazeera.net/sport/2026/12/12/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA)
+- **قرعة مثيرة للمونديال.. المغرب يصطدم بإنجلترا وإسبانيا تواجه اختبارًا أستراليًا**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%82%D8%B1%D8%B9%D8%A9-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84--%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B5%D8%B7%D8%AF%D9%85-%D8%A8%D8%A7%D9%95%D9%86%D8%AC%D9%84%D8%AA%D8%B1%D8%A7-%D9%88%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D9%8B%D8%A7-%D8%A7%D9%94%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D9%8B%D8%A7/blt46bf700d8ea04e32)
+
+
+### fury vs joshua (N/A, Fri, 11 Dec 2026 14:50:00 -0800)
+
+- **Fury vs Joshua LIVE: Boxing fight updates, undercard, results & text commentary**: [Link](https://www.bbc.com/sport/boxing/live/c61wr913dl8xt)
+- **Tyson Fury vs Anthony Joshua LIVE**: [Link](https://www.skysports.com/boxing/live-blog/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium)
+- **Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right Here**: [Link](https://www.netflix.com/tudum/articles/tyson-fury-anthony-joshua-prelims-live-start-time-how-to-watch)
+
+
+### نهائي (N/A, Fri, 11 Dec 2026 14:10:00 -0800)
+
+- **المنتخب المغربي لكرة اليد سيدات**: [Link](https://ar.sport.le360.ma/internal-gallery/P4YLCC2IFNAMTNTVNZMNMUAMDA/)
+- **البطولة الإفريقية لكرة اليد للسيدات.. لبؤات الأطلس يتفوقن على أوغاندا**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%8A%D8%AF-%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D9%84/)
+- **بث مباشر .. المغرب ضد السنغال من أجل نهائي كأس الرئيس**: [Link](https://ar.sport.le360.ma/football/lions-atlas/OIRED72FZRHYXMS23QOIHY6YYA/)
+
+
+### وداد تمارة ضد الفتح الرباطي (N/A, Fri, 11 Dec 2026 13:30:00 -0800)
+
+- **"تعادل باذخ" بين وداد تمارة والفتح**: [Link](https://www.hespress.com/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A8%D8%A7%D8%B0%D8%AE-%D8%A8%D9%8A%D9%86-%D9%88%D8%AF%D8%A7%D8%AF-%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%81%D8%AA%D8%AD-1854350.html)
+- **مونديال الأندية النسوية يرحل مباراة وداد تمارة والفتح إلى ملعب مولاي الحسن**: [Link](https://radiomars.ma/%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%86%D8%B3%D9%88%D9%8A%D8%A9-%D9%8A%D8%B1%D8%AD%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%88/)
+- **اللحظات الأخيرة من مباراة وداد تمارة والفتح الرياضي 🔥 🔥**: [Link](https://www.elbotola.com/video/details/6b1c7a43e76755f642485efe)
+
+
+### nicole kidman (N/A, Fri, 11 Dec 2026 13:20:00 -0800)
+
+- **‘Perfect Couple’ Season 2 Not Moving Forward at Netflix**: [Link](https://variety.com/2026/tv/news/perfect-couple-season-2-scrapped-netflix-1236972750/)
+- **Netflix Cancels Hit Mystery Series After Initial Season 2 Renewal**: [Link](https://screenrant.com/netflix-the-perfect-couple-season-2-cancellation/)
+- **Nicole Kidman’s ‘The Perfect Couple’ Will Not Be Returning to Netflix for Season 2**: [Link](https://parade.com/entertainment/nicole-kidman-the-perfect-couple-will-not-return-netflix-season-2)
+
+
+### استثمار (N/A, Fri, 11 Dec 2026 12:30:00 -0800)
+
+- **مشاريع استثمارية جديدة بقيمة 24.5 مليار درهم تُحدث 6 آلاف منصب شغل**: [Link](https://www.hespress.com/%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-24-5-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF-1854234.html)
+- **أزيد من 6 آلاف منصب شغل.. لجنة الاستثمارات تصادق على مشاريع بـ24.5 مليار درهم**: [Link](https://kifache.com/469107/%D8%A3%D8%B2%D9%8A%D8%AF-%D9%85%D9%86-6-%D8%A2%D9%84%D8%A7%D9%81-%D9%85%D9%86%D8%B5%D8%A8-%D8%B4%D8%BA%D9%84-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7/)
+- **المنصوري تترأس الدورة الثانية عشرة للجنة الوطنية للاستثمارات – ChoufTV :: TV شوف**: [Link](https://chouftv.ma/press/797734.html)
+
+
+### صحيفة (N/A, Fri, 11 Dec 2026 12:10:00 -0800)
+
+
+
+
+### botola (N/A, Fri, 11 Dec 2026 12:00:00 -0800)
+
+- **Wydad Temara – FUS Rabat – live · stream · lineups | Botola Pro | All Football**: [Link](https://m.dongqiudi.com/en/live/4632906)
+
+
 ### جوزيف بلاتر (N/A, Fri, 11 Dec 2026 00:30:00 -0800)
 
 - **"يجب أن يقام في إسبانيا".. دي لا فوينتي يجدد مطالبته باستضافة بلاده نهائي مونديال 2030**: [Link](https://www.aljazeera.net/sport/2026/12/9/%D8%AF%D9%8A-%D9%84%D8%A7-%D9%81%D9%88%D9%8A%D9%86%D8%AA%D9%8A-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2030)
