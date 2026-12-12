@@ -1,3 +1,71 @@
+### málaga vs barcelona (N/A, Sat, 12 Dec 2026 09:00:00 -0800)
+
+- **Málaga - Barcelona, en directo | Última hora de LaLiga EA Sports hoy en vivo**: [Link](https://www.marca.com/futbol/laliga-ea-sports/malaga-barcelona/2026/12/12/01_0101_20261212_182_178-directo.html)
+- **Málaga - Barcelona hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo**: [Link](https://as.com/futbol/primera/malaga-barcelona-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/)
+- **El líder Barça quiere más: prohibido relajarse ante el colista Málaga**: [Link](https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004261881/lider-barca-quiere-prohibido-relajarse-colista-malaga.html)
+
+
+### مالقا ضد برشلونة (N/A, Sat, 12 Dec 2026 08:50:00 -0800)
+
+- **فليك يفاجئ الجميع في تشكيل برشلونة أمام مالاجا**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%84%D9%8A%D9%83-%D9%8A%D9%81%D8%A7%D8%AC%D9%8A%D9%94-%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D9%81%D9%8A-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D9%85%D8%A7%D9%84%D8%A7%D8%AC%D8%A7/blt74145c1c766b503b)
+- **مباشر مباراة ملقا ضد برشلونة في الدوري الإسباني 2026-2027**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/12/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%85%D9%84%D9%82%D8%A7-%D8%B6%D8%AF-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%84%D8%A7%D9%84%D9%8A%D8%BA%D8%A7)
+- **برشلونة المتصدر يحل ضيفاً ثقيلاً على ملقا**: [Link](https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/la-liga/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AD%D9%84-%D8%B6%D9%8A%D9%81%D8%A7-%D8%AB%D9%82%D9%8A%D9%84%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D9%84%D9%82%D8%A7-2026-12-12)
+
+
+### مان سيتي ضد تشيلسي (N/A, Sat, 12 Dec 2026 08:50:00 -0800)
+
+- **جدول مباريات اليوم السبت 12 ديسمبر 2026 .. القنوات الناقلة والمعلقين**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt240b24e06e91648c)
+- **بطولة إنكلترا: ماريسكا لا يستطيع الحديث عن رحيله عن تشلسي**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261211-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D9%85%D8%A7%D8%B1%D9%8A%D8%B3%D9%83%D8%A7-%D9%84%D8%A7-%D9%8A%D8%B3%D8%AA%D8%B7%D9%8A%D8%B9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B9%D9%86-%D8%B1%D8%AD%D9%8A%D9%84%D9%87-%D8%B9%D9%86-%D8%AA%D8%B4%D9%84%D8%B3%D9%8A)
+- **من تمرد كيبا لصدمة لامبارد.. حكايات من الذاكرة قبل قمة تشلسي والسيتي**: [Link](https://www.alaraby.co.uk/sport/%D9%85%D9%86-%D8%AA%D9%85%D8%B1%D8%AF-%D9%83%D9%8A%D8%A8%D8%A7-%D9%84%D8%B5%D8%AF%D9%85%D8%A9-%D9%84%D8%A7%D9%85%D8%A8%D8%A7%D8%B1%D8%AF-%D8%AD%D9%83%D8%A7%D9%8A%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D9%82%D8%A8%D9%84-%D9%82%D9%85%D8%A9-%D8%AA%D8%B4%D9%84%D8%B3%D9%8A-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D8%AA%D9%8A)
+
+
+### málaga – barcelone (N/A, Sat, 12 Dec 2026 08:40:00 -0800)
+
+
+
+
+### manchester city – chelsea (N/A, Sat, 12 Dec 2026 08:40:00 -0800)
+
+- **Man City vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to stream**: [Link](https://www.skysports.com/football/live-blog/13610602/man-city-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-stream)
+- **Dias and Semenyo start as City make two changes**: [Link](https://www.mancity.com/news/mens/manchester-city-v-chelsea-team-news-and-tactics-63932686)
+- **Alan Shearer Premier League predictions: Man City tipped to edge Chelsea as Hull backed to beat Spurs**: [Link](https://dave.sport/news/alan-shearer-premier-league-predictions-matchweek-15/)
+
+
+### عطلة (N/A, Sat, 12 Dec 2026 08:10:00 -0800)
+
+- **وزارة التربية تتفاعل مع "عطلة السبت"**: [Link](https://www.hespress.com/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AA%D9%81%D8%A7%D8%B9%D9%84-%D9%85%D8%B9-%D8%B9%D8%B7%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-1854474.html)
+- **من التعويضات إلى ساعات العمل.. ملفات بين وزارة التعليم والنقابات على طاولة الحوار**: [Link](https://kifache.com/469121/%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86/)
+- **وزارة التربية الوطنية تكشف مخرجات اجتماع اللجنة العليا للحوار الاجتماعي القطاعي**: [Link](https://ar.le360.ma/societe/AHZHM5BPNNFVTETZ2H6RUQE4Q4/)
+
+
+### النصر ضد الشباب (N/A, Sat, 12 Dec 2026 07:50:00 -0800)
+
+- **مباشر.. مباراة النصر ضد الشباب في الدوري السعودي.. لحظة بلحظة**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/12/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8)
+- **ما القنوات الناقلة لمباراة النصر والشباب في دوري روشن السعودي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/bltf9f78d9237aa3e31)
+- **اختبار ألماني ثقيل ينتظر بوستيكوجلو في الأول بارك**: [Link](https://twaslnews1.twaslnews.com/9374636/)
+
+
+### valencia club de fútbol femenino – fc barcelone (N/A, Sat, 12 Dec 2026 07:50:00 -0800)
+
+- **Patri Guijarro y Aitana Bonmatí, convocadas ante el Valencia**: [Link](https://www.tufutbolero.com/novedades/patri-guijarro-y-aitana-bonmati-convocadas-ante-el-valencia-c79b98)
+- **PREVIA | El Valencia CF Femenino recibe al FC Barcelona en el Puchades**: [Link](https://www.valenciacf.com/previa-el-valencia-cf-femenino-recibe-al-fc-barcelona-en-el-puchades)
+- **El Valencia cierra la liga en 2026**: [Link](https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4622425/el-valencia-cierra-la-liga-en-2026)
+
+
+### paris-sg – paris fc (N/A, Sat, 12 Dec 2026 07:30:00 -0800)
+
+- **PSG-Paris FC : pourquoi le club de la famille Arnault connaît une ascension plus rapide que prévu**: [Link](https://www.lemonde.fr/sport/article/2026/12/12/psg-paris-fc-pourquoi-le-club-de-la-famille-arnault-connait-une-ascension-plus-rapide-que-prevu_6821151_3242.html)
+- **L’OM climatise l’OL**: [Link](https://www.footmercato.net/a1534698660633969465-lom-climatise-lol)
+- **DIRECT. Un derby parisien attendu ce samedi, Michael Olise toujours pas remis**: [Link](https://www.flashscore.fr/actualites/football-ligue-1-direct-un-derby-parisien-attendu-ce-samedi-michael-olise-toujours-pas-remis/jkLcOb0t/)
+
+
+### al-nassr fc – al shabab (N/A, Sat, 12 Dec 2026 07:30:00 -0800)
+
+- **Al Nassr vs Al Shabab: Saudi Pro League stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/ck1wr4xv4yjdt)
+- **Licensable picture: Saudi Pro League - Al Nassr v Al Shabab**: [Link](https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxQU81RUQ)
+- **Cristiano Ronaldo hit by bad news before next Saudi Pro League fixture vs Al-Shabab with Al-Nassr forced in...**: [Link](https://worldsoccertalk.com/news/cristiano-ronaldo-hit-by-bad-news-before-next-saudi-pro-league-fixture-vs-al-shabab-with-al-nassr-forced-into-defensive-change/)
+
+
 ### classement widad sportive de témara – fus rabat (N/A, Fri, 11 Dec 2026 15:30:00 -0800)
 
 
