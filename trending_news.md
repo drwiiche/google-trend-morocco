@@ -1,3 +1,73 @@
+### strikeout (N/A, Sat, 12 Dec 2026 18:20:00 -0800)
+
+- **Rockies use top pick in MiLB Rule 5 Draft on Yankees prospect as Bombers lose 6 players**: [Link](https://www.nydailynews.com/2026/12/09/yankees-rule-5-draft-rockies-mlb-zach-messinger/)
+- **Purple Row After Dark: Wednesday, December 9, 2026, discussion thread**: [Link](https://sports.yahoo.com/mlb/articles/purple-row-dark-wednesday-december-030000537.html)
+- **Did The Colorado Rockies Add An MLB Ready Arm In the MiLB Rule 5 Draft?**: [Link](https://www.kens5.com/video/sports/locked-on/lo-denver/rockies-show/did-the-colorado-rockies-add-an-mlb-ready-arm-in-the-milb-rule-5-draft/535-6913fd38-131f-4734-b4cf-cb69757103b4)
+
+
+### kick (N/A, Sat, 12 Dec 2026 17:20:00 -0800)
+
+- **2026 RLCS Club Kick-Off Primer + On-Site Guide**: [Link](https://www.rocketleague.com/news/2026-rlcs-club-kick-off-primer-on-site-guide)
+- **Rocket League returns to London with Man City and Wolves chasing $300k prize**: [Link](https://www.insideworldfootball.com/2026/12/09/rocket-league-returns-to-london-with-man-city-and-wolves-chasing-300k-prize/)
+- **Rocket League: Twisted Minds vs M80 (BO5) - RLCS Club Championship Kick-Off Playoffs**: [Link](https://decrypt.co/predict/rocket-league-twisted-minds-vs-m80-bo5-rlcs-club-championship-kick-off-playoffs--pwjiq)
+
+
+### ufc (N/A, Sat, 12 Dec 2026 16:20:00 -0800)
+
+- **Main Card Results | UFC 335: Oliveira vs Lopes**: [Link](https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results)
+- **Wind At The Back Of Two Fighters Give Options**: [Link](https://bellyupsports.com/2026/12/wind-at-the-back/)
+- **UFC 335 bonuses: Alex Pereira, 3 more earn $100,000**: [Link](https://www.sherdog.com/news/news/UFC-335-bonuses-Alex-Pereira-3-more-earn-36100000-203973)
+
+
+### ترتيبات ريال بيتيس – راسينغ سانتاندير (N/A, Sat, 12 Dec 2026 14:20:00 -0800)
+
+- **راسينغ سانتاندير يُجبر ريال بيتيس على اقتسام النقاط والمغربي ياسر الزابيري يواصل التألق**: [Link](https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/la-liga/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D9%85%D9%84%D8%AE%D8%B5-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A8%D9%8A%D8%AA%D9%8A%D8%B3-%D9%88%D8%B1%D8%A7%D8%B3%D9%8A%D9%86%D8%BA-%D8%B3%D8%A7%D9%86%D8%AA%D8%A7%D9%86%D8%AF%D9%8A%D8%B1-2026-12-13)
+- **صدام بنكهة مغربية خالصة في الليغا.. الزلزولي وريال بيتيس يواجهون راسينغ سانتاندير وياسر الزابيري**: [Link](https://radiomars.ma/%D8%B5%D8%AF%D8%A7%D9%85-%D8%A8%D9%86%D9%83%D9%87%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AE%D8%A7%D9%84%D8%B5%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%BA%D8%A7-%D8%A7%D9%84%D8%B2%D9%84/)
+- **صدام مغربي بنكهة الميركاتو في لا كارتوخا: برود زابيري القاتل يتفوق على استعراض الزلزولي المحاصر!**: [Link](https://www.goal.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D8%AF%D8%A7%D9%85-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A8%D9%8A%D8%AA%D9%8A%D8%B3-%D8%B1%D8%A7%D8%B3%D9%8A%D9%86%D8%AC-%D8%B3%D8%A7%D9%86%D8%AA%D8%A7%D9%86%D8%AF%D9%8A%D8%B1/blt22a98b4692ad1693)
+
+
+### raja casablanca (N/A, Sat, 12 Dec 2026 14:10:00 -0800)
+
+- **Écriture Botola Pro Inwi: le CODM renverse le Raja et reprend la tête du classement**: [Link](https://radiomars.ma/fr/?p=9303)
+- **Botola Pro : le Wydad accueille le MAS, en espérant un faux pas du CODM face au Raja**: [Link](https://lematin.ma/sports/botola-pro-le-wydad-accueille-le-mas/380674)
+- **El Jinani après la défaite face au COD Meknès : « Le match a**: [Link](https://www.elbotola.com/fr/article/2026-12-12-23-41-915.html)
+
+
+### botola pro (N/A, Sat, 12 Dec 2026 13:30:00 -0800)
+
+- **Difaâ El Jadida vs Hassania Agadir 2-0: Line-ups, Stats & Report | Moroccan Botola**: [Link](https://m.dongqiudi.com/en/match/54583137)
+- **Botola Pro: Difaa El Jadida beat Hassania Agadir to claim their third win of the season (2-0)**: [Link](https://www.elbotola.com/en/article/2026-12-12-20-03-543.html)
+- **Difaâ d'el Jadida - Hassania US Agadir betting tip & best odds | 12.12.2026**: [Link](https://www.futbol24.com/betting-tips/preview/12-12-2026-difaa-del-jadida-hassania-us-agadir-betting-tip/)
+
+
+### هداف الدوري الاسباني (N/A, Sat, 12 Dec 2026 13:10:00 -0800)
+
+- **زابيري يرفع راية المغرب بالليجا.. رقم تهديفي يضعه بجوار رونالدو وليفاندوفسكي**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D9%8A%D8%B1%D9%81%D8%B9-%D8%B1%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%AC%D8%A7--%D9%88%D9%8A%D8%B2%D8%A7%D8%AD%D9%85-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88%D9%84%D9%8A%D9%81%D8%A7%D9%86%D8%AF%D9%88%D9%81%D8%B3%D9%83%D9%8A/blt5192c97f67be9d59)
+- **الزابيري يواصل هز الشباك في "الليغا"**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D9%87%D8%B2-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%BA%D8%A7-1854820.html)
+- **رقم تاريخي للزابيري يضعه بجانب بيلينغهام في "الليغا"**: [Link](https://www.elbotola.com/article/2026-12-12-22-12-391.html)
+
+
+### exercice african lion (N/A, Sat, 12 Dec 2026 13:00:00 -0800)
+
+- **À quoi va ressembler African Lion 2027 dans le nouveau contexte post-Minurso**: [Link](https://medias24.com/2026/12/12/a-quoi-va-ressembler-african-lion-2027-dans-le-nouveau-contexte-post-minurso-1801658/)
+- **African Lion 2027 testera la logistique que le Sénat américain réclamait pour le Maroc**: [Link](https://ledesk.ma/2026/12/12/african-lion-2027-testera-la-logistique-que-le-senat-americain-reclamait-pour-le-maroc/)
+- **L’armée de terre américaine teste quatre technologies logistiques sur les terrains marocains d’African Lion 27**: [Link](https://barlamane.com/fr/larmee-de-terre-americaine-teste-quatre-technologies-logistiques-sur-les-terrains-marocains-dafrican-lion-27/)
+
+
+### yassir zabiri (N/A, Sat, 12 Dec 2026 12:50:00 -0800)
+
+- **Historic milestone for El Zabiri places him alongside Bellingham in La Liga**: [Link](https://www.elbotola.com/en/article/2026-12-12-22-12-614.html)
+- **Yassir Zabiri named LALIGA EA SPORTS Player of the Month for November**: [Link](https://www.laliga.com/en-GB/news/yassir-zabiri-named-laliga-ea-sports-player-of-the-month-for-november)
+- **Zabiri flies the flag for Morocco in La Liga and rivals Ronaldo and Lewandowski**: [Link](https://www.livescore.com/en/news/football/afcon/zabiri-flies-the-flag-for-morocco-in-la-liga-and-rivals-ronaldo-and-lewandowski-goal/)
+
+
+### deportivo alavés gloriosas – real madrid club de fútbol (N/A, Sat, 12 Dec 2026 12:50:00 -0800)
+
+- **Real Madrid squad list against Alavés**: [Link](https://www.realmadrid.com/en-US/news/football/womens-team/squad-call/convocatoria-del-real-madrid-contra-el-alaves-12-12-2026)
+- **Alavés-Real Madrid: last league match of 2026**: [Link](https://www.realmadrid.com/en-US/news/football/womens-team/fixtures/alaves-real-madrid-a-por-los-tres-puntos-en-el-ultimo-partido-de-liga-del-ano-11-12-2026)
+- **Real Madrid prepares for the match against Alavés**: [Link](https://www.realmadrid.com/en-US/news/football/womens-team/trainings/el-equipo-prepara-el-partido-ante-el-alaves-10-12-2026)
+
+
 ### málaga vs barcelona (N/A, Sat, 12 Dec 2026 09:00:00 -0800)
 
 - **Málaga - Barcelona, en directo | Última hora de LaLiga EA Sports hoy en vivo**: [Link](https://www.marca.com/futbol/laliga-ea-sports/malaga-barcelona/2026/12/12/01_0101_20261212_182_178-directo.html)
