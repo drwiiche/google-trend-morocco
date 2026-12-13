@@ -1,3 +1,73 @@
+### om (N/A, Sun, 13 Dec 2026 14:10:00 -0800)
+
+- **Britt Dekker blikt terug op rouwperiode na overlijden vader: 'Met één telefoontje kan je wereld instorten, maar met één telefoontje kan ook je hele wereld weer opstaan'**: [Link](https://www.rtl.nl/boulevard/artikel/5670338/britt-dekker-rouw-overleden-vader)
+- **Britt Dekker: ‘Ik ben niet meer afhankelijk van het rioolputje van de tv-wereld’**: [Link](https://www.ad.nl/mezza/britt-dekker-ik-ben-niet-meer-afhankelijk-van-het-rioolputje-van-de-tv-wereld~ae001d26/)
+- **Britt Dekker blij niet meer afhankelijk te zijn van reality-tv**: [Link](https://nieuws.nl/entertainment/britt-dekker-blij-niet-meer-afhankelijk-te-zijn-van-reality-tv)
+
+
+### la liga (N/A, Sun, 13 Dec 2026 14:00:00 -0800)
+
+- **Licensable picture: ESP: Real Madrid - Deportivo Alaves. La Liga EA Sports. Matchday 16.**: [Link](https://www.reutersconnect.com/item/esp-real-madrid-deportivo-alaves-la-liga-ea-sports-matchday-16/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxSkgxVFI)
+- **Morocco’s Yassir Zabiri overtakes Lamine Yamal with his 13th La Liga goal**: [Link](https://en.hespress.com/151099-moroccos-yassir-zabiri-overtakes-lamine-yamal-with-his-13th-la-liga-goal.html)
+- **Zabiri flies the flag for Morocco in La Liga and rivals Ronaldo and Lewandowski**: [Link](https://www.goal.com/en-za/news/zabiri-flies-the-flag-for-morocco-in-la-liga-and-rivals-ronaldo-and-lewandowski/blt5192c97f67be9d59)
+
+
+### vinicius júnior (N/A, Sun, 13 Dec 2026 14:00:00 -0800)
+
+- **Onde vai passar Real Madrid x Osasuna pelo Espanhol? Como assistir ao vivo**: [Link](https://www.uol.com.br/esporte/ultimas-noticias/2026/12/13/onde-vai-passar-real-madrid-x-osasuna-pelo-espanhol-como-assistir-ao-vivo.ghtm)
+- **Bernardo Silva marca seu primeiro gol em LaLiga**: [Link](https://www.goal.com/br/not%C3%ADcias/bernardo-silva-marca-seu-primeiro-gol-em-laliga/bltef1d9cf614b206d3)
+- **Mourinho recorre ao seu plano “fracassado” para superar o Osasuna**: [Link](https://twaslnews1.twaslnews.com/9406247/)
+
+
+### real madrid – osasuna : composition (N/A, Sun, 13 Dec 2026 13:50:00 -0800)
+
+- **16e journée de Liga : Suivez Real Madrid – Osasuna EN DIRECT**: [Link](https://www.eurosport.fr/football/la-liga/2026-2027/real-madrid-osasuna_mtc21891354/live-commentary.shtml)
+- **Real Madrid-Osasuna : les compositions officielles**: [Link](https://www.footmercato.net/a1523453483210407807-real-madrid-osasuna-les-compositions-officielles)
+- **Dernière session d'entraînement avant le match contre Osasuna**: [Link](https://www.realmadrid.com/fr-FR/actualites/football/equipe-premiere/entrainements/el-equipo-se-esta-entrenando-12-12-2026)
+
+
+### arda güler (N/A, Sun, 13 Dec 2026 13:30:00 -0800)
+
+- **Real Madrid - Osasuna Tahmini: İyi formda olan iki takım arasında bir karşılaşma.**: [Link](https://www.vietnam.vn/tr/nhan-dinh-real-madrid-vs-osasuna-man-so-tai-cua-hai-doi-vao-phom)
+- **Arda Güler geceye damga vurdu! 1 gol, 1 asist**: [Link](https://haberglobal.com/spor/arda-guler-geceye-damga-vurdu-1-gol-1-asist-557962)
+- **Bernardo Silva, La Liga'daki ilk golünü attı**: [Link](https://www.goal.com/tr/haber/bernardo-silva-la-liga-daki-ilk-golunu-atti/bltef1d9cf614b206d3)
+
+
+### classement premier league (N/A, Sun, 13 Dec 2026 13:00:00 -0800)
+
+- **Crystal Palace 2-1 Manchester United, Premier League : match terminé**: [Link](https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/crystal-palace-manchester-united-live/691438)
+- **Revivez la défaite de Manchester United sur la pelouse de Crystal dans le match de la peur en Premier League (2-1)**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/crystal-palace-manchester-united_mtc21883194/live-commentary.shtml)
+- **Combien de minutes Marcus Rashford peut-il jouer ? Mauricio Pochettino fait le point sur son retour à Manchester United**: [Link](https://twaslnews1.twaslnews.com/9481242/)
+
+
+### kylian mbappé (N/A, Sun, 13 Dec 2026 12:50:00 -0800)
+
+- **Mbappe dethrones Messi with a historic record unmatched in the 21st century**: [Link](https://www.goal.com/en/news/mbappe-dethrones-messi-with-a-historic-record-unmatched-in-the-21st-century/bltdd4a85d8001bc143)
+- **Records held by Kylian Mbappe as Ronaldo and Messi surpassed**: [Link](https://www.planetfootball.com/stats-tables/records-held-by-kylian-mbappe)
+- **Real Madrid star Mbappé breaks another Lionel Messi goalscoring record**: [Link](https://getfootballnewsspain.com/real-madrid-star-mbappe-breaks-another-lionel-messi-goalscoring-record/)
+
+
+### الاتحاد التوركي ضد الجيش الملكي (N/A, Sun, 13 Dec 2026 12:40:00 -0800)
+
+- **ما القنوات الناقلة لمباراة اتحاد تواركة والجيش الملكي في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%AA%D9%88%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blta710a963959902fa)
+- **البطولة: الجيش الملكي يحقق انتصارا ثمينا على اتحاد تواركة في الرمق الأخير من المباراة – اليوم 24**: [Link](https://alyaoum24.com/2064435.html)
+- **نيران صديقة تمنح فوزا قاتلا للجيش على تواركة في ديربي الرباط**: [Link](https://ar.sport.le360.ma/football/KZCW476LCFGZLKJCCZDOPO3C2U/)
+
+
+### ol – marseille (N/A, Sun, 13 Dec 2026 11:30:00 -0800)
+
+- **OL 1-2 OM, Ligue 1 : L'OM a tenu et garde sa deuxième place**: [Link](https://www.lequipe.fr/Football/match-direct/ligue-1/2026-2027/lyon-om-live/690381)
+- **Marseille a tenu bon et s'offre la place de dauphin, l'Olympique Lyonnais peut avoir des regrets**: [Link](https://www.eurosport.fr/football/ligue-1/2026-2027/ligue-1-lolympique-de-marseille-tient-bon-et-passera-la-treve-en-position-de-dauphin-lyon-frustre_sto23364415/story.shtml)
+- **Ligue 1: Aguerd, Harit et l’OM s’imposent à Lyon et confortent leur deuxième place**: [Link](https://sport.le360.ma/football/ligue-1/ligue-1-aguerd-harit-et-lom-simposent-a-lyon-et-confortent-leur-deuxieme-place_ZLLB6F5IGNBMRNVA22LSMKMOZU/)
+
+
+### werder – leverkusen (N/A, Sun, 13 Dec 2026 11:30:00 -0800)
+
+- **Rot-Ärger bei Werder Bremen: Nächster Schrott-Rekord für Marco Friedl**: [Link](https://www.bild.de/sport/fussball/rot-aerger-bei-werder-bremen-naechster-schrott-rekord-fuer-marco-friedl-6b1f0c6a8324fcf23b7437f0)
+- **"Wieso nicht?" Leverkusen mischt im Titelrennen mit**: [Link](https://www.kicker.de/wieso-nicht-leverkusen-mischt-im-titelrennen-mit-1280897/artikel)
+- **Werder-Einzelkritik: Friedl mit unnötigem Platzverweis – Note 4,5**: [Link](https://www.weser-kurier.de/werder/profis/werder-einzelkritik-friedl-mit-unnoetigem-platzverweis-note-4-5-doc88v8altxf2g1n892tn6z)
+
+
 ### strikeout (N/A, Sat, 12 Dec 2026 18:20:00 -0800)
 
 - **Rockies use top pick in MiLB Rule 5 Draft on Yankees prospect as Bombers lose 6 players**: [Link](https://www.nydailynews.com/2026/12/09/yankees-rule-5-draft-rockies-mlb-zach-messinger/)
