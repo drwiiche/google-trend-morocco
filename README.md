@@ -1,3 +1,71 @@
+### مدافع (N/A, Mon, 14 Dec 2026 01:30:00 -0800)
+
+- **ليس هالاند.. شكوك إنجليزية تهدد انتقال نجم السيتي إلى برشلونة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D8%B3-%D9%87%D8%A7%D9%84%D8%A7%D9%86%D8%AF--%D8%B4%D9%83%D9%88%D9%83-%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%AA%D9%8A-%D8%A7%D9%95%D9%84%D9%89-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9/blt0bcbe6fdb308665f)
+- **برشلونة يراقب صفقة دفاعية مميزة من مانشستر سيتي**: [Link](https://sport.lesiteinfo.com/elbotola/508064.html)
+- **تقارير إسبانية: برشلونة يضع Gvardiol و Ruben Dias أولوية لتعزيز الدفاع**: [Link](https://m.dongqiudi.com/ar/news/416218)
+
+
+### brahim ghali (N/A, Mon, 14 Dec 2026 00:20:00 -0800)
+
+- **HM the King Congratulates Kenya's Ruto on Independence Day**: [Link](https://www.mapnews.ma/en/activites-royales/hm-king-congratulates-kenyas-ruto-independence-day)
+- **The Prime Minister Sends Congratulations to President of Kenya**: [Link](https://www.fananews.com/language/en/the-prime-minister-sends-congratulations-to-president-of-kenya/)
+- **Pakistan, Kenya vow to strengthen bilateral ties, expand cooperation**: [Link](https://www.app.com.pk/national/pakistan-kenya-vow-to-strengthen-bilateral-ties-expand-cooperation/)
+
+
+### زيتون (N/A, Mon, 14 Dec 2026 00:10:00 -0800)
+
+- **محصول تاونات يهوي بزيت الزيتون**: [Link](https://www.hespress.com/%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D8%AA%D8%A7%D9%88%D9%86%D8%A7%D8%AA-%D9%8A%D9%87%D9%88%D9%8A-%D8%A8%D8%B2%D9%8A%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-1855282.html)
+- **الزيتون بـ3 دراهم و"المشرمل" بـ40.. الخراطي يفسر لـ"فبراير" أسباب الغلاء رغم الوفرة**: [Link](https://febrayer.com/1172689.html)
+- **دراسة المعهد الوطني للبحث الزراعي: الري بنصف الاحتياج المائي يرفع جودة زيت الزيتون المغربي ويقلل التكاليف**: [Link](https://aljareeda.net/98416-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D8%B1.html)
+
+
+### نادي العين (N/A, Mon, 14 Dec 2026 00:10:00 -0800)
+
+- **قضية رحيمي تثير الجدل داخل الرجاء.. ونهضة بركان يتقدم قارياً**: [Link](https://sports.lematin.ma/ar/%D9%85%D9%8A%D9%84%D8%AA%D9%8A%D9%85%D9%8A%D8%AF%D9%8A%D8%A7/%D9%82%D8%B6%D9%8A%D8%A9-%D8%B1%D8%AD%D9%8A%D9%85%D9%8A-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%AF%D8%A7%D8%AE%D9%84-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%88%D9%86%D9%87%D8%B6%D8%A9-%D8%A8%D8%B1%D9%83%D8%A7%D9%86-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D9%82%D8%A7%D8%B1%D9%8A%D8%A7/28888)
+- **تطور جديد في أزمة الرجاء والعين بشأن انتقال حسين رحيمي**: [Link](https://www.365scores.com/ar/news/magazine/%D8%AA%D8%B7%D9%88%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%86/)
+- **حصريا.. العين الإماراتي يعتزم دعم الرجاء ماديا بشرط**: [Link](https://sport.lesiteinfo.com/elbotola/508079.html)
+
+
+### radio mars (N/A, Mon, 14 Dec 2026 00:10:00 -0800)
+
+- **القسم الثاني.. تعثر المتصدر الاتحاد الزموري للخميسات وفوز ثمين لأولمبيك خريبكة في افتتاح الجولة 12**: [Link](https://ar.sport.le360.ma/football/botola/MJKVUPARSBEVNK7NVSFT5AY2QA/)
+- **البطولة الوطنية الاحترافية إنوي.. نتائج وبرنامج باقي مباريات الدورة الثانية عشرة**: [Link](https://2m.ma/ar/news/%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9-%D8%A5%D9%86%D9%88%D9%8A-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%88%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A8%D8%A7%D9%82%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-20261212)
+- **البطولة الوطنية الاحترافية "إنوي" لكرة القدم للقسم الثاني (الدورة الـ12).. الترتيب**: [Link](https://mapsport.ma/%D8%A2%D8%AE%D8%B1-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9-%D8%A5%D9%86%D9%88%D9%8A-%D9%84%D9%83%D8%B1%D8%A9-71/?lang=ar)
+
+
+### akhbarona (N/A, Sun, 13 Dec 2026 23:20:00 -0800)
+
+
+
+
+### الطقس (N/A, Sun, 13 Dec 2026 22:30:00 -0800)
+
+- **طقس بارد مع أمطار خفيفة متوقع اليوم الأحد**: [Link](https://ar.telquel.ma/%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%85%D8%B5%D8%AD%D9%88%D8%A8-%D8%A8%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AE%D9%81%D9%8A%D9%81%D8%A9-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%8A%D9%88-2/)
+- **كتل هوائية باردة تؤثر على المغرب .. وتساقطات مطرية تلوح في الأفق**: [Link](https://www.hespress.com/%D9%83%D8%AA%D9%84-%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9-%D8%AA%D8%A4%D8%AB%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%AA%D8%B3%D8%A7-1854427.html)
+- **أحوال الطقس المرتقبة اليوم السبت**: [Link](https://ar.le360.ma/societe/WAAIA4UOV5H3LAKKU2XTRZS26E/)
+
+
+### météo (N/A, Sun, 13 Dec 2026 22:20:00 -0800)
+
+- **Les prévisions météo pour le lundi 14 décembre**: [Link](https://medias24.com/2026/12/13/meteo-maroc-jour-1802203/)
+- **Froid et gelées en début de semaine, des pluies possibles dans le nord dès jeudi**: [Link](https://fr.le360.ma/societe/froid-et-gelees-en-debut-de-semaine-des-pluies-possibles-dans-le-nord-des-jeudi_CAQAU2UMRBCTFOVIPNDJWHW37E/)
+- **Les températures attendues ce samedi 12 décembre 2026**: [Link](https://fr.hespress.com/499700-les-temperatures-attendues-ce-samedi-12-decembre-2026.html)
+
+
+### شرطة (N/A, Sun, 13 Dec 2026 22:20:00 -0800)
+
+- **أشرف دركزلي: شرطة حلب يسير في الاتجاه الصحيح.. ونسعى لمقارعة الوحدة والخروج بنتيجة إيجابية**: [Link](https://alwatan.sy/%D8%A3%D8%B4%D8%B1%D9%81-%D8%AF%D8%B1%D9%83%D8%B2%D9%84%D9%8A-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AD%D9%84%D8%A8-%D9%8A%D8%B3%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84/)
+- **الوحدة لمواصلة العلامة الكاملة وشرطة حلب لكسر سلسلة الهزائم في دوري سيرتيل**: [Link](https://riadi.alwehda.gov.sy/?p=177891)
+- **بعد واقعة صادمة.. شرطة بلدة أميركية تستقيل بالكامل**: [Link](https://www.skynewsarabia.com/varieties/1910981-%D9%88%D8%A7%D9%82%D8%B9%D8%A9-%D8%B5%D8%A7%D8%AF%D9%85%D8%A9-%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A8%D9%84%D8%AF%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D9%8A%D9%84-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84)
+
+
+### موعد اذان المغرب (N/A, Sun, 13 Dec 2026 21:30:00 -0800)
+
+- **مواعيد الصلوات الخمس اليوم.. اعرف توقيت الأذان في محافظتك**: [Link](https://twaslnews1.twaslnews.com/9505304/)
+- **موعد صلاة الظهر والعصر والمغرب اليوم الاثنين**: [Link](https://www.youlyou.com/117034)
+- **مواقيت الصلاة اليوم الإثنين، موعد أذان الظهر في القاهرة والمحافظات**: [Link](https://www.vetogate.com/5784618)
+
+
 ### om (N/A, Sun, 13 Dec 2026 14:10:00 -0800)
 
 - **Britt Dekker blikt terug op rouwperiode na overlijden vader: 'Met één telefoontje kan je wereld instorten, maar met één telefoontje kan ook je hele wereld weer opstaan'**: [Link](https://www.rtl.nl/boulevard/artikel/5670338/britt-dekker-rouw-overleden-vader)
