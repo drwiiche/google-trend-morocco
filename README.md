@@ -1,3 +1,73 @@
+### وزير الزراعة والثروة الحيوانية (N/A, Mon, 14 Dec 2026 23:10:00 -0800)
+
+- **التكيف الاستباقي مع السوق لتحقيق اختراقات في مجال التصدير.**: [Link](https://www.vietnam.vn/ar/chu-dong-thich-ung-thi-truong-de-but-pha-xuat-khau)
+- **المشهد الآن تحديات الصادرات الزراعية «4»**: [Link](https://gate.ahram.org.eg/daily/News/205803/11/1038791/%D8%A7%D9%84%D8%A7%D8%B9%D9%85%D8%AF%D8%A9/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%C2%AB%C2%BB.aspx)
+- **الأمن الغذائي أم الأمن المائي؟.. معادلة صعبة تواجه الزراعة المصرية**: [Link](https://twaslnews1.twaslnews.com/9537925/)
+
+
+### météo (N/A, Mon, 14 Dec 2026 23:00:00 -0800)
+
+- **Météo : la douceur s’installe, pas d’offensive hivernale en vue**: [Link](https://actualite.lachainemeteo.com/actualite-meteo/2026-12-14/meteo-la-douceur-s-installe-pas-d-offensive-hivernale-en-vue-95163)
+- **Météo cette semaine : souvent gris et doux avant le retour d'un temps très agité sur tout le pays**: [Link](https://www.tameteo.com/actualites/previsions/meteo-cette-semaine-souvent-gris-et-doux-avant-le-retour-d-un-temps-tres-agite-sur-tout-le-pays-previsions.html)
+- **"Un défilé de perturbations" : après un début de semaine calme, quelle météo pour les prochains jours**: [Link](https://www.tf1info.fr/meteo/previsions-bulletin-meteo-france-un-defile-de-perturbations-apres-un-debut-de-semaine-calme-quelle-meteo-pour-les-prochains-jours-2481930.html)
+
+
+### الطقس (N/A, Mon, 14 Dec 2026 22:50:00 -0800)
+
+- **توقعات أحوال الطقس المرتقبة اليوم الثلاثاء**: [Link](https://ar.le360.ma/societe/44C4ZNAUEVDA5EVHXSSE6WIDUA/)
+- **برد وصقيع .. اضطرابات جوية وأمطار محتملة شمال المملكة نهاية الأسبوع**: [Link](https://al3omk.com/1219010.html)
+- **تساقط الثلوج وانخفاض في درجات الحرارة.. مديرية "الأرصاد" تتوقع أجواء غير مستقرة هذا الأسبوع**: [Link](https://ar.lesiteinfo.com/maroc/%D8%AA%D8%B3%D8%A7%D9%82%D8%B7-%D8%A7%D9%84%D8%AB%D9%84%D9%88%D8%AC-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D9%81%D9%8A-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-1038788.html)
+
+
+### carburant (N/A, Mon, 14 Dec 2026 22:20:00 -0800)
+
+- **Prix des carburants en Seine-Saint-Denis : voici les stations les moins chères ce mardi 15 décembre**: [Link](https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-seine-saint-denis-ou-trouver-les-stations-les-moins-cheres-ce-mardi-15-decembre-15-12-2026-VOTIA4AXEFGYDJX6LOJ5IF7QHI.php)
+- **Carburants en Essonne : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 15 décembre**: [Link](https://www.leparisien.fr/economie/consommation/prix-des-carburants-en-essonne-voici-les-stations-les-moins-cheres-ce-mardi-15-decembre-15-12-2026-NVGZ756TYJFS5FTNAFKOYI6VDY.php)
+- **Carburants dans les Yvelines : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 15 décembre**: [Link](https://www.leparisien.fr/economie/consommation/carburants-dans-les-yvelines-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-15-decembre-15-12-2026-PZG4HYMPWNGZBP2T2IKG4ZCFPM.php)
+
+
+### موعد اذان المغرب (N/A, Mon, 14 Dec 2026 21:50:00 -0800)
+
+- **موعد صلاة الظهر والعصر والمغرب اليوم الاثنين**: [Link](https://www.youlyou.com/117034)
+- **مواقيت الصلاة اليوم الثلاثاء 15 ديسمبر 2026 في القاهرة والمحافظات**: [Link](https://twaslnews1.twaslnews.com/9574599/)
+- **جدول مواقيت الصلاة غدًا الثلاثاء 15 ديسمبر 2026 في المنيا ومحافظات مصر**: [Link](https://www.almasryalyoum.com/news/details/4438288)
+
+
+### فوزي لقجع (N/A, Mon, 14 Dec 2026 14:00:00 -0800)
+
+- **لقجع يعرض تدابير دعم القدرة الشرائية .. والمعارضة تنتقد استمرار الغلاء**: [Link](https://www.hespress.com/%D9%84%D9%82%D8%AC%D8%B9-%D9%8A%D8%B9%D8%B1%D8%B6-%D8%AA%D8%AF%D8%A7%D8%A8%D9%8A%D8%B1-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9-1855646.html)
+- **“الحركة الشعبية”: لا تحسن في القدرة الشرائية بعد شهرين من تنصيب الحكومة**: [Link](https://lakome2.com/politique/440912/)
+- **الاستيراد وضبط الأسواق.. لقجع يشرح وصفة الحكومة لخفض أسعار اللحوم الحمراء**: [Link](https://madar21.com/471195.html)
+
+
+### benfica – braga (N/A, Mon, 14 Dec 2026 13:40:00 -0800)
+
+- **Bayern teve prejuízo milionário com ele! Contratação que não vingou vira herói**: [Link](https://www.goal.com/br/not%C3%ADcias/bayern-teve-prejuizo-milionario-com-ele-contratacao-que-nao-vingou-vira-heroi/bltaebf653827c678f2)
+- **Palhinha: «Estou bastante acelerado»**: [Link](https://diadejogo.pt/noticias/palhinha-estou-bastante-acelerado-2026-12-14)
+- **“SLB, SLB, SLB…”: a comunhão entre jogadores e adeptos no final do jogo na Luz**: [Link](https://cnnportugal.iol.pt/videos/slb-slb-slb-a-comunhao-entre-jogadores-e-adeptos-no-final-do-jogo-na-luz/6b2080220cf22114c912b129)
+
+
+### classement al ahly – assiout petroleum (N/A, Mon, 14 Dec 2026 13:20:00 -0800)
+
+- **El Ahly Cairo – Petrol Asyut final (4-1): score · stats · lineups | Egyptian Premier League**: [Link](https://m.dongqiudi.com/en/match/54557958)
+- **Zamalek slip ignites race for second: Al Ahly strike hard as Pyramids continue to dominate**: [Link](https://twaslnews1.twaslnews.com/9562167/)
+- **Al Ahly vs Asyut Petroleum Preview and Prediction**: [Link](https://www.football.com/gh/news/175045)
+
+
+### juventus (N/A, Mon, 14 Dec 2026 13:20:00 -0800)
+
+- **Spalletti senza pace: "Crollo inspiegabile, ma manca un rosso". La dirigenza è delusa**: [Link](https://www.gazzetta.it/Calcio/Serie-A/Juventus/14-12-2026/spalletti-le-parole-del-tecnico-della-juventus-dopo-la-sconfitta-con-il-monza.shtml)
+- **Juventus - Monza (1-2) Serie A 2026**: [Link](https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-juventus-monza-g2638266/)
+- **Juve, ci risiamo. Dall'illusione della rinascita all'incubo dei fischi, lo Stadium perde la pazienza**: [Link](https://www.giornalelavoce.it/news/attualita/766838/juve-ci-risiamo-dall-illusione-della-rinascita-all-incubo-dei-fischi-lo-stadium-perde-la-pazienza.html)
+
+
+### ofppt (N/A, Mon, 14 Dec 2026 13:00:00 -0800)
+
+- **L’expert des RH Hicham Zouanat nommé directeur général de l’OFPPT**: [Link](https://ledesk.ma/enoff/lexpert-des-rh-hicham-zouanat-nomme-directeur-general-de-lofppt/)
+- **Qui est M. Hicham Zouanat, que SM le Roi a nommé Directeur général de l’OFPPT ?**: [Link](https://snrtnews.com/fr/article/qui-est-m-hicham-zouanat-que-sm-le-roi-a-nomme-directeur-general-de-lofppt-164152)
+- **OFPPT: Hicham Zouanat succède à Loubna Tricha, un spécialiste du dialogue social aux commandes**: [Link](https://fr.le360.ma/economie/ofppt-hicham-zouanat-succede-a-loubna-tricha-un-specialiste-du-dialogue-social-aux-commandes_LSUETFPQLFBO3BFYR7JI3VO5GQ/)
+
+
 ### مدافع (N/A, Mon, 14 Dec 2026 01:30:00 -0800)
 
 - **ليس هالاند.. شكوك إنجليزية تهدد انتقال نجم السيتي إلى برشلونة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D8%B3-%D9%87%D8%A7%D9%84%D8%A7%D9%86%D8%AF--%D8%B4%D9%83%D9%88%D9%83-%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%AA%D9%8A-%D8%A7%D9%95%D9%84%D9%89-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9/blt0bcbe6fdb308665f)
