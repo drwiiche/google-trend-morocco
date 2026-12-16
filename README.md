@@ -1,3 +1,71 @@
+### مروة عبدالمنعم (N/A, Tue, 15 Dec 2026 14:40:00 -0800)
+
+- **"رفضت الباروكة".. مروة عبد المنعم تطل بعد إصابتها بالسرطان**: [Link](https://www.alarabiya.net/arab-and-world/egypt/2026/12/15/%D8%B1%D9%81%D8%B6%D8%AA-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%83%D8%A9-%D9%85%D8%B1%D9%88%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D8%AA%D8%B7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B5%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86)
+- **مرض الفنانة مروة عبد المنعم- ما حقيقة إصابتها بالسرطان؟**: [Link](https://www.elconsolto.com/cases-reports/cases-reports-news/details/2026/12/14/3093968/%D9%85%D8%B1%D8%B6-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86%D8%A9-%D9%85%D8%B1%D9%88%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D9%85%D8%A7-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86-)
+- **من محمد منير إلى مروة عبد المنعم.. أزمات صحية تهز الوسط الفني**: [Link](https://www.sayidaty.net/%D9%85%D8%B4%D8%A7%D9%87%D9%8A%D8%B1/%D9%85%D8%B4%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/1843490-%D9%85%D9%86-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D8%A5%D9%84%D9%89-%D9%85%D8%B1%D9%88%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D8%A3%D8%B2%D9%85%D8%A7%D8%AA-%D8%B5%D8%AD%D9%8A%D8%A9-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%81%D9%86%D9%8A)
+
+
+### 2m (N/A, Tue, 15 Dec 2026 14:10:00 -0800)
+
+- **Apollo wins up to £100K to commercialise floating-wind cable connector**: [Link](https://app.dealroom.co/news/note/apollo-wins-up-to-100k-to-commercialise-floating-wind-cable-connector)
+- **Kalypso Offshore Energy awarded funding in Third Round of The Crown Estate’s Supply Chain Accelerator Programme**: [Link](https://cyprusshippingnews.com/2026/12/15/kalypso-offshore-energy-awarded-funding-in-third-round-of-the-crown-estates-supply-chain-accelerator-programme/)
+- **£2 million Manufacturing Facility Support Programme opens**: [Link](https://businesswales.gov.wales/news-and-blog/ps2-million-manufacturing-facility-support-programme-opens)
+
+
+### joão cancelo (N/A, Tue, 15 Dec 2026 14:00:00 -0800)
+
+- **When and where to watch Zaragoza v FC Barcelona**: [Link](https://www.fcbarcelona.com/en/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona)
+- **Real Zaragoza 0-3 Barcelona: Joao Cancelo with three assists then sent off as Gabriel Jesus scores two**: [Link](https://www.bbc.com/sport/football/live/cxzd9e84615dt)
+- **Ander Herrera drops Jose Mourinho truth bomb and reveals Real Madrid regret**: [Link](https://therealchamps.com/ander-herrera-drops-jose-mourinho-truth-bomb-and-reveals-real-madrid-regret)
+
+
+### orian goren (N/A, Tue, 15 Dec 2026 13:50:00 -0800)
+
+- **Orian Goren makes FC Barcelona debut**: [Link](https://www.fcbarcelona.com/en/football/first-team/news/4624465/orian-goren-makes-fc-barcelona-debut)
+- **In Copa del Rey: Debut appearance for Oriyan Goren in Barcelona jersey**: [Link](https://www.ynetnews.com/article/8ge868n7c)
+- **Orian Goren debuts for Barcelona aged 17 in the Copa**: [Link](https://www.tufutbolero.com/en/news/orian-goren-debuts-for-barcelona-aged-17-in-the-copa-8b9bfb)
+
+
+### bourse des valeurs de casablanca (N/A, Tue, 15 Dec 2026 13:40:00 -0800)
+
+- **Bourse: M.S.IN dévoile ses recommandations pour 2027**: [Link](https://www.leconomiste.com/bourse-m-s-in-devoile-ses-recommandations-pour-2027/)
+- **Bourse de Casablanca : trois actions à acheter en 2027 avec un potentiel de hausse allant jusqu'à 38% (M.S.IN)**: [Link](https://lematin.ma/economie/bourse-de-casablanca-trois-actions-a-acheter-en-2027-msin/381246)
+- **Bourse de Casablanca : clôture en territoire négatif**: [Link](https://fr.hespress.com/500558-bourse-de-casablanca-cloture-en-territoire-negatif-41.html)
+
+
+### city (N/A, Tue, 15 Dec 2026 13:20:00 -0800)
+
+- **Raman announces plans for LA’s first city homelessness department**: [Link](https://laist.com/news/housing-homelessness/raman-announces-plans-for-la-city-homelessness-department)
+- **What are time limited subsidies? Program key to mayor's homeless policy**: [Link](https://abc7.com/videoClip/20167135/)
+- **Raman Touts LA’s Time-Limited Subsidy Program to Assist Unhoused People**: [Link](https://mynewsla.com/life/2026/12/15/raman-touts-las-time-limited-subsidy-program-to-assist-unhoused-people/)
+
+
+### démolition (N/A, Tue, 15 Dec 2026 13:00:00 -0800)
+
+- **L'Espagne menace de se retirer de l'organisation : la finale 2030, une affaire d’Etat(s)**: [Link](https://www.eurosport.fr/football/coupe-du-monde/2026/coupe-du-monde-2030-lespagne-menace-de-se-retirer-de-lorganisation-la-finale-2030-une-affaire-detat_sto23364806/story.shtml)
+- **"Infantino a une position très claire pour le Maroc", la finale de la Coupe du monde 2030 ne devrait pas avoir lieu en Espagne, selon Tebas**: [Link](https://rmcsport.bfmtv.com/football/coupe-du-monde/infantino-a-une-position-tres-claire-pour-le-maroc-la-finale-de-la-coupe-du-monde-2030-ne-devrait-pas-avoir-lieu-en-espagne-selon-tebas_AV-202612150309.html)
+- **Mondial 2030 : El Chiringuito, le procès anti-marocain tourne au dérapage**: [Link](https://radiomars.ma/fr/?p=9380)
+
+
+### karim adeyemi (N/A, Tue, 15 Dec 2026 12:30:00 -0800)
+
+- **Licensable picture: Rally against evictions at Rigaer 94 in Berlin**: [Link](https://www.reutersconnect.com/item/rally-against-evictions-at-rigaer-94-in-berlin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwUEkzWTVX)
+- **Licensable picture: Real Zaragoza v FC Barcelona - Copa del Rey**: [Link](https://www.reutersconnect.com/item/real-zaragoza-v-fc-barcelona-copa-del-rey/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwUEkzWTdP)
+- **Licensable picture: Anadolu Efes v Partizan - EuroLeague**: [Link](https://www.reutersconnect.com/item/anadolu-efes-v-partizan-euroleague/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwWUtNR0ZD)
+
+
+### barca vs zaragoza (N/A, Tue, 15 Dec 2026 12:30:00 -0800)
+
+- **La Copa del Rey viene con regalos para Barcelona y Betis**: [Link](https://www.marca.com/apuestas-deportivas/predicciones/2026/12/15/copa-rey-viene-regalos-barcelona-betis.html)
+- **22:00 | 15 DIC 2026 | TIEMPO DE JUEGO**: [Link](https://www.cope.es/programas/tiempo-de-juego/horas-completas/22-00-15-dic-2026-juego-20261215_3494568.html)
+- **Noticias Deportes 16:00 (15/12/26)**: [Link](https://www.ondacero.es/podcast/programas/noticias-deportes/noticias-deportes-1600-151226_202612156b2158aa9db84700071d9030.html)
+
+
+### نادي أنتيقرة ضد فياريال (N/A, Tue, 15 Dec 2026 12:20:00 -0800)
+
+
+
+
 ### وزير الزراعة والثروة الحيوانية (N/A, Mon, 14 Dec 2026 23:10:00 -0800)
 
 - **التكيف الاستباقي مع السوق لتحقيق اختراقات في مجال التصدير.**: [Link](https://www.vietnam.vn/ar/chu-dong-thich-ung-thi-truong-de-but-pha-xuat-khau)
