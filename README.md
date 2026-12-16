@@ -1,3 +1,73 @@
+### mirandés – deportivo (N/A, Wed, 16 Dec 2026 13:50:00 -0800)
+
+- **Mirandés 1 - 2 Deportivo: resumen, resultado y goles**: [Link](https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/)
+- **Alineaciones confirmadas de Mirandés y Dépor hoy, dieciseisavos de Copa del Rey**: [Link](https://www.eldesmarque.com/futbol/copa-del-rey/20261216/alineaciones-confirmadas-mirandes-deportivo-coruna-dieciseisavos-copa-rey_18_020987955.html)
+- **El Depor, ante el reto de esquivar la sangría de los Primeras en Copa**: [Link](https://cadenaser.com/galicia/2026/12/16/el-depor-ante-el-reto-de-esquivar-la-sangria-de-los-primeras-en-copa-radio-coruna/)
+
+
+### associazione sportiva roma – real madrid club de fútbol (N/A, Wed, 16 Dec 2026 12:30:00 -0800)
+
+- **Roma vs Real Madrid: UEFA Women's Champions League stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cqrmgr7l81p4t)
+- **Licensable picture: SOCCER - Women's Champions League - AS Roma vs. Real Madrid**: [Link](https://www.reutersconnect.com/item/soccer-womens-champions-league-as-roma-vs-real-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWERVSDU)
+- **Pau Quesada slams Real Madrid's late return from Vitoria**: [Link](https://www.tufutbolero.com/en/news/pau-quesada-slams-real-madrid-s-late-return-from-vitoria-2357a7)
+
+
+### دين هويسين (N/A, Wed, 16 Dec 2026 12:20:00 -0800)
+
+- **الإصابة تنهي عام لاعب ريال مدريد.. ومورينيو في ورطة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A9-%D8%AA%D9%86%D9%87%D9%8A-%D8%B9%D8%A7%D9%85-%D9%84%D8%A7%D8%B9%D8%A8-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF--%D9%88%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%81%D9%8A-%D9%88%D8%B1%D8%B7%D8%A9/blt997814c628324dc7)
+- **ريال مدريد يعلن إصابة هويسن في الركبة**: [Link](https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5353546-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%87%D9%88%D9%8A%D8%B3%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%83%D8%A8%D8%A9)
+- **تقرير طبي عن هويجسن**: [Link](https://www.realmadrid.com/ar-AE/news/football/first-team/medical-reports/parte-medico-huijsen-16-12-2026)
+
+
+### naples – fiorentina (N/A, Wed, 16 Dec 2026 12:20:00 -0800)
+
+- **Preview: Napoli vs Fiorentina - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/napoli/coppa-italia/preview/napoli-vs-fiorentina-prediction-team-news-lineups_611187.html)
+- **Licensable picture: SOCCER - Coppa Italia - SSC Napoli vs. ACF Fiorentina**: [Link](https://www.reutersconnect.com/item/soccer-coppa-italia-ssc-napoli-vs-acf-fiorentina/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWENNMlg)
+- **Neres still out and De Bruyne left off Napoli's squad**: [Link](https://www.tufutbolero.com/en/news/neres-still-out-and-de-bruyne-left-off-napoli-s-squad-133cd3)
+
+
+### psv eindhoven – vitesse (N/A, Wed, 16 Dec 2026 12:10:00 -0800)
+
+- **LIVE eredivisie | Flink gewijzigd PSV jaagt op vroege openingstreffer tegen kwakkelend Vitesse**: [Link](https://www.ad.nl/voetbal/live-eredivisie-flink-gewijzigd-psv-jaagt-op-vroege-openingstreffer-tegen-kwakkelend-vitesse~a842fd25/)
+- **Bosz verklaart duo Pepi-Lammers en gaat in op stadionplannen in Eindhoven**: [Link](https://www.vi.nl/nieuws/bosz-verklaart-duo-pepi-lammers-en-gaat-in-op-stadionplannen-in-eindhoven)
+- **LIVE KNVB-beker | Drie treffers in zeven minuten: Lammers en Pepi helpen PSV aan ruime voorsprong**: [Link](https://www.ed.nl/psv/live-knvb-beker-drie-treffers-in-zeven-minuten-lammers-en-pepi-helpen-psv-aan-ruime-voorsprong~aab49212/)
+
+
+### arosa ضد أتلتيكو مدريد (N/A, Wed, 16 Dec 2026 11:50:00 -0800)
+
+- **القنوات الناقلة لمباراة أتلتيكو مدريد وأروسا في كأس ملك إسبانيا**: [Link](https://www.eremnews.com/sports/lg9e35g)
+- **أتلتيكو مدريد يتقدم على أروسا بهدف روميرو في كأس ملك إسبانيا.. فيديو**: [Link](https://www.youm7.com/story/2026/12/16/%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%B9%D9%84%D9%89-%D8%A3%D8%B1%D9%88%D8%B3%D8%A7-%D8%A8%D9%87%D8%AF%D9%81-%D8%B1%D9%88%D9%85%D9%8A%D8%B1%D9%88-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D9%84%D9%83/7658342)
+- **تشكيل أتلتيكو مدريد المتوقع أمام أروسا في كأس ملك إسبانيا**: [Link](https://twaslnews1.twaslnews.com/9683907/)
+
+
+### rayo majadahonda – osasuna (N/A, Wed, 16 Dec 2026 11:50:00 -0800)
+
+- **Rayo Majadahonda 2-1 Osasuna: resumen, goles y resultado**: [Link](https://as.com/futbol/copa_del_rey/rayo-majadahonda-osasuna-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/)
+- **La Copa se pone seria**: [Link](https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/16/copa-pone-seria-846007-32.html)
+- **Osasuna cita a 22 jugadores para visitar al Rayo Majadahonda**: [Link](https://www.osasuna.es/osasuna-convocatoria-rayomajadahonda-copadelrey)
+
+
+### ليفربول ضد بورنموث (N/A, Wed, 16 Dec 2026 11:40:00 -0800)
+
+- **قانون اللعبة.. هل استحق ليفربول ركلة جزاء أمام بورنموث في غياب VAR؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9--%D9%87%D9%84-%D8%A7%D8%B3%D8%AA%D8%AD%D9%82-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%B1%D9%83%D9%84%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A1-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%D9%81%D9%8A-%D8%BA%D9%8A%D8%A7%D8%A8-var/bltfbba8e634a2e2f8b)
+- **طريقة مشاهدة مباراة ليفربول وبورنموث اليوم في كأس الرابطة الإنجليزية والقناة الناقلة**: [Link](https://twaslnews1.twaslnews.com/9723352/)
+- **مواعيد مباريات اليوم في كأس الكاراباو.. ليفربول في مواجهة مرتقبة**: [Link](https://www.youlyou.com/119432)
+
+
+### wetter morgen (N/A, Wed, 16 Dec 2026 11:40:00 -0800)
+
+- **Wetter morgen am Donnerstag: Nebel an Donau und Bodensee, Regen im Nordwesten – wo die Sonne durchblitzen kann**: [Link](https://ch.wetter.com/news/wetterbericht-fuer-morgen-donnerstag-17-dezember-2026_aid_6b2237aefb3720b3840a552c.html)
+- **Dezemberlage der milden Art**: [Link](https://www.meteoschweiz.admin.ch/ueber-uns/meteoschweiz-blog/de/2026/12/dezemberlage-der-milden-art.html)
+- **Klima Schweiz: Erste Dezemberhälfte etwas zu mild, trocken und sonnig**: [Link](https://meteonews.ch/de/News/N17088/Erste-Dezemberh%C3%A4lfte-etwas-zu-mild_-trocken-und-sonnig)
+
+
+### الطقس غدًا (N/A, Wed, 16 Dec 2026 11:30:00 -0800)
+
+- **تحذير عاجل من الأرصاد.. منخفض جوي يضرب البلاد وموعد تحسن حالة الطقس**: [Link](https://www.almasryalyoum.com/news/details/4439986)
+- **تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد**: [Link](https://www.alarabiya.net/arab-and-world/egypt/2026/12/11/%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%AC%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84)
+- **استمرار الأمطار الغزيرة في الإسكندرية وانخفاض درجات الحرارة.. فيديو**: [Link](https://www.youm7.com/story/2026/12/16/%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/7658422)
+
+
 ### الاتحاد الإفريقي لكرة القدم (N/A, Wed, 16 Dec 2026 05:40:00 -0800)
 
 - **«كان 2028».. إثيوبيا تحسم الجدل بشأن انسحابها من سباق الاستضافة**: [Link](https://radiomars.ma/%D9%83%D8%A7%D9%86-2028-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8/)
