@@ -1,3 +1,73 @@
+### الاتحاد الإفريقي لكرة القدم (N/A, Wed, 16 Dec 2026 05:40:00 -0800)
+
+- **«كان 2028».. إثيوبيا تحسم الجدل بشأن انسحابها من سباق الاستضافة**: [Link](https://radiomars.ma/%D9%83%D8%A7%D9%86-2028-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8/)
+- **بلد يؤكد استعداده لاحتضان "كان" 2028**: [Link](https://www.elkhabar.com/sport/%D8%A8%D9%84%D8%AF-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D9%87-%D9%84%D8%A7%D8%AD%D8%AA%D8%B6%D8%A7%D9%86-%D9%83%D8%A7%D9%86-2028-277115)
+- **خاص | خبايا أزمة وسيناريوهات كأس أفريقيا وموقف كبار القارة**: [Link](https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AE%D8%A7%D8%B5-%D8%AE%D8%A8%D8%A7%D9%8A%D8%A7-%D8%A3%D8%B2%D9%85%D8%A9-%D9%88%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%88%D9%85%D9%88%D9%82%D9%81-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9)
+
+
+### ثعبان (N/A, Wed, 16 Dec 2026 05:40:00 -0800)
+
+- **بشدّ عضلاته فقط.. ثعبان عملاق يهشم قفصه الزجاجي وسط ذهول مربّيه**: [Link](https://www.aljazeera.net/misc/2026/12/16/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86-%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D9%8A%D9%87%D8%B4%D9%85-%D9%82%D9%81%D8%B5%D9%87-%D8%A7%D9%84%D8%B2%D8%AC%D8%A7%D8%AC%D9%8A-%D8%A8%D8%B6%D8%BA%D8%B7%D8%A9)
+- **فيديو مرعب.. ثعبان بايثون عملاق يحطم قفصه الزجاجى ويصيب مربيه بصدمة**: [Link](https://www.youm7.com/story/2026/12/16/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%85%D8%B1%D8%B9%D8%A8-%D8%AB%D8%B9%D8%A8%D8%A7%D9%86-%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86-%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D9%8A%D8%AD%D8%B7%D9%85-%D9%82%D9%81%D8%B5%D9%87-%D8%A7%D9%84%D8%B2%D8%AC%D8%A7%D8%AC%D9%89-%D9%88%D9%8A%D8%B5%D9%8A%D8%A8-%D9%85%D8%B1%D8%A8%D9%8A%D9%87/7654836)
+- **حذر من هروب الأفعى.. فحطمت قفصها أمام الكاميرات!**: [Link](https://twaslnews1.twaslnews.com/9651631/)
+
+
+### 16 décembre (N/A, Wed, 16 Dec 2026 05:00:00 -0800)
+
+- **Les températures attendues ce mercredi 16 décembre 2026**: [Link](https://fr.hespress.com/500590-les-temperatures-attendues-ce-mercredi-16-decembre-2026.html)
+- **Météo : pluies, neige et baisse des températures à partir de jeudi**: [Link](https://medias24.com/2026/12/16/meteo-maroc-des-prochains-jours-neige-sur-le-moyen-atlas-pluies-sur-le-nord-1803581/)
+- **Météo Maroc: temps froid et nuageux ce mercredi**: [Link](https://www.lesiteinfo.com/maroc/689029-meteo-maroc-temps-froid-et-nuageux-ce-mercredi.html)
+
+
+### avion (N/A, Wed, 16 Dec 2026 04:10:00 -0800)
+
+- **Un ancien pilote de Rafale sera aux commandes : un avion va faire le spectacle dans ce village préféré des Français**: [Link](https://actu.fr/occitanie/collioure_66053/un-ancien-pilote-de-rafale-sera-aux-commandes-un-avion-va-faire-le-spectacle-dans-ce-village-prefere-des-francais_65185767.html)
+- **Les bonnes nouvelles de Noël viennent aussi du ciel à Collioure**: [Link](https://www.lindependant.fr/2026/12/14/les-bonnes-nouvelles-de-noel-viennent-aussi-du-ciel-a-collioure-13702893.php)
+- **C'est un engin stratégique de la sécurité civile : pourquoi cet avion va traverser le ciel du village préféré des Français dans les Pyrénées-Orientales**: [Link](https://www.lindependant.fr/2026/12/16/cest-un-engin-strategique-de-la-securite-civile-pourquoi-cet-avion-va-traverser-le-ciel-du-village-prefere-des-francais-dans-les-pyrenees-orientales-13706019.php)
+
+
+### ambassadeur (N/A, Wed, 16 Dec 2026 04:00:00 -0800)
+
+- **De Londres à Israël, le parcours singulier de Zeineb Bentahila**: [Link](https://medias24.com/2026/12/15/de-londres-a-israel-le-parcours-singulier-de-zeineb-bentahila-1802925/)
+- **«Darkoum hadi»: comment, six ans après la signature de l’accord tripartite, le Maroc et Israël font le plein de bonnes nouvelles**: [Link](https://fr.le360.ma/politique/darkoum-hadi-comment-six-ans-apres-la-signature-de-laccord-tripartite-le-maroc-et-israel-font-le_75RPH2L3CNGE3BRXZV4RVQGZ7Q/)
+- **Le Maroc nomme pour la première fois une ambassadrice en Israël**: [Link](https://www.lemonde.fr/afrique/article/2026/12/15/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-alors-qu-un-nouveau-chapitre-s-ouvre-pour-les-deux-pays_6821805_3212.html)
+
+
+### واين روني (N/A, Wed, 16 Dec 2026 04:00:00 -0800)
+
+- **"يتصرفون مثل الأطفال".. روني ينفجر ويطالب بطرد 4 لاعبين من مانشستر يونايتد**: [Link](https://www.aljazeera.net/sport/2026/12/15/%D9%8A%D8%AA%D8%B5%D8%B1%D9%81%D9%88%D9%86-%D9%85%D8%AB%D9%84-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%B1%D9%88%D9%86%D9%8A-%D9%8A%D9%86%D9%81%D8%AC%D8%B1)
+- **روني: لاعبو مانشستر يونايتد مثل الأطفال الكبار.. وبرونو تحول إلى عبء**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D8%A7%D8%B9%D8%A8%D9%88-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%85%D8%AB%D9%84-%D8%A7%D9%84%D8%A7%D9%94%D8%B7%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1--%D9%88%D8%A8%D8%B1%D9%88%D9%86%D9%88-%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%95%D9%84%D9%89-%D8%B9%D8%A8%D8%A1/blte7c22bbffb13d4cf)
+- **http://127.0.0.1:5004/fetch?url=https://www.albiladpress.com/news/2026/6637/sport/1036609.html**: [Link](https://twaslnews1.twaslnews.com/9621014/)
+
+
+### بنيامين نتنياهو (N/A, Wed, 16 Dec 2026 03:50:00 -0800)
+
+- **آيزنكوت يأمر بمراجعة ترتيبات عائلة نتنياهو الأمنية ويطلب منه إخلاء شقة في القدس**: [Link](https://www.alarabiya.net/arab-and-world/2026/12/16/%D8%A7%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%A7%D9%85%D8%B1-%D8%A8%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8%D8%A7%D8%AA-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D9%85%D9%86%D9%8A%D8%A9-%D9%88%D9%8A%D8%B7%D9%84%D8%A8-%D9%85%D9%86%D9%87-%D8%A7%D8%AE%D9%84%D8%A7%D8%A1-%D8%B4%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%AF%D8%B3)
+- **آيزنكوت يطالب نتنياهو بإخلاء شقته.. ويراجع حماية عائلته**: [Link](https://www.skynewsarabia.com/world/1911549-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A8%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D8%B4%D9%82%D8%AA%D9%87-%D9%88%D9%8A%D8%B1%D8%A7%D8%AC%D8%B9-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%B9%D8%A7%D8%A6%D9%84%D8%AA%D9%87)
+- **كم منزلا يحتاج زعيم المعارضة؟ مساكن نتنياهو تختبر حكومة آيزنكوت**: [Link](https://www.aljazeera.net/news/2026/12/14/%D9%83%D9%85-%D9%85%D9%86%D8%B2%D9%84%D8%A7-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC-%D8%B2%D8%B9%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D9%85%D8%B3%D8%A7%D9%83%D9%86)
+
+
+### importation (N/A, Wed, 16 Dec 2026 02:50:00 -0800)
+
+- **Amid Screwworm Surge, USDA Will Reopen Port for Cattle Imports**: [Link](https://gizmodo.com/flesh-eating-screwworm-cases-are-surging-and-the-usda-plans-to-reopen-a-port-for-imported-cattle-2000852782)
+- **Rising NWS cases raise questions about cattle imports**: [Link](https://www.farmweeknow.com/livestock/rising-nws-cases-raise-questions-about-cattle-imports/article_ce104088-0167-446f-bcbc-164ebddbe071.html)
+- **APHIS Announces Plans to Reopen Del Rio Port to Cattle Trade on January 25**: [Link](https://www.morningagclips.com/aphis-announces-plans-to-reopen-del-rio-port-to-cattle-trade-on-january-25/)
+
+
+### كوريا الجنوبية (N/A, Wed, 16 Dec 2026 02:30:00 -0800)
+
+- **إطلاق صواريخ من كوريا الشمالية بعد يوم من تعهدها بتعزيز قدراتها النووية**: [Link](https://www.aljazeera.net/news/2026/12/16/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%85%D9%86-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%8A%D9%88%D9%85)
+- **كوريا الشمالية تعلن مراجعة إستراتيجيتها للدفاع النووي بوجه تهديدات معادية**: [Link](https://2m.ma/ar/news/%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A5%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%AA%D9%87%D8%A7-%D9%84%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A-%D8%A8%D9%88%D8%AC%D9%87-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-20261215)
+- **كوريا الشمالية تطلق صواريخ غداة إعلان عزمها مراجعة إستراتيجيتها النووية (سيول)**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261216-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%BA%D8%AF%D8%A7%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B9%D8%B2%D9%85%D9%87%D8%A7-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A5%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D8%B3%D9%8A%D9%88%D9%84)
+
+
+### وزارة الداخلية (N/A, Tue, 15 Dec 2026 23:30:00 -0800)
+
+- **الداخلية تُطوّق تجاوزات أعوان السلطة بسحب الأختام وتجميد المهام**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%AA%D9%8F%D8%B7%D9%88%D9%91%D9%82-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%A7%D8%AA-%D8%A3%D8%B9%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-1856663.html)
+- **شبهات تزوير وثائق عقارية تجر عون سلطة إلى التحقيق بالدار البيضاء**: [Link](https://achtari24.com/%D8%B4%D8%A8%D9%87%D8%A7%D8%AA-%D8%AA%D8%B2%D9%88%D9%8A%D8%B1-%D9%88%D8%AB%D8%A7%D8%A6%D9%82-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AC%D8%B1-%D8%B9%D9%88%D9%86-%D8%B3%D9%84%D8%B7%D8%A9-%D8%A5.html)
+- **تزوير وثائق ورسوم ملكية.. أبحاث تفكك خيوط السطو على عقارات الورثة**: [Link](https://sabahagadir.ma/502240.html)
+
+
 ### مروة عبدالمنعم (N/A, Tue, 15 Dec 2026 14:40:00 -0800)
 
 - **"رفضت الباروكة".. مروة عبد المنعم تطل بعد إصابتها بالسرطان**: [Link](https://www.alarabiya.net/arab-and-world/egypt/2026/12/15/%D8%B1%D9%81%D8%B6%D8%AA-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%88%D9%83%D8%A9-%D9%85%D8%B1%D9%88%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D8%AA%D8%B7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B5%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86)
