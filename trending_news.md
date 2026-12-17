@@ -1,3 +1,66 @@
+### benfica – tondela (N/A, Thu, 17 Dec 2026 13:40:00 -0800)
+
+- **Prestianni entrou e fez estragos: o golo do empate do Benfica (vídeo)**: [Link](https://www.abola.pt/noticias/prestianni-entrou-e-fez-estragos-o-golo-do-empate-do-benfica-video-2026121722041457549)
+- **FOTOS: as melhores imagens do duelo para a Taça de Portugal entre Benfica e Tondela**: [Link](https://cnnportugal.iol.pt/fotos/fotos-as-melhores-imagens-do-duelo-para-a-taca-de-portugal-entre-benfica-e-tondela/6b246066d34e08e17ee2e144)
+- **Surpresa: foi com este golo que o Tondela se apanhou a vencer o Benfica na Luz**: [Link](https://www.record.pt/multimedia/videos/detalhe/surpresa-foi-com-este-golo-que-o-tondela-se-apanhou-a-vencer-o-benfica-na-luz?ref=Capas_Ultimas)
+
+
+### ajax (N/A, Thu, 17 Dec 2026 13:00:00 -0800)
+
+- **Sneijder noemt rode kaart Tolu 'stom': 'Je weet dat Getafe hiernaar op zoek is'**: [Link](https://www.vi.nl/nieuws/sneijder-noemt-rode-kaart-tolu-stom-je-weet-dat-getafe-hiernaar-op-zoek-is)
+- **Eindstand UECL: Vrancken juicht, Ajax vloekt en Spaanse ontsnapping**: [Link](https://www.voetbalnieuws.be/news/941164/eindstand-uecl-vrancken-juicht-ajax-vloekt-en-spaanse-ontsnapping)
+- **Bouwman vervangt Janse in thuisduel van Ajax met Getafe**: [Link](https://nieuws.nl/voetbal/bouwman-vervangt-janse-in-thuisduel-van-ajax-met-getafe)
+
+
+### ريال مدريد (N/A, Thu, 17 Dec 2026 12:30:00 -0800)
+
+- **ليلة تألق البدلاء.. ريال مدريد يتفادى مفاجآت كأس الملك أمام أفيلا**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D9%84%D8%A9-%D8%AA%D8%A7%D9%94%D9%84%D9%82-%D8%A7%D9%84%D8%A8%D8%AF%D9%84%D8%A7%D8%A1--%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%AA%D9%81%D8%A7%D8%AF%D9%89-%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%93%D8%AA-%D9%83%D8%A7%D9%94%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%94%D9%81%D9%8A%D9%84%D8%A7/blt4d8577463bdae0eb)
+- **موقف غير معتاد.. مشجعو منافس ريال مدريد يهنئون فينيسيوس بهدفه في مرمى فريقهم (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/18/%D9%85%D9%88%D9%82%D9%81-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B9%D8%AA%D8%A7%D8%AF-%D9%85%D8%B4%D8%AC%D8%B9%D9%88-%D9%85%D9%86%D8%A7%D9%81%D8%B3-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF)
+- **ملخص وأهداف مباراة ريال مدريد ضد ريال أفيلا في كأس ملك إسبانيا**: [Link](https://www.annahar.com/sports/376242/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A3%D9%81%D9%8A%D9%84%D8%A7-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D9%84%D9%83-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7)
+
+
+### أياكس ضد خيتافي (N/A, Thu, 17 Dec 2026 12:30:00 -0800)
+
+- **دوري المؤتمر الأوروبي سفيان أمرابط وريان بونيدا أساسيان مع فريقهما أياكس أمستردام**: [Link](https://radiomars.ma/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%B3%D9%81%D9%8A%D8%A7%D9%86-%D8%A3%D9%85%D8%B1%D8%A7%D8%A8%D8%B7-%D9%88%D8%B1/)
+- **ملخص مباراة أياكس وخيتافي | دوري المؤتمر الأوروبي - الجولة 6**: [Link](https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D9%85%D9%84%D8%AE%D8%B5-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A3%D9%8A%D8%A7%D9%83%D8%B3-%D9%88%D8%AE%D9%8A%D8%AA%D8%A7%D9%81%D9%8A-2026-12-18?videopage=true)
+- **ترتيب أياكس في الدوري الهولندي، النتائج والمباريات | All Football**: [Link](https://m.dongqiudi.com/ar/team/50001295)
+
+
+### kora (N/A, Thu, 17 Dec 2026 12:20:00 -0800)
+
+- **Kora Faber Signs With Illinois State Gymnastics**: [Link](https://goredbirds.com/news/2026/12/17/kora-faber-signs-with-illinois-state-gymnastics.aspx)
+- **Fazio Signs With Illinois State Gymnastics - Illinois State University Athletics**: [Link](https://goredbirds.com/news/2026/12/11/fazio-signs-with-illinois-state-gymnastics.aspx)
+- **Kora Security launches with $20M to build and run AI agents for security teams**: [Link](https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/)
+
+
+### coupe du roi (N/A, Thu, 17 Dec 2026 12:10:00 -0800)
+
+- **Avila-Real Madrid: sans forcer son talent, le Real Madrid de Vinicius file en 8es de finale de la Coupe du Roi**: [Link](https://rmcsport.bfmtv.com/football/copa-del-rey/direct-avila-real-madrid-suivez-le-16e-de-finale-de-coupe-du-roi-en-live_LS-202612170853.html)
+- **Coupe du Roi: le Real Madrid et l’Athletic Bilbao qualifiés pour les 8es**: [Link](https://sport.le360.ma/football/coupe-du-roi-le-real-madrid-et-lathletic-bilbao-qualifies-pour-les-8es_LMBCMRACARBVHDARN6BMOX6GRE/)
+- **Real Madrid : Mbappé, Bellingham et Courtois absents en Copa del Rey**: [Link](https://www.footmercato.net/a2655601343422168526-real-madrid-mbappe-bellingham-et-courtois-absents-en-copa-del-rey)
+
+
+### kooora (N/A, Thu, 17 Dec 2026 12:00:00 -0800)
+
+- **نجم ريال مدريد يسقط قبل العودة: سأكون كاذبًا إن قلت إنني بخير**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%86%D8%AC%D9%85-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%B3%D9%82%D8%B7-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%B3%D8%A7%D9%94%D9%83%D9%88%D9%86-%D9%83%D8%A7%D8%B0%D8%A8%D9%8B%D8%A7-%D8%A7%D9%95%D9%86-%D9%82%D9%84%D8%AA-%D8%A7%D9%95%D9%86%D9%86%D9%8A-%D8%A8%D8%AE%D9%8A%D8%B1/blt4958d9bd5f83790a)
+- **عام من المعاناة وجراحة ثانية.. انتكاسة تهدد بإنهاء موسم أسينسيو مع ريال مدريد**: [Link](https://www.aljazeera.net/sport/2026/12/17/%D8%B1%D8%A7%D8%A4%D9%88%D9%84-%D8%A3%D8%B3%D9%8A%D9%86%D8%B3%D9%8A%D9%88-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF)
+- **ريال مدريد يعلن خضوع راؤول أسينسيو لعملية جراحية في الساق اليمنى**: [Link](https://www.elbotola.com/article/2026-12-17-14-50-164.html)
+
+
+### mbc shahid (N/A, Thu, 17 Dec 2026 12:00:00 -0800)
+
+- **وليد الفراج يثير الجدل بتصريح غامض عن الهلال ويُحذر من ضغط النصر**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AC-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D8%BA%D8%A7%D9%85%D8%B6-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D9%8A%D9%8F%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D9%86%D8%B5%D8%B1/blt1735342b21deb37d)
+- **نتائج مباريات اليوم الأربعاء وترتيب دوري روشن ومباريات غد الخميس**: [Link](https://www.alweeam.com.sa/1305035/2026/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%AF/)
+- **حصاد الجولة الـ 15.. أرقام قياسية للنصر وسابقة تاريخية في الديربي**: [Link](https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%80-15-%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-778926)
+
+
+### غرناطة ضد أتلتيك بيلباو (N/A, Thu, 17 Dec 2026 11:50:00 -0800)
+
+- **غرناطة ضد أتلتيك بيلباو.. غيرينابارينا يضع بيلباو في المقدمة**: [Link](https://turkey-breaking.com/news/2026/12/17/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9-%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83-%D8%A8%D9%8A%D9%84%D8%A8%D8%A7%D9%88-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D9%85%D9%84%D9%83/)
+- **نتيجة مباراة غرناطة ضد أتلتيك بيلباو (النتيجة 0-2): الأهداف والتشكيلة والإحصائيات | الدوري الإسباني للسيدات**: [Link](https://m.dongqiudi.com/ar/match/54546902)
+- **غرناطة ضد أتلتيك بلباو: تحليل وتقديم المباراة والمواجهات المباشرة والإحصائيات**: [Link](https://m.dongqiudi.com/ar/preview/54546902)
+
+
 ### fleetwood – everton (N/A, Thu, 17 Dec 2026 11:40:00 -0800)
 
 - **This lowly team pulled off one of English soccer's biggest upsets and wants to do it again**: [Link](https://www.lanacion.com.ar/usa/this-lowly-team-pulled-off-one-of-english-soccers-biggest-upsets-and-wants-to-do-it-again-nid16122026/)
