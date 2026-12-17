@@ -1,3 +1,73 @@
+### مصر (N/A, Thu, 17 Dec 2026 07:10:00 -0800)
+
+- **محمود حميدة ومفيد عاشور يشاركان في احتفالية بيت الشعر العربي باليوم العالمي للغة العربية**: [Link](https://twaslnews1.twaslnews.com/9767718/)
+- **«ألف للتعليم»: تمكين الأجيال من العربية يعزز هويتها ومشاركتها في صناعة المستقبل**: [Link](https://alwahdanews.ae/articles/%D8%A3%D9%84%D9%81-%D9%84%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%8A%D8%B9%D8%B2%D8%B2-%D9%87%D9%88%D9%8A%D8%AA%D9%87%D8%A7-%D9%88%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%AA%D9%87%D8%A7-%D9%81%D9%8A-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84)
+- **وزير الأوقاف يشارك في احتفالية اليوم العالمي للغة العربية**: [Link](https://www.youlyou.com/121151)
+
+
+### إبراهيم الرباج (N/A, Thu, 17 Dec 2026 06:30:00 -0800)
+
+- **أندية أوروبية تراقب "ميسي المغرب"**: [Link](https://www.hespress.com/%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B1%D8%A7%D9%82%D8%A8-%D9%85%D9%8A%D8%B3%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-1857170.html)
+- **صراع مشتعل بين أربعة أندية كبيرة على إبراهيم الرباج**: [Link](https://radiomars.ma/%D8%B5%D8%B1%D8%A7%D8%B9-%D9%85%D8%B4%D8%AA%D8%B9%D9%84-%D8%A8%D9%8A%D9%86-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%A5%D8%A8/)
+- **باريس سان جيرمان وأياكس أمستردام يخططان لضم موهبة الأشبال إبراهيم الرباج**: [Link](https://sport.rue20.com/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86-%D9%88%D8%A3%D9%8A%D8%A7%D9%83%D8%B3-%D8%A3%D9%85%D8%B3%D8%AA%D8%B1%D8%AF%D8%A7%D9%85-%D9%8A%D8%AE%D8%B7%D8%B7.html)
+
+
+### فولوديمير زيلينسكي (N/A, Thu, 17 Dec 2026 06:00:00 -0800)
+
+- **استقالة زيلينسكي.. نهاية الحرب أم بداية لإخضاع أوكرانيا؟**: [Link](https://www.aljazeera.net/politics/2026/12/17/%D9%87%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%84%D8%A9-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%85%D9%81%D8%AA%D8%A7%D8%AD-%D8%B3%D9%84%D8%A7%D9%85)
+- **أوروبا ترد على ترامب.. دعم واسع لزيلينسكي وخطوة جديدة نحو عضوية الاتحاد**: [Link](https://www.alarabiya.net/arab-and-world/2026/12/17/%D8%A7%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AF%D8%B9%D9%85-%D9%88%D8%A7%D8%B3%D8%B9-%D9%84%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%88%D8%AE%D8%B7%D9%88%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%86%D8%AD%D9%88-%D8%B9%D8%B6%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF)
+- **زيلينسكي في بروكسل يطلب دعماً مالياً وعسكرياً من الاتحاد الأوروبي وسط محادثات لوقف النار**: [Link](https://arabic.euronews.com/2026/12/17/europe-today-zelenskyy-seeks-eu-support-as-ceasefire-talks-intensify)
+
+
+### نهائي (N/A, Thu, 17 Dec 2026 05:20:00 -0800)
+
+- **"طاس" ترفض طعن المغرب ضد هاس**: [Link](https://www.hespress.com/%D8%B7%D8%A7%D8%B3-%D8%AA%D8%B1%D9%81%D8%B6-%D8%B7%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%B6%D8%AF-%D9%87%D8%A7%D8%B3-1857257.html)
+- **“الطاس” ترفض طعن الجامعة في قضية نهائي كأس أمم إفريقيا**: [Link](https://madar21.com/471785.html)
+- **رفض الطعن المقدم من الاتحاد المغربي ضد الألماني أولريش هاس**: [Link](https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D8%B1%D9%81%D8%B6-%D8%A7%D9%84%D8%B7%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A-%D8%A3%D9%88%D9%84%D8%B1%D9%8A%D8%B4-%D9%87%D8%A7%D8%B3-2026-12-17)
+
+
+### لبنان (N/A, Thu, 17 Dec 2026 05:20:00 -0800)
+
+- **الجيش الإسرائيلي بالفيديو: تدريبات عسكرية غير مسبوقة على الحدود مع لبنان**: [Link](https://www.akhbaralyawm.com/news/601134/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88:-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B3%D8%A8%D9%88%D9%82%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D8%B9-%D9%84%D8%A8%D9%86%D8%A7%D9%86)
+- **تحذير داخل الجيش الإسرائيلي: لسنا مستعدين بما يكفي لمواجهة تهديد المسيّرات**: [Link](https://www.i24news.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/middle-east/artc-1e295d0e)
+- **جيش الاحتلال يعلن انتهاء مناورة عسكرية تحاكي تصعيداً واسعاً مع حزب الله**: [Link](https://www.maannews.net/news/2173964.html)
+
+
+### الأيام 24 (N/A, Thu, 17 Dec 2026 04:50:00 -0800)
+
+- **صفقة قد تكون الأكبر في تاريخه العسكري... المغرب يدرس شراء 400 دبابة كورية جنوبية بقيمة 7 مليارات يورو**: [Link](https://www.alquds.co.uk/%D8%B5%D9%81%D9%82%D8%A9-%D9%82%D8%AF-%D8%AA%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1-%D9%81%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A/)
+- **توقع….سيدنا غايكون وصل لكوريا الجنوبية**: [Link](https://www.goud.ma/%D8%B9%D8%A7%D8%AC%D9%84-%D8%B3%D9%8A%D8%AF%D9%86%D8%A7-%D9%88%D8%B5%D9%84-%D9%84%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-1060992/)
+- **الملك محمد السادس يبدأ غدا الأربعاء زيارة رسمية إلى كوريا الجنوبية**: [Link](https://al3omk.com/1219417.html)
+
+
+### équipe du maroc de football (N/A, Thu, 17 Dec 2026 04:20:00 -0800)
+
+- **Football marocain : résultats, joueurs et calendrier du Maroc**: [Link](https://www.foot-sur7.fr/801648-football-marocain-resultats-joueurs-calendrier-maroc)
+- **Walid Regragui et la CAN 2024 : les déclarations qui relancent le débat sur les choix de la sélection marocaine**: [Link](https://industries.ma/walid-regragui-et-la-can-2024-les-declarations-qui-relancent-le-debat-sur-les-choix-de-la-selection-marocaine/)
+- **Regragui révèle les coulisses de l'élimination du… | Yalla Shoot**: [Link](https://www.ysscores.com/fr/news/14125299/regragui-r%C3%A9v%C3%A8le-les-coulisses-de-l%C3%A9limination-du-maroc-%C3%A0-la-can-2023)
+
+
+### سهم (N/A, Thu, 17 Dec 2026 03:50:00 -0800)
+
+- **توقعات سهم ساسكو مطلع 2027: هل يتعافى سهم 4050 بعد هبوطه 43.29%؟ تحليل السعر في 17 ديسمبر 2026**: [Link](https://www.markets.com/ar/news/sasco-stock-price-analysis-forecast-early-2027)
+- **أسهم شركات التكنولوجيا تعود للارتفاع بدعم تفاؤل المستثمرين بشأن الذكاء الاصطناعي**: [Link](https://arabic.euronews.com/2026/12/17/tech-firms-resume-market-gains-on-fresh-ai-linked-investor-optimism)
+- **صعود الأسهم الأمريكية بدعم من قطاع شركات التكنولوجيا**: [Link](https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82/%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%AF%D8%B9%D9%85-%D9%85%D9%86-%D9%82%D8%B7%D8%A7%D8%B9-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-17684)
+
+
+### ramadan (N/A, Thu, 17 Dec 2026 03:30:00 -0800)
+
+- **Ramadan 2027: Sehri and Iftar times announced**: [Link](https://tob.news/ramadan-may-begin-on-8-or-9-february/)
+- **Ramadan likely to begin on 9 Feb; Eid on 11 March**: [Link](https://tob.news/ramadan-likely-to-begin-on-9-feb-eid-on-11-march/)
+- **The CFCM sets February 8, 2027, as the start of Ramadan in France**: [Link](https://en.yabiladi.com/articles/details/210756/cfcm-sets-february-2027-start.html)
+
+
+### ديربي (N/A, Thu, 17 Dec 2026 03:10:00 -0800)
+
+- **مصدر مسؤول يحدد الموعد الرسمي لمباراة الديربي البيضاوي**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D9%85%D9%88%D8%B9%D8%AF%D9%87-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3/)
+- **برنامج مواجهات الجولة الـ11 من البطولة الاحترافية**: [Link](https://assabah.ma/971532.html)
+- **جمهور الرجاء وحده في الديربي… والوداد في مباراة الإياب – اليوم 24**: [Link](https://alyaoum24.com/2065196.html)
+
+
 ### طقس اليوم (N/A, Wed, 16 Dec 2026 22:50:00 -0800)
 
 - **توقعات طقس اليوم الخميس بالمغرب**: [Link](https://www.hespress.com/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-105-1857088.html)
