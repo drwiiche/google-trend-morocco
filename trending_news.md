@@ -1,3 +1,69 @@
+### طقس اليوم (N/A, Wed, 16 Dec 2026 22:50:00 -0800)
+
+- **توقعات طقس اليوم الخميس بالمغرب**: [Link](https://www.hespress.com/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-105-1857088.html)
+- **ثلوج مرتفعات الأطلس تعود.. نشرة إنذارية من مستوى برتقالي تشمل 4 أقاليم**: [Link](https://ar.le360.ma/societe/J5QZCXGSZJGABDMCHWDBDSJNKY/)
+- **خبار زوينة.. أمطار وثلوج متوقعة في المملكة ابتداء من الخميس**: [Link](https://kifache.com/469525/%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B2%D9%88%D9%8A%D9%86%D8%A9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%AB%D9%84%D9%88%D8%AC-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84/)
+
+
+### la météo (N/A, Wed, 16 Dec 2026 22:40:00 -0800)
+
+- **Maine-et-Loire. La météo de ce vendredi 18 décembre 2026… et un anniversaire**: [Link](https://www.le-kiosque.org/actualites/vie-de-la-cite/maine-et-loire-la-meteo-de-ce-vendredi-18-decembre-2026-et-un-anniversaire)
+- **Lorsque des appli aident les passagers qui n’aiment pas trop les turbulences en avion**: [Link](https://partir.ouest-france.fr/magazine/lorsquune-appli-aide-les-passagers-qui-naiment-pas-trop-les-turbulences-en-avions/)
+- **iPhone : une app évalue le risque de retard de votre vol**: [Link](https://www.appsystem.fr/266675/iphone-flights-weather-channel-retards-vol/)
+
+
+### ضمان اجتماعي (N/A, Wed, 16 Dec 2026 22:30:00 -0800)
+
+
+
+
+### tiempo (N/A, Wed, 16 Dec 2026 21:40:00 -0800)
+
+
+
+
+### météo (N/A, Wed, 16 Dec 2026 21:30:00 -0800)
+
+- **La pluie fait son retour ce jeudi, voici les prévisions de la DGM pour la semaine**: [Link](https://fr.le360.ma/societe/la-pluie-fait-son-retour-des-jeudi_XAPSZOKWKNAZXG7ZOIW4O3VMCU/)
+- **Météo : chutes de neige sur le Haut Atlas, jusqu'à 26°C à Lagouira ce jour**: [Link](https://medias24.com/2026/12/16/meteo-maroc-jour-1803793/)
+- **Alerte météo: chutes de neige jeudi et vendredi dans plusieurs provinces**: [Link](https://h24info.ma/h24/alerte-meteo-chutes-de-neige-jeudi-vendredi/)
+
+
+### الطقس (N/A, Wed, 16 Dec 2026 21:30:00 -0800)
+
+- **منخفض جوي قطبي يضرب مصر والأرصاد تحذر من تقلبات الطقس**: [Link](https://arabic.cnn.com/middle-east/article/2026/12/14/a-polar-low-pressure-system-hits-egypt-weather-fluctuations)
+- **تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد**: [Link](https://www.alarabiya.net/arab-and-world/egypt/2026/12/11/%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%AC%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84)
+- **أمطار الشتاء لا تطفئ سخونة الموسم وتأجيل رحلة النيل يوفر 4200 جنيه للفرد**: [Link](https://twaslnews1.twaslnews.com/9753948/)
+
+
+### weather (N/A, Wed, 16 Dec 2026 21:30:00 -0800)
+
+- **Warmer days, rain forecast in lead-up to Christmas**: [Link](https://www.ekathimerini.com/news/1324648/warmer-days-rain-forecast-in-lead-up-to-christmas/)
+- **Greece braces for freezing temperatures as another low-pressure system approaches**: [Link](https://www.grland.com/news/greece-frost-rain-mountain-snow/)
+- **Weather: Heavy rain, frost and snow – Areas where caution is advised**: [Link](https://www.news247.gr/en/weather-heavy-rain-frost-and-snow-areas-where-caution-is-advised/)
+
+
+### wetter (N/A, Wed, 16 Dec 2026 21:30:00 -0800)
+
+- **Weiße Weihnachten in Europa möglich: München und Salzburg mit guter Schneechance**: [Link](https://de.euronews.com/2026/12/17/weisse-weihnachten-in-europa-moglich-munchen-und-salzburg-mit-guter-schneechance)
+- **Fast 1,5 Meter Neuschnee in Italien zum Start der Weihnachtsferien**: [Link](https://www.snowplaza.de/weblog/fast-1-5-meter-neuschnee-in-italien-zum-start-der-weihnachtsferien/)
+- **Zäher Weg zu etwas kälterer Luft**: [Link](https://wetterkanal.kachelmannwetter.com/zaeher-weg-zu-etwas-kaelterer-luft/)
+
+
+### الجزائر (N/A, Wed, 16 Dec 2026 21:00:00 -0800)
+
+- **هذه الولايات على موعد مع طقس متقلب.. أمطار وصقيع وزوابع رملية**: [Link](https://www.echoroukonline.com/%D9%87%D8%B0%D9%87-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%B9-%D8%B7%D9%82%D8%B3-%D9%85%D8%AA%D9%82%D9%84%D8%A8-%D8%A3%D9%85%D8%B7)
+- **رياح وزوابع رملية على عدة ولايات من الوطن اليوم الأربعاء**: [Link](https://www.elbilad.net/national/%D8%B1%D9%8A%D8%A7%D8%AD-%D9%88%D8%B2%D9%88%D8%A7%D8%A8%D8%B9-%D8%B1%D9%85%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B9%D8%AF%D8%A9-%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-147102)
+- **تحذير من أمواج عالية على سواحل جزائرية**: [Link](https://algeriemaintenant.dz/2026/12/%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%A3%D9%85%D9%88%D8%A7%D8%AC/)
+
+
+### حالة الطقس اليوم (N/A, Wed, 16 Dec 2026 20:40:00 -0800)
+
+- **حالة الطقس اليوم في تونس والجزائر والمغرب الخميس 17 ديسمبر 2026**: [Link](https://roayahnews.com/%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%A7%D9%84%D9%85/)
+- **طقس اليوم.. الحرارة في استقرار**: [Link](https://www.nessma.tv/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/actu/%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1/610500)
+- **سماء غائمة جزئيا الى صافية يوم الخميس**: [Link](https://journalistesfaxien.tn/%D8%B3%D9%85%D8%A7%D8%A1-%D8%BA%D8%A7%D8%A6%D9%85%D8%A9-%D8%AC%D8%B2%D8%A6%D9%8A%D8%A7-%D8%A7%D9%84%D9%89-%D8%B5%D8%A7%D9%81%D9%8A%D8%A9-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3/)
+
+
 ### pêche (N/A, Wed, 16 Dec 2026 15:40:00 -0800)
 
 - **Le Maroc et l’Union européenne réduisent de 75 % les captures de dorade rose en 2027**: [Link](https://barlamane.com/fr/le-maroc-et-lunion-europeenne-reduisent-de-75-les-captures-de-dorade-rose-en-2027/)
