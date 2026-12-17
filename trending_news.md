@@ -1,3 +1,24 @@
+### pêche (N/A, Wed, 16 Dec 2026 15:40:00 -0800)
+
+- **Le Maroc et l’Union européenne réduisent de 75 % les captures de dorade rose en 2027**: [Link](https://barlamane.com/fr/le-maroc-et-lunion-europeenne-reduisent-de-75-les-captures-de-dorade-rose-en-2027/)
+- **« C’est encore le Maroc qui gagne », la colère monte en Espagne**: [Link](https://www.bladi.net/maroc-gagne-colere-monte-espagne,125627.html)
+- **La Commission européenne propose de revoir le critère du « stock le plus vulnérable » en Méditerranée occidentale**: [Link](https://agenceurope.eu/fr/bulletin/article/14005/11/la-commission-europeenne-propose-de-revoir-le-critere-du-stock-le-plus-vulnerable-en-mediterranee-occidentale)
+
+
+### napoli (N/A, Wed, 16 Dec 2026 14:20:00 -0800)
+
+- **“Allegri out”, tifosi del Napoli chiedono l’esonero dopo l’eliminazione in Coppa Italia**: [Link](https://www.isolaonline24.it/2026/12/16/allegri-out-tifosi-del-napoli-chiedono-lesonero-dopo-leliminazione-in-coppa-italia/)
+- **Vanoli, la Fiorentina ai quarti e quella scaramanzia durante i rigori: "Ero seduto in panchina..."**: [Link](https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/16-153346979/vanoli_e_la_scaramanzia_durante_i_rigori_ero_seduto_in_panchina)
+- **Napoli-Fiorentina, le pagelle viola: De Gea superstar al Maradona, Njie imprendibile. E Brescianini è glaciale**: [Link](https://www.lanazione.it/firenze/sport/fiorentina/napoli-fiorentina-le-pagelle-viola-gm3npiyk)
+
+
+### équipe du sénégal de football (N/A, Wed, 16 Dec 2026 14:10:00 -0800)
+
+- **"Il avait la langue qui pendait": Pape Thiaw raconte l'intoxication de trois joueurs sénégalais avant la finale de la CAN Sénégal-Maroc**: [Link](https://rmcsport.bfmtv.com/football/coupe-d-afrique-des-nations/il-avait-la-langue-qui-pendait-pape-thiaw-raconte-l-intoxication-de-trois-joueurs-senegalais-avant-la-finale-de-la-can-senegal-maroc_AV-202612130396.html)
+- **Moussa Niakhaté revient sur la finale de la CAN jouée avec le Sénégal contre le Maroc : «Si c'était à refaire, je le referais»**: [Link](https://www.lequipe.fr/Football/Actualites/Moussa-niakhate-revient-sur-la-finale-de-la-can-jouee-avec-le-senegal-contre-le-maroc-si-c-etait-a-refaire-je-le-referais/1750661)
+- **CAN 2025 : pyromane de la finale Maroc-Sénégal, Pape Thiaw continue de souffler sur les braises**: [Link](https://lematin.ma/sports/can-2025-pyromane-de-la-finale-pape-thiaw-souffle-sur-les-braises/380994)
+
+
 ### mirandés – deportivo (N/A, Wed, 16 Dec 2026 13:50:00 -0800)
 
 - **Mirandés 1 - 2 Deportivo: resumen, resultado y goles**: [Link](https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/)
