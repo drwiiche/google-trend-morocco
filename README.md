@@ -1,3 +1,73 @@
+### fleetwood – everton (N/A, Thu, 17 Dec 2026 11:40:00 -0800)
+
+- **This lowly team pulled off one of English soccer's biggest upsets and wants to do it again**: [Link](https://www.lanacion.com.ar/usa/this-lowly-team-pulled-off-one-of-english-soccers-biggest-upsets-and-wants-to-do-it-again-nid16122026/)
+- **Fleetwood Town vs Everton Predictions, Bet Builder Tips & Team News: Toffees to grind out a victory**: [Link](https://www.goal.com/en-gb/betting/tips/fleetwood-town-vs-everton-predictions-17-12-2026/A%3Ablt3cfc7d5b23cd6055)
+- **That Prize Guy returns as back-of-shorts sponsor for Everton tie**: [Link](https://www.fleetwoodtownfc.com/that-prize-guy-returns-as-back-of-shorts-sponsor-for-everton-tie/)
+
+
+### real ávila vs real madrid (N/A, Thu, 17 Dec 2026 11:20:00 -0800)
+
+- **Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...**: [Link](https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-deja-casa-guardia-pretoriana-mbappe-courtois-konate-cucurella-valverde-bellingham.html)
+- **El gran día del Real Ávila**: [Link](https://as.com/futbol/copa_del_rey/el-gran-dia-del-real-avila-f202612-n/)
+- **Mourinho: «¡No debemos ser eliminados por un equipo como el Real Ávila!»**: [Link](https://www.elbotola.com/es/article/2026-12-17-13-23-494.html)
+
+
+### ajax – getafe (N/A, Thu, 17 Dec 2026 11:20:00 -0800)
+
+- **Preview: Ajax vs Getafe - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html)
+- **Míchel rings the changes and makes Ter Stegen decision**: [Link](https://www.goal.com/en/news/michel-rings-the-changes-and-makes-ter-stegen-decision/bltb4097f5b670949f2)
+- **Ajax welcome back five players for Getafe Conference League clash**: [Link](https://m.dongqiudi.com/en/news/444872)
+
+
+### real ávila cf – real madrid (N/A, Thu, 17 Dec 2026 11:10:00 -0800)
+
+- **Real Madrid's starting lineup against Ávila**: [Link](https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-contra-el-avila-17-12-2026)
+- **Real Avila vs. Real Madrid Predictions: Los Blancos Face Down Ultimate Copa del Rey Underdog**: [Link](https://www.si.com/soccer/real-avila-vs-real-madrid-predictions-copa-del-rey-12-17-26)
+- **Mourinho: “The most difficult thing is keeping players happy, and keeping their agents happy”**: [Link](https://www.managingmadrid.com/coach/116802/mourinho-the-most-difficult-thing-is-keeping-players-happy-and-keeping-their-agents-happy)
+
+
+### ريال سوسيداد (N/A, Thu, 17 Dec 2026 10:20:00 -0800)
+
+- **فليك يتلقى دفعة ثنائية قبل مواجهة سوسيداد**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%84%D9%8A%D9%83-%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%AF%D9%81%D8%B9%D8%A9-%D8%AB%D9%86%D8%A7%D9%8A%D9%94%D9%8A%D8%A9-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF/blt28cad96346451030)
+- **بيدري وتشافي إسبارت مرشحان للمشاركة مع برشلونة أمام ريال سوسيداد**: [Link](https://www.elbotola.com/article/2026-12-17-11-13-505.html)
+- **إصابات وغيابات برشلونة: من يغيب ومواعيد العودة المتوقعة | All Football**: [Link](https://m.dongqiudi.com/ar/injuries/50001756)
+
+
+### دواجن (N/A, Thu, 17 Dec 2026 10:00:00 -0800)
+
+- **بعد التراجع الكبير.. سعر الفراخ البيضاء اليوم الخميس 17 ديسمبر 2026 في بورصة الدواجن (البيض بكام؟)**: [Link](https://www.almasryalyoum.com/news/details/4440422)
+- **أسعار الدواجن اليوم الخميس 17 ديسمبر 2026 في البورصة والأسواق**: [Link](https://akhbarelyom.com/news/newdetails/4924695/1/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-17-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-202)
+- **أسعار الدواجن اليوم الخميس 17 ديسمبر 2026 في الأسواق.. بكام الوراك والبانية؟**: [Link](https://darelhilal.com/News/3365258.aspx)
+
+
+### ثلج (N/A, Thu, 17 Dec 2026 09:30:00 -0800)
+
+- **نشرة جوية إنذارية تبشر بأمطار وثلوج**: [Link](https://www.hespress.com/%D9%86%D8%B4%D8%B1%D8%A9-%D8%AC%D9%88%D9%8A%D8%A9-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%A8%D8%B4%D8%B1-%D8%A8%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%AB%D9%84%D9%88%D8%AC-1857295.html)
+- **أمطار وثلوج ورياح مرتقبة بعدد من المناطق إلى غاية الأحد**: [Link](https://assabah.ma/971602.html)
+- **أجواء باردة مع تساقطات مطرية متوقعة اليوم الأحد**: [Link](https://ar.telquel.ma/%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%85%D8%B9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%AB%D9%84%D9%88%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D8%AA-%D9%85%D8%AA/)
+
+
+### classement al riyad – al ittihad (N/A, Thu, 17 Dec 2026 09:10:00 -0800)
+
+- **How Matthijs de Ligt shrugged off Anfield horror show to begin redemption arc**: [Link](https://www.the-independent.com/sport/football/matthijs-de-ligt-man-utd-mauricio-pochettino-leipzig-b3099479.html)
+- **Mauricio Pochettino Already Doing What Amorim & Carrick Couldn't As Boss Pushes For Major Coup**: [Link](https://sports.yahoo.com/soccer/articles/mauricio-pochettino-already-doing-amorim-150436046.html)
+- **Loudoun County Commissioner of Revenue Tax Relief 121726**: [Link](https://www.loudounnow.com/public_notices/loudoun-county-commissioner-of-revenue-tax-relief-121726/pdf_006dec2a-ac97-496b-af7c-443fea98a808.html)
+
+
+### yasmine kabbaj (N/A, Thu, 17 Dec 2026 09:00:00 -0800)
+
+- **À 22 ans, cette Marocaine a gagné 181 places au classement mondial et battu trois joueuses du top 100**: [Link](https://www.bladi.net/marocaine-gagne-places-classement-mondial-battu-trois-joueuses-top,125636.html)
+- **Tennis : Yasmine Kabbaj, la révélation marocaine qui frappe aux portes du top 200**: [Link](https://sportnewsafrica.com/actualites/tennis-yasmine-kabbaj-la-revelation-marocaine-qui-frappe-aux-portes-du-top-200/)
+- **Tennis : Yasmine Kabbaj, la révélation marocaine qui frappe aux portes du top 200**: [Link](https://twaslnews1.twaslnews.com/9760115/)
+
+
+### ferraille (N/A, Thu, 17 Dec 2026 08:50:00 -0800)
+
+- **Ferraille européenne : Bruxelles réintègre le fer et l’acier pour le Maroc**: [Link](https://medias24.com/2026/12/17/ferraille-europeenne-bruxelles-reintegre-le-fer-et-lacier-pour-le-maroc-1803973/)
+- **Vieux pneus, vêtements usagés et ferraille pourront encore être envoyés d’Europe au Maroc**: [Link](https://www.bladi.net/vieux-pneus-vetements-usages-ferraille-pourront-envoyes-europe-maroc,125638.html)
+- **L’Union européenne continuera à exporter des déchets en Inde et en Egypte**: [Link](https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html)
+
+
 ### مصر (N/A, Thu, 17 Dec 2026 07:10:00 -0800)
 
 - **محمود حميدة ومفيد عاشور يشاركان في احتفالية بيت الشعر العربي باليوم العالمي للغة العربية**: [Link](https://twaslnews1.twaslnews.com/9767718/)
