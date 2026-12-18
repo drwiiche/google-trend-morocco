@@ -1,3 +1,66 @@
+### bayern munich vs sv werder bremen standings (N/A, Fri, 18 Dec 2026 14:30:00 -0800)
+
+- **Match report: FC Bayern Women vs. Nürnberg, Bundesliga Matchday 12**: [Link](https://fcbayern.com/frauen/en/news/match-reports/2026/12/match-report-fc-bayern-women-nurnberg-bundesliga-matchday-12)
+- **Zadrazil and Bayern's women break the men's unbeaten record**: [Link](https://www.tufutbolero.com/en/news/zadrazil-and-bayern-s-women-break-the-men-s-unbeaten-record-a30bc6)
+- **Recap: Bayern Munich 5-0 1. FC Nürnberg (Frauen-Bundesliga)**: [Link](https://www.bavarianfootballworks.com/bayern-munich-match-observations/279849/bayern-munich-5-0-1-fc-nurnberg-frauen-bundesliga-match-recap)
+
+
+### classement us lecce – inter milan (N/A, Fri, 18 Dec 2026 14:20:00 -0800)
+
+- **Lecce vs Inter Milan: Italian Serie A stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cqx2xz4rn868t)
+- **Inter player ratings vs Lecce: Nicolo Barella shines as Nerazzurri cruise to five-goal victory**: [Link](https://www.goal.com/en-us/news/inter-player-ratings-lecce-nicolo-barella-inter-win/blt5fd7f3bb7f2427a6)
+- **Licensable picture: US Lecce v FC Internazionale, Serie A, Football**: [Link](https://www.reutersconnect.com/item/us-lecce-v-fc-internazionale-serie-a-football/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDMDZPWVU)
+
+
+### inter milan (N/A, Fri, 18 Dec 2026 13:40:00 -0800)
+
+- **Preview: Frosinone vs Lazio - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html)
+- **Licensable picture: Frosinone Calcio v SS Lazio - Serie A Enilive**: [Link](https://www.reutersconnect.com/item/frosinone-calcio-v-ss-lazio-serie-a-enilive/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFVMVlZYMQ)
+- **Frosinone 2-6 Lazio: Marauding Aquile Fire Warning to Inter Milan**: [Link](https://thelaziali.com/2026/12/18/frosinone-2-6-lazio-marauding-aquile-fire-warning-to-inter-milan/)
+
+
+### السودان (N/A, Fri, 18 Dec 2026 12:40:00 -0800)
+
+- **Sudanese political groups agree humanitarian truce is key to ending crisis**: [Link](https://sudantribune.com/article/322454)
+- **UN chief reiterates call for end to conflict in Sudan**: [Link](https://breakingthenews.net/Article/UN-chief-reiterates-call-for-end-to-conflict-in-Sudan/67803586)
+- **Sudan’s Democratic Bloc disowns outcome of Kigali talks**: [Link](https://www.radiotamazuj.org/en/news/article/sudans-democratic-bloc-disowns-outcome-of-kigali-talks)
+
+
+### meteo di domani (N/A, Fri, 18 Dec 2026 12:10:00 -0800)
+
+- **Avviso di allerta meteo per fenomeni meteorologici avversi dalle ore 6:00 di sabato 19 dicembre alle ore 6:00 di domenica 20 dicembre 2026**: [Link](https://www.comune.napoli.it/novita/avviso-di-allerta-meteo-per-fenomeni-meteorologici-avversi-dalle-ore-600-di-sabato-19-dicembre-alle-ore-600-di-domenica-20-dicembre-2026/)
+- **Scontri dopo Puteolana-Portici, altri 3 giovani ultras in carcere: indagini su video e social**: [Link](https://www.cronachedellacampania.it/2026/12/scontri-dopo-puteolana-portici-altri-3-giovani-ultras-carcere/)
+- **Per il maltempo sospese numerose corse degli aliscafi nel golfo di Napoli**: [Link](https://www.ansa.it/campania/notizie/2026/12/18/per-il-maltempo-sospese-numerose-corse-degli-aliscafi-nel-golfo-di-napoli_a825398c-c973-470d-931d-e838d58fb009.html)
+
+
+### الطقس غدًا (N/A, Fri, 18 Dec 2026 11:50:00 -0800)
+
+- **«حر في عز ديسمبر».. بيان عاجل بشأن حالة الطقس: «ارتفاع 7 درجات مئوية»**: [Link](https://www.almasryalyoum.com/news/details/4441831)
+- **الأرصاد: استقرار الأحوال الجوية الأسبوع المقبل مع ارتفاع طفيف في الحرارة وشبورة مائية في الصباح الباكر**: [Link](https://darelhilal.com/News/3366870.aspx)
+- **«الأرصاد» تكشف موعد ذروة ارتفاع درجات الحرارة الأسبوع المقبل.. وتُحذر من برودة الليل**: [Link](https://www.elwatannews.com/news/details/8419430)
+
+
+### météo demain (N/A, Fri, 18 Dec 2026 11:50:00 -0800)
+
+- **Tempête Diane en France : des rafales de près de 100 km/h attendues ce samedi, 52 départements placés en vigilance jaune**: [Link](https://www.tameteo.com/actualites/previsions/tempete-diane-des-rafales-de-pres-de-100-km-h-attendues-demain-52-departements-places-en-vigilance-jaune.html)
+- **Pluies au sud-est, neige dans les Alpes et vent fort à l'ouest**: [Link](https://actualite.lachainemeteo.com/alerte-meteo/9728-pluies-et-orages-au-sud-est-jusqu-a-100-mm-sur-les-cevennes)
+- **Val-de-Marne : vigilance jaune pour vents violents ce samedi 19 décembre**: [Link](https://www.kremlinbicetre.fr/actualites/val-de-marne-vigilance-jaune-pour-vents-violents-ce-samedi-19-decembre/)
+
+
+### عبد الرزاق حمد الله (N/A, Fri, 18 Dec 2026 11:40:00 -0800)
+
+- **الهدف المُنتظر يهدد الاتحاد.. حمدالله يكتب تاريخًا جديدًا من رمية تماس**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%85%D9%8F%D9%86%D8%AA%D8%B8%D8%B1-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF--%D8%AD%D9%85%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%83%D8%AA%D8%A8-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8B%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D9%8B%D8%A7-%D9%85%D9%86-%D8%B1%D9%85%D9%8A%D8%A9-%D8%AA%D9%85%D8%A7%D8%B3/blt2a0f698b19041f9f)
+- **عبدالرزاق حمدالله يرفض مفارقة عمر السومة: ذكاء كبير رغم الجودة الفنية الرديئة أمام الفيصلي.. ومواطنه علّمه كيف يكون الهداف!**: [Link](https://www.goal.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%B2%D8%A7%D9%82-%D8%AD%D9%85%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B1%D9%81%D8%B6-%D9%85%D9%81%D8%A7%D8%B1%D9%82%D8%A9-%D8%B9%D9%85%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D9%85%D8%A9-%D8%B0%D9%83%D8%A7%D8%A1-%D9%83%D8%A8%D9%8A%D8%B1-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%AC%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%AF%D9%8A%D9%8A%D9%94%D8%A9-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%D9%8A--%D9%88%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%87-%D8%B9%D9%84%D9%91%D9%85%D9%87-%D9%83%D9%8A%D9%81-%D9%8A%D9%83%D9%88%D9%86-%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%81/blt6c2b423df4b7ac66)
+- **البحراوي يتألق بثنائية ويدشن سجله التهديفي في الدوري السعودي**: [Link](https://barlamanesport.com/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D8%A7%D9%88%D9%8A-%D9%8A%D8%AA%D8%A3%D9%84%D9%82-%D8%A8%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D9%88%D9%8A%D8%AF%D8%B4%D9%86-%D8%B3%D8%AC%D9%84%D9%87-%D8%A7%D9%84%D8%AA/)
+
+
+### weather tomorrow (N/A, Fri, 18 Dec 2026 11:40:00 -0800)
+
+- **A Weather Prediction Center forecast issued Dec. 18 warns of winter weather and high winds in parts of Washington, Oregon, California, Idaho and other northwest states.**: [Link](https://lufkindailynews.com/news_reuters/national/a-weather-prediction-center-forecast-issued-dec-18-warns-of-winter-weather-and-high-winds/image_e82db901-2107-5a17-8490-f188846cee15.html)
+- **UPDATE: Winter storm warning issued for Shasta Cascade from Sunday to Tuesday**: [Link](https://www.sacbee.com/news/weather-news/article318626686.html)
+- **Atmospheric river could bring flooding to Willamette Valley**: [Link](https://www.statesmanjournal.com/story/weather/2026/12/18/oregon-rain-could-bring-flooding-this-weekend-to-willamette-valley/93300548007/)
+
+
 ### lecce – inter (N/A, Fri, 18 Dec 2026 11:10:00 -0800)
 
 - **Lecce-Inter: Provedel titolare, Gaspar al posto di Tiago Gabriel**: [Link](https://www.tufutbolero.com/it/notizie/lecce-inter-provedel-titolare-gaspar-al-posto-di-tiago-2073b0)
