@@ -1,3 +1,52 @@
+### الطقس اليوم (N/A, Thu, 17 Dec 2026 23:20:00 -0800)
+
+- **توقعات طقس اليوم الجمعة بالمغرب**: [Link](https://www.hespress.com/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-101-1857712.html)
+- **أمطار وثلوج ورياح مرتقبة بعدد من المناطق إلى غاية الأحد**: [Link](https://assabah.ma/971602.html)
+- **أجواء باردة مع تساقطات مطرية متوقعة اليوم الأحد**: [Link](https://ar.telquel.ma/%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%85%D8%B9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%AB%D9%84%D9%88%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D8%AA-%D9%85%D8%AA/)
+
+
+### كأس العالم (N/A, Thu, 17 Dec 2026 23:00:00 -0800)
+
+- **تصفيات شكلية للأسود في المونديال**: [Link](https://assabah.ma/971665.html)
+- **48 أم 64؟ فيفا يحسم جدل منتخبات كأس العالم بإعلان رسمي | كووورة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/48-%D8%A7%D9%94%D9%85-64-%D9%81%D9%8A%D9%81%D8%A7-%D9%8A%D8%AD%D8%B3%D9%85-%D8%AC%D8%AF%D9%84-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86%D8%AA%D8%AE%D8%A8%D8%A7%D8%AA-%D9%83%D8%A7%D9%94%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A8%D8%A7%D9%95%D8%B9%D9%84%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A/bltc4a30a9b7d73dd1c)
+- **تأهل المغرب إلى مونديال 2030 يتأكد .. و"فيفا" يرفع حصة الأفارقة**: [Link](https://www.hespress.com/%D8%AA%D8%A3%D9%87%D9%84-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A5%D9%84%D9%89-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2030-%D9%8A%D8%AA%D8%A3%D9%83%D8%AF-%D9%88%D9%81%D9%8A%D9%81%D8%A7-1856800.html)
+
+
+### إبراهيم دياز (N/A, Thu, 17 Dec 2026 22:40:00 -0800)
+
+- **عكس دياز.. حزن نجم الريال يسرق الأنظار في ليلة التأهل**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%83%D8%B3-%D8%AF%D9%8A%D8%A7%D8%B2--%D8%AD%D8%B2%D9%86-%D8%A7%D9%95%D9%86%D8%AF%D8%B1%D9%8A%D9%83-%D9%8A%D8%B3%D8%B1%D9%82-%D8%A7%D9%84%D8%A7%D9%94%D9%86%D8%B8%D8%A7%D8%B1-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9-%D8%AA%D8%A7%D9%94%D9%87%D9%84-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84/blt96a12249b951a8f1)
+- **شاهد ثلاثية ريال مدريد أمام ريال أفيلا في دور الـ32 من كأس ملك إسبانيا**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/17/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A3%D9%81%D9%8A%D9%84%D8%A7)
+- **ما القنوات الناقلة لمباراة ريال أفيلا وريال مدريد في كأس ملك إسبانيا 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.goal.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A7%D9%94%D9%81%D9%8A%D9%84%D8%A7-%D9%88%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%81%D9%8A-%D9%83%D8%A7%D9%94%D8%B3-%D9%85%D9%84%D9%83-%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt08c5012ae309e8b5)
+
+
+### espagne (N/A, Thu, 17 Dec 2026 22:30:00 -0800)
+
+- **Carmila annonce la finalisation de l'acquisition d'Albacenter**: [Link](https://www.boursorama.com/bourse/actualites/carmila-annonce-la-finalisation-de-l-acquisition-d-albacenter-0bfff4f366422408d9a093ce4c407561)
+- **Carmila a bouclé le rachat d'un centre commercial en Espagne pour 77,5 millions d'euros**: [Link](https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/carmila-a-boucle-le-rachat-dun-centre-commercial-en-espagne-pour-775-millions-deuros-2268549)
+- **Nouvelle acquisition en Espagne pour Carmila**: [Link](https://www.cfnewsimmo.net/L-actualite/International/Nouvelle-acquisition-en-Espagne-pour-Carmila-510542)
+
+
+### الجزائر (N/A, Thu, 17 Dec 2026 22:10:00 -0800)
+
+- **من هي الصحفية "بطلة" الفضيحة التي هزت الجزائر؟ (فيديو إرم)**: [Link](https://www.eremnews.com/videos/06zhggx)
+- **الشباك الوحيد الوطني للاستثمار يدخل الخدمة في جانفي 2027**: [Link](https://www.awras.com/%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D9%85%D9%87%D8%A7%D9%85-%D8%B9%D9%85%D8%B1-%D8%B1%D9%83%D8%A7%D8%B4-%D8%AA%D8%B7%D9%88%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF/)
+- **إقالات بالجملة في الجزائر.. تبون يحكم بمنطق "الرؤوس المتطايرة"**: [Link](https://www.belpresse.com/politique/%D8%A5%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%A8%D9%88%D9%86-%D9%8A%D8%AD%D9%83%D9%85-%D8%A8%D9%85/)
+
+
+### real madrid (N/A, Thu, 17 Dec 2026 12:40:00 -0800)
+
+- **Endrick suelta la bomba: "Quiero salir"**: [Link](https://www.marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html)
+- **Endrick explota: "Tengo fe en que voy a poder salir del Madrid"**: [Link](https://www.sport.es/es/noticias/real-madrid/endrick-dice-basta-fe-salir-137619471)
+- **Ojo a lo que pasó justo antes de que Endrick soltara la bomba de que se quiere ir**: [Link](https://as.com/futbol/videos/endrick-quiero-salir-f202612-v/)
+
+
+### الريال (N/A, Thu, 17 Dec 2026 12:40:00 -0800)
+
+- **أسعار العملات مقابل الريال السعودي اليوم الخميس 17 ديسمبر 2026**: [Link](https://www.arrajol.com/content/411525/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-17-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026)
+- **سعر الريال السعودى و اليورو والجنيه الإسترليني و الريال القطرى اليوم الخميس 17-12-2026**: [Link](https://elkanananews.com/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%89-%D9%88-%D8%A7%D9%84%D9%8A%D9%88%D8%B1%D9%88-%D9%88%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84/)
+- **سعر الريال السعودي مقابل الجنيه المصري اليوم الجمعة 18 ديسمبر 2026 في البنك المركزي والبنوك**: [Link](https://www.alweeam.com.sa/1305181/2026/sar-egp-exchange-rate-friday-december-18-2026/)
+
+
 ### un si grand soleil (N/A, Thu, 17 Dec 2026 14:50:00 -0800)
 
 
