@@ -1,3 +1,15 @@
+### un si grand soleil (N/A, Thu, 17 Dec 2026 14:50:00 -0800)
+
+
+
+
+### real madrid club de fútbol (N/A, Thu, 17 Dec 2026 12:10:00 -0800)
+
+- **Endrick suelta la bomba: "Quiero salir"**: [Link](https://www.marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html)
+- **Se va a analizar con lupa: la reacción de Endrick tras hacer el jugadón de la noche en el gol de Espí**: [Link](https://as.com/futbol/videos/se-va-a-analizar-con-lupa-la-reaccion-de-endrick-tras-hacer-el-jugadon-de-la-noche-en-el-gol-de-espi-f202612-v/)
+- **Endrick explota: "Tengo fe en que voy a poder salir del Madrid"**: [Link](https://www.sport.es/es/noticias/real-madrid/endrick-dice-basta-fe-salir-137619471)
+
+
 ### benfica – tondela (N/A, Thu, 17 Dec 2026 13:40:00 -0800)
 
 - **Prestianni entrou e fez estragos: o golo do empate do Benfica (vídeo)**: [Link](https://www.abola.pt/noticias/prestianni-entrou-e-fez-estragos-o-golo-do-empate-do-benfica-video-2026121722041457549)
