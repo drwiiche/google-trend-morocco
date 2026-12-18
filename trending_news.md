@@ -1,3 +1,71 @@
+### lecce – inter (N/A, Fri, 18 Dec 2026 11:10:00 -0800)
+
+- **Lecce-Inter: Provedel titolare, Gaspar al posto di Tiago Gabriel**: [Link](https://www.tufutbolero.com/it/notizie/lecce-inter-provedel-titolare-gaspar-al-posto-di-tiago-2073b0)
+- **Lecce-Inter diretta: DiFra contro Chivu per l'impresa. Le formazioni**: [Link](https://www.quotidianodipuglia.it/sport/news/lecce_inter_diretta_live_calcio_formazioni_ufficiali-9959818.html)
+- **Lecce-Inter, ufficiali: Bisseck torna in campo, Esposito con Lautaro**: [Link](https://www.eurosport.it/calcio/serie-a/2026-2027/lecce-inter-le-formazioni-ufficiali-bisseck-torna-in-campo-dopo-lincidente-pio-esposito-con-lautaro-martinez-stankovic-playmaker_sto23365951/story.shtml)
+
+
+### البايرن ضد فيردر بريمين (N/A, Fri, 18 Dec 2026 11:00:00 -0800)
+
+
+
+
+### bayern – werder (N/A, Fri, 18 Dec 2026 10:50:00 -0800)
+
+- **Bundesliga-Liveticker: Bayern München trifft auf Werder Bremen - Alle Highlights!**: [Link](https://www.zdfheute.de/sport/fussball-bundesliga/bayern-muenchen-werder-bremen-liveticker-bundesliga-highlights-saison-2026-27-102.html)
+- **FC Bayern: Pavlovic fehlt – Urbig und Gnabry starten**: [Link](https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-pavlovic-fehlt-urbig-und-gnabry-starten)
+- **Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!**: [Link](https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831)
+
+
+### رانيا فريد شوقي (N/A, Fri, 18 Dec 2026 10:30:00 -0800)
+
+- **رانيا فريد شوقي تنشر صورة نادرة لوالدها: يا ريت كان في موبايلات**: [Link](https://www.alarabiya.net/culture-and-art/2026/12/18/%D8%B5%D9%88%D8%B1%D8%A9-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%81%D8%B1%D9%8A%D8%AF-%D8%B4%D9%88%D9%82%D9%8A-%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AF%D9%87%D8%A7-%D9%8A%D8%A7-%D8%B1%D9%8A%D8%AA-%D9%83%D8%A7%D9%86-%D9%81%D9%8A-%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%D8%A7%D8%AA)
+- **رانيا فريد شوقي بصورة نادرة مع والدها: ''أغلى ما أملك''**: [Link](https://www.lahamag.com/article/243849-%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%81%D8%B1%D9%8A%D8%AF-%D8%B4%D9%88%D9%82%D9%8A-%D8%A8%D8%B5%D9%88%D8%B1%D8%A9-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AF%D9%87%D8%A7-%D8%A3%D8%BA%D9%84%D9%89-%D9%85%D8%A7-%D8%A3%D9%85%D9%84%D9%83)
+- **صورة نادرة لـ فريد شوقي مع ابنته رانيا في الصغر.. ماذا قالت الفنانة؟**: [Link](https://www.masrawy.com/arts/zoom/details/2026/12/16/3095099/%D8%B5%D9%88%D8%B1%D8%A9-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D9%80-%D9%81%D8%B1%D9%8A%D8%AF-%D8%B4%D9%88%D9%82%D9%8A-%D9%85%D8%B9-%D8%A7%D8%A8%D9%86%D8%AA%D9%87-%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%BA%D8%B1-%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%A7%D9%84%D8%AA-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86%D8%A9-)
+
+
+### عبد الله بوصوف (N/A, Fri, 18 Dec 2026 10:10:00 -0800)
+
+- **بشبهة الاختلاس والتخابر.. إغلاق الحدود في وجه عبد الله بوصوف وسحب جواز سفره**: [Link](https://al3omk.com/1220194.html)
+- **ملف تمويل إدريس فرحان.. كفالة 100 مليون سنتيم وسحب جواز السفر وإغلاق الحدود في وجه عبد الله بوصوف وسعيد الفكاك**: [Link](https://barlamane.com/%D9%85%D9%84%D9%81-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3-%D9%81%D8%B1%D8%AD%D8%A7%D9%86-%D9%83%D9%81%D8%A7%D9%84%D8%A9-100-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B3%D9%86%D8%AA/)
+- **الوكيل العام بالرباط يأمر بإغلاق الحدود في وجه بوصوف**: [Link](https://www.achkayen.com/714252/.html)
+
+
+### نادي الهلال (N/A, Fri, 18 Dec 2026 10:10:00 -0800)
+
+- **إنجاز غاب 3 أعوام.. بونو يستعيد ذكريات الموسم التاريخي مع الهلال**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%95%D9%86%D8%AC%D8%A7%D8%B2-%D8%BA%D8%A7%D8%A8-3-%D8%A7%D9%94%D8%B9%D9%88%D8%A7%D9%85--%D8%A8%D9%88%D9%86%D9%88-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/blt1b46a6202ae7fc8a)
+- **برأسية حاسمة من سافيتش.. الهلال يستعيد الصدارة من النصر بفوز شاق على متذيل الترتيب**: [Link](https://www.aljazeera.net/sport/2026/12/18/%D8%A8%D8%B1%D8%A3%D8%B3%D9%8A%D8%A9-%D8%AD%D8%A7%D8%B3%D9%85%D8%A9-%D9%85%D9%86-%D8%B3%D8%A7%D9%81%D9%8A%D8%AA%D8%B4-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF)
+- **فوضى غير مسبوقة في فريق بونو.. اشتباك بالأيدي وسط الملعب**: [Link](https://radiomars.ma/al-hilal-players-clash-summerville-watkins-abha/)
+
+
+### frosinone – lazio (N/A, Fri, 18 Dec 2026 09:50:00 -0800)
+
+- **Frosinone vs Lazio: Italian Serie A stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/ckx28z35nzg3t)
+- **How former shoe salesman Massimiliano Alvini turned fearless Frosinone into the most exciting side in Serie A**: [Link](https://www.goal.com/en/originals/former-shoe-salesman-massimiliano-alvini-turned-fearless-frosinone-most-exciting-serie-a/bltd356acec2606898c)
+- **Preview: Frosinone vs Lazio - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html)
+
+
+### telquel (N/A, Fri, 18 Dec 2026 09:30:00 -0800)
+
+- **« Made in Europe » automobile : le Maroc exclu des deux côtés de la négociation**: [Link](https://ledesk.ma/auto/made-in-europe-automobile-le-maroc-exclu-des-deux-cotes-de-la-negociation/)
+- **"Made in Europe" : le Parlement européen valide son mandat sans le Maroc**: [Link](https://medias24.com/2026/12/17/made-in-europe-le-parlement-europeen-valide-son-mandat-sans-le-maroc-1804213/)
+- **Le Maroc s’inquiète du virage protectionniste de l’Union européenne dans l’industrie**: [Link](https://fr.le360.ma/economie/le-maroc-sinquiete-du-virage-protectionniste-de-lunion-europeenne-dans-lindustrie_6S7J54FGR5BSTD3SYTRL32GAY4/)
+
+
+### coupe d'espagne de football (N/A, Fri, 18 Dec 2026 09:10:00 -0800)
+
+- **Coupe du Roi : le tirage complet des huitièmes de finale**: [Link](https://www.footmercato.net/a7851686513813764034-coupe-du-roi-le-tirage-complet-des-huitiemes-de-finale)
+- **Le tirage des 8es de finale de Coupe d'Espagne avec une D3 pour le Real Madrid et le Barça à Gijon**: [Link](https://www.lequipe.fr/Football/Actualites/Le-tirage-des-8es-de-finale-de-coupe-d-espagne-avec-une-d3-pour-le-real-madrid-et-le-barca-a-gijon/1751817)
+- **Le Sporting Gijon, adversaire du FC Barcelone en 8es de finale de la Coupe du roi**: [Link](https://www.fcbarcelona.fr/fr/football/equipe-premiere/actualites/4625679/le-sporting-gijon-adversaire-du-fc-barcelone-en-8es-de-finale-de-la-coupe-du-roi)
+
+
+### nice – toulouse (N/A, Fri, 18 Dec 2026 08:50:00 -0800)
+
+- **CdF : Nice-TFC : les compos (18h sur BeIN 1)**: [Link](https://www.foot01.com/coupe-de-france/cdf-nice-tfc-les-compos-18h-sur-bein-2)
+- **La minute Rouge et Noir : ô Toulouse pour bien finir 2026**: [Link](https://www.ici.fr/emissions/la-minute-rouge-et-noir/la-minute-rouge-et-noir-o-toulouse-pour-bien-finir-2026-2539652)
+- **Encore frustré par Auxerre, Askou attend « une très grosse performance » du TFC à Nice**: [Link](https://www.lesviolets.com/actu/encore-frustre-par-auxerre-askou-attend-une-tres-grosse-performance-du-tfc-a-nice,85636.html)
+
+
 ### المغرب (N/A, Fri, 18 Dec 2026 06:30:00 -0800)
 
 - **مقاييس الأمطار بالمغرب خلال 24 ساعة**: [Link](https://www.hespress.com/%D9%85%D9%82%D8%A7%D9%8A%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D9%8A-24-%D8%B3%D8%A7%D8%B9%D8%A9-32-1857800.html)
