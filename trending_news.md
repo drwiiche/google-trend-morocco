@@ -1,3 +1,73 @@
+### المغرب (N/A, Fri, 18 Dec 2026 06:30:00 -0800)
+
+- **مقاييس الأمطار بالمغرب خلال 24 ساعة**: [Link](https://www.hespress.com/%D9%85%D9%82%D8%A7%D9%8A%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D9%8A-24-%D8%B3%D8%A7%D8%B9%D8%A9-32-1857800.html)
+- **الثلج غادي يوصل لحتى ل25 سنتيمتر فالمرتفعات ورياح قوية غا تصوط فهاد الأقاليم بسرعة 85 كلم فالساعة**: [Link](https://www.goud.ma/%D8%A7%D9%84%D8%AB%D9%84%D8%AC-%D8%BA%D8%A7%D8%AF%D9%8A-%D9%8A%D9%88%D8%B5%D9%84-%D9%84%D8%AD%D8%AA%D9%89-%D9%8425-%D8%B3%D9%86%D8%AA%D9%8A%D9%85%D8%AA%D8%B1-%D9%81%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%81-1061480/)
+- **طقس بارد مصحوب بأمطار خفيفة متوقع اليوم الاثنين**: [Link](https://ar.telquel.ma/%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%85%D8%B9-%D8%B2%D8%AE%D8%A7%D8%AA-%D9%85%D8%B7%D8%B1%D9%8A%D8%A9-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85/)
+
+
+### إسرائيل (N/A, Fri, 18 Dec 2026 06:10:00 -0800)
+
+- **اعتقالات واعتداءات عنصرية بإسرائيل**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%B5%D8%B9%D9%91%D8%AF-%D8%B6%D8%AF-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-1857734.html)
+- **احتجاجات اليمين ضد حكومة آيزنكوت تثير مخاوف استهداف العرب**: [Link](https://www.aljazeera.net/video/2026/12/18/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%B6%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%AB%D9%8A%D8%B1)
+- **فلسطينيو الداخل يتدارسون خطة لمواجهة انتقال الإرهاب اليهودي من الضفة إليهم**: [Link](https://www.alquds.co.uk/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%88-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84-%D9%8A%D8%AA%D8%AF%D8%A7%D8%B1%D8%B3%D9%88%D9%86-%D8%AE%D8%B7%D8%A9-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9/)
+
+
+### نادي برشلونة (N/A, Fri, 18 Dec 2026 05:40:00 -0800)
+
+- **أفريقيا كلمة السر.. قمصان منسية تنعش خزينة برشلونة | كووورة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%94%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%83%D9%84%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D8%B1--%D9%82%D9%85%D8%B5%D8%A7%D9%86-%D9%85%D9%86%D8%B3%D9%8A%D8%A9-%D8%AA%D9%86%D8%B9%D8%B4-%D8%AE%D8%B2%D9%8A%D9%86%D8%A9-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9/bltff2b9225f94cc9a7)
+- **برشلونة يخطط لخطوة غير مألوفة لبيع 140 ألف قميص لم يُبع في أفريقيا**: [Link](https://foot-africa.com/ar/news/%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%AE%D8%B7%D9%88%D8%A9-%D8%BA%D9%8A%D8%B1-%D9%85%D8%A3%D9%84%D9%88%D9%81%D8%A9-%D9%84%D8%A8%D9%8A%D8%B9-%D8%A3%D9%84%D9%81-%D9%82%D9%85%D9%8A%D8%B5-%D9%84%D9%85-%D9%8A-%D8%A8%D8%B9-%D9%81%D9%8A-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-1452878/)
+- **ريال مدريد يوجه نادي سي إي أوروبا… ماقصة عضوية مورينيو في النادي قبل حوالي 30 سنة؟**: [Link](https://espanaenarabe.com/%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D9%88%D8%AC%D9%87-%D9%86%D8%A7%D8%AF%D9%8A-%D8%B3%D9%8A-%D8%A5%D9%8A-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%85%D8%A7%D9%82%D8%B5/)
+
+
+### الأيام 24 (N/A, Fri, 18 Dec 2026 05:20:00 -0800)
+
+- **كبد الإوز مع باجو ملكي و300 كيلوغرام حلويات.. صفقة إطعام بـ100 مليون سنتيم تثير الجدل بالرباط**: [Link](https://madar21.com/471927.html)
+- **مستشار جماعي ينتقد صفقة إطعام جماعة الرباط بقيمة تقارب 100 مليون سنتيم – اليوم 24**: [Link](https://alyaoum24.com/2065253.html)
+- **بـ “السوشي” والمشوي والبسطيلة.. أزيد من 100 مليون لاستقبال ضيوف جهة الدار البيضاء – سطات!**: [Link](https://www.alayam24.com/articles-653257.html)
+
+
+### william sheller (N/A, Fri, 18 Dec 2026 05:20:00 -0800)
+
+- **Le chanteur et compositeur français William Sheller est mort à l'âge de 80 ans**: [Link](https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans)
+- **William Sheller a joué sa dernière note : le chanteur est décédé à 80 ans**: [Link](https://www.larep.fr/orleans-45000/loisirs/william-sheller-a-joue-sa-derniere-note-le-chanteur-est-decede-jeudi-17decembre_15112874/)
+- **Le chanteur William Sheller, connu notamment pour son titre "Un homme heureux", est mort à l'âge de 80 ans**: [Link](https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html)
+
+
+### endrick real madrid (N/A, Fri, 18 Dec 2026 05:10:00 -0800)
+
+- **Real Madrid: Endrick wants to leave 'to get some playing time'**: [Link](https://www.bbc.com/sport/football/articles/c64gnn74r9y3o)
+- **Real Madrid’s telling response to Endrick’s transfer bombshell**: [Link](https://en.as.com/soccer/real-madrids-telling-response-to-endricks-transfer-bombshell-f202612-n/)
+- **Endrick just showed Real Madrid his best Julian Alvarez impression**: [Link](https://therealchamps.com/endrick-just-showed-real-madrid-his-best-julian-alvarez-impression-01ma3wtvzd0k)
+
+
+### prix (N/A, Fri, 18 Dec 2026 04:20:00 -0800)
+
+- **Prix des carburants dans le Val-d'Oise : où trouver les stations les moins chères ce vendredi 18 décembre**: [Link](https://www.leparisien.fr/economie/consommation/carburants-dans-le-val-doise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-vendredi-18-decembre-18-12-2026-M7E67IIUIJCH3E7L2ZKRDR7FFM.php)
+- **Val-d’Oise : le gazole s’affiche à 1,797 € à Pontoise et Frépillon vendredi**: [Link](https://stephanelarue.com/val-doise-le-gazole-saffiche-a-1-797-e-a-pontoise-et-frepillon-vendredi/)
+- **Carburants dans les Yvelines : où faire le plein d'essence ou de gazole au meilleur prix ce jeudi 17 décembre**: [Link](https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-yvelines-ou-trouver-les-stations-les-moins-cheres-ce-jeudi-17-decembre-17-12-2026-EYU53WTBORGTFGP5V4UTYA6AAY.php)
+
+
+### كأس العالم للأندية (N/A, Fri, 18 Dec 2026 03:30:00 -0800)
+
+- **كرة طائرة.. الأهلي أول فريق إفريقي يبلغ نصف نهائي مونديال الأندية**: [Link](https://aa.com.tr/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%83%D8%B1%D8%A9-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A3%D9%88%D9%84-%D9%81%D8%B1%D9%8A%D9%82-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%8A%D8%A8%D9%84%D8%BA-%D9%86%D8%B5%D9%81-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9/4163320)
+- **موعد مباراة الأهلي وألورون فارتا في نصف نهائي كأس العالم للأندية والقنوات الناقلة**: [Link](https://www.almashhad.com/article/218257510540304-sports/621328153843867-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A3%D9%84%D9%88%D8%B1%D9%88%D9%86-%D9%81%D8%A7%D8%B1%D8%AA%D8%A7-%D9%81%D9%8A-%D9%86%D8%B5%D9%81-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/)
+- **رجال طائرة الأهلي يتوجه إلى تشيستوخوڤا استعدادًا لمواجهة زاڤييرتشه في نصف نهائي المونديال**: [Link](https://www.alahlyegypt.com/ar/news/article/%D8%B1%D8%AC%D8%A7%D9%84-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%AA%D9%88%D8%AC%D9%87-%D8%A5%D9%84%D9%89-%D8%AA%D8%B4%D9%8A%D8%B3%D8%AA%D9%88%D8%AE%D9%88%DA%A4%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%B2%D8%A7%DA%A4%D9%8A%D9%8A%D8%B1%D8%AA%D8%B4%D9%87-%D9%81%D9%8A-%D9%86%D8%B5%D9%81-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84)
+
+
+### مطار (N/A, Fri, 18 Dec 2026 03:20:00 -0800)
+
+- **اضطراب حركة الطيران بمراكش وطنجة**: [Link](https://www.hespress.com/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D9%85%D8%B1%D8%A7%D9%83%D8%B4-%D9%88%D8%B7%D9%86%D8%AC%D8%A9-1857749.html)
+- **ضباب كثيف يربك حركة الطيران بمطار مراكش المنارة**: [Link](https://www.almarrakchia.net/marrakech-menara-airport-fog-flight-diversions/)
+- **سوء الأحوال الجوية يتسبب في اضطراب حركة الطيران بمراكش وطنجة**: [Link](https://www.attasiaa.com/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86/)
+
+
+### aziz akhannouch (N/A, Fri, 18 Dec 2026 03:20:00 -0800)
+
+- **Après son revers électoral, l’incertitude pèse sur les ressources du RNI**: [Link](https://medias24.com/2026/12/16/apres-son-revers-electoral-lincertitude-pese-sur-les-ressources-du-rni-1803883/)
+- **Au RNI, les indépendants cherchent à se rassembler**: [Link](https://www.laverite.ma/rni-demissions-congres-janvier-2027/)
+- **Baitas : Le RNI ne pratique pas une opposition de spectacle**: [Link](https://fr.hibapress.com/news-290761.html)
+
+
 ### الطقس اليوم (N/A, Thu, 17 Dec 2026 23:20:00 -0800)
 
 - **توقعات طقس اليوم الجمعة بالمغرب**: [Link](https://www.hespress.com/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-101-1857712.html)
