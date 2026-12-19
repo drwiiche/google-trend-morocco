@@ -1,3 +1,73 @@
+### classement manchester city – hull city (N/A, Sat, 19 Dec 2026 09:20:00 -0800)
+
+- **Manchester City 2-1 Hull, Premier League : match terminé**: [Link](https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/manchester-city-hull-live/691452)
+- **Suivez Manchester City - Hull City En direct - Premier League - 16e journée**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/manchester-city-hull-city_mtc21883360/live-commentary.shtml)
+- **City : neuf changements après le succès contre Bradford en semaine**: [Link](https://onefootball.com/fr/news/city-neuf-changements-apres-le-succes-contre-bradford-en-semaine-43991180)
+
+
+### ayyoub bouaddi (N/A, Sat, 19 Dec 2026 09:20:00 -0800)
+
+- **7 Moroccan Stars Light Up the January Mercato**: [Link](https://www.moroccoworldnews.com/2026/12/351840/7-moroccan-stars-light-up-the-january-mercato/)
+- **Moroccan Soccer Players Dominate the European Market with Record-Breaking Transfer Fees**: [Link](https://www.atalayar.com/en/sports/moroccan-soccer-players-dominate-the-european-market-with-record-breaking-transfer-fees/20261219131756231373.html)
+- **Morocco’s Bouaddi Hits €100 Million, Becomes Joint-Second Most Valuable U20**: [Link](https://www.moroccoworldnews.com/2026/12/351696/moroccos-bouaddi-hits-e100-million-becomes-joint-second-most-valuable-u20/)
+
+
+### vol air france paris miami (N/A, Sat, 19 Dec 2026 09:20:00 -0800)
+
+- **Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande**: [Link](https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html)
+- **"Une alerte au niveau du cargo": un vol Air France Paris-Miami dérouté en Islande après le déclenchement de l'alarme incendie par le pilote**: [Link](https://www.bfmtv.com/international/europe/une-alerte-au-niveau-du-cargo-un-vol-air-france-paris-miami-deroute-en-islande-apres-le-declenchement-de-l-alarme-incendie-par-le-pilote_AV-202612190096.html)
+- **Les 309 passagers ont vu leur vol Paris-Miami raccourci : un Boeing 777 forcé d’être dérouté en raison d’un problème en soute**: [Link](https://www.midilibre.fr/2026/12/19/les-309-passagers-ont-vu-leur-vol-paris-miami-raccourci-un-boeing-777-force-detre-deroute-en-raison-dun-probleme-en-soute-13711674.php)
+
+
+### rb leipzig – dortmund (N/A, Sat, 19 Dec 2026 09:10:00 -0800)
+
+- **Bundesliga-Liveticker: RB Leipzig trifft auf Borussia Dortmund - Alle Highlights!**: [Link](https://www.zdfheute.de/sport/fussball-bundesliga/rb-leipzig-borussia-dortmund-liveticker-bundesliga-highlights-saison-2026-27-102.html)
+- **BVB-Aufstellung gegen Leipzig: Wie ersetzt Kovac Nmecha?**: [Link](https://www.fussballdaten.de/news/bvb-aufstellung-gegen-leipzig-wie-ersetzt-kovac-nmecha/)
+- **Zwei Großveranstaltungen – Leipzig sperrt Straßen ab**: [Link](https://leipzig.t-online.de/region/leipzig/id_101584032/zwei-grossveranstaltungen-in-leipzig-strassen-sperrungen-am-samstag.html)
+
+
+### osasuna – villarreal (N/A, Sat, 19 Dec 2026 09:00:00 -0800)
+
+- **Pronóstico Osasuna vs Villarreal: ¿Continuarán los visitantes con su racha ganadora?**: [Link](https://www.vietnam.vn/es/nhan-dinh-osasuna-vs-villarreal-khach-tiep-tuc-bay-cao)
+- **Terapia en El Sadar**: [Link](https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/19/terapia-sadar-846445-32.html)
+- **Iñigo: “Necesitamos tener personalidad y saber sufrir el ambiente”**: [Link](https://villarrealcf.es/declaraciones-inigo-perez-previa-osasuna-j17-2627/)
+
+
+### ليفربول ضد توتنهام (N/A, Sat, 19 Dec 2026 09:00:00 -0800)
+
+- **ما القنوات الناقلة لمباراة ليفربول وتوتنهام في الدوري الإنجليزي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%88%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt307cc94792d5ed04)
+- **مدرب ليفربول يتحدث عن مواجهة فريقه المرتقبة أمام توتنهام**: [Link](https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D9%85%D8%AF%D8%B1%D8%A8-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%81%D8%B1%D9%8A%D9%82%D9%87-%D8%A3%D9%85%D8%A7%D9%85-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-2026-12-18)
+- **ما حقيقة حضور محمد صلاح مباراة ليفربول وتوتنهام في ملعب أنفيلد؟**: [Link](https://www.almashhad.com/article/218257510540304-sports/726024630831909-%D9%85%D8%A7-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%88%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%81%D9%8A-%D9%85%D9%84%D8%B9%D8%A8-%D8%A3%D9%86%D9%81%D9%8A%D9%84%D8%AF/)
+
+
+### liverpool – tottenham (N/A, Sat, 19 Dec 2026 08:40:00 -0800)
+
+- **Team news: Confirmed Liverpool line-up v Tottenham Hotspur**: [Link](https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur)
+- **Liverpool team news v Spurs: Isak returns to much-changed XI, Iraola makes big right-back call**: [Link](https://sports.yahoo.com/soccer/articles/liverpool-team-news-v-spurs-162300454.html)
+- **Liverpool vs Tottenham: Projected lineups for the 2026-27 Premier League match**: [Link](https://worldsoccertalk.com/news/liverpool-vs-tottenham-lineups-for-the-2026-27-premier-league-match/)
+
+
+### اتحاد طنجة ضد الاتحاد التوركي (N/A, Sat, 19 Dec 2026 08:30:00 -0800)
+
+- **إصابة عضلية تبعد عبد الحميد معالي عن اتحاد طنجة لثلاثة أسابيع**: [Link](https://radiomars.ma/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B9%D8%B6%D9%84%D9%8A%D8%A9-%D8%AA%D8%A8%D8%B9%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D9%85%D8%B9%D8%A7%D9%84%D9%8A-%D8%B9%D9%86-%D8%A7%D8%AA/)
+- **بنشيخة يتلقى خبرا غير سار قبل مواجهة اتحاد تواركة**: [Link](https://ar.sport.le360.ma/football/botola/LBME4WOPWRH67E5CLHUGZCY3TU/)
+- **إتحاد طنجة ـ إتحاد تواركة: لا إتحاد بين الإتحادين**: [Link](https://www.almountakhab.com/node/16234241)
+
+
+### gta vi pc (N/A, Sat, 19 Dec 2026 08:30:00 -0800)
+
+- **How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI**: [Link](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html)
+- **First players finish GTA 6 on PC ahead of its release — but have to switch between builds**: [Link](https://mezha.ua/en/news/gravci-proyshli-gta-6-na-pk-318233/)
+- **Grand Theft Auto VI’s Unofficial VODKA PC Port Gains 20% Performance on RTX 5080 With Ray Tracing, Clearing the Consoles’ 30 FPS Cap**: [Link](https://wccftech.com/grand-theft-auto-vi-unofficial-vodka-pc-port-20-performance-rtx-5080-ray-tracing/)
+
+
+### al qadisiya – al-ahli saudi (N/A, Sat, 19 Dec 2026 07:50:00 -0800)
+
+- **Al-Ahli fans wipe away Mendy deputy's mistakes with special chants before Super Cup clash**: [Link](https://www.goal.com/en/news/al-ahli-fans-wipe-away-mendy-deputy-s-mistakes-with-special-chants-before-super-cup-clash/blt3bbfbe283cb10992)
+- **Kuwait braces for Saudi Super Cup spectacle**: [Link](https://www.arabtimesonline.com/news/kuwait-braces-for-saudi-super-cup-spectacle/)
+- **More than Barcelona: an exceptional record puts Al-Ahli top of the world's clubs**: [Link](https://www.yardbarker.com/soccer/articles/more_than_barcelona_an_exceptional_record_puts_al_ahli_top_of_the_worlds_clubs/s1_17790_44734251)
+
+
 ### وزارة التربية والتعليم (N/A, Sat, 19 Dec 2026 04:40:00 -0800)
 
 - **وزارة التربية تقرر "إعادة اختبارات"**: [Link](https://www.hespress.com/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-1858311.html)
