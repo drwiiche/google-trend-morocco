@@ -1,3 +1,22 @@
+### المكتب الوطني للمطارات (N/A, Fri, 18 Dec 2026 16:40:00 -0800)
+
+- **حكم بإرجاع 248 مليونا لمكتب المطارات**: [Link](https://www.hespress.com/%D8%AD%D9%83%D9%85-%D8%A8%D8%A5%D8%B1%D8%AC%D8%A7%D8%B9-248-%D9%85%D9%84%D9%8A%D9%88%D9%86%D8%A7-%D9%84%D9%85%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-1857845.html)
+- **حكم يلزم بإرجاع أزيد من 248 مليون سنتيم للمكتب الوطني للمطارات**: [Link](https://www.attasiaa.com/%D8%AD%D9%83%D9%85-%D9%85%D9%86-248-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B3%D9%86%D8%AA%D9%8A%D9%85-%D9%84%D9%84%D9%85%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A/)
+
+
+### fast (N/A, Fri, 18 Dec 2026 15:20:00 -0800)
+
+- **Google launches Gemini Helium AI model that can cut coding costs**: [Link](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html)
+- **Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen**: [Link](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/)
+- **Gemini Helium in GitHub Copilot - GitHub Changelog**: [Link](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/)
+
+
+### سامي مغاوري (N/A, Fri, 18 Dec 2026 14:30:00 -0800)
+
+- **نجم السينما المصرية سامي مغاوري يستعيد بداياته مع التمثيل منذ أول تجربة له وهو في السابعة من عمره.. في "رشيد شو"**: [Link](https://2m.ma/ar/news/%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%B3%D8%A7%D9%85%D9%8A-%D9%85%D8%BA%D8%A7%D9%88%D8%B1%D9%8A-%D9%8A%D9%82%D8%AF%D9%85-%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D9%85%D8%B3%D8%A7%D8%B1%D9%87-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D9%85%D9%86%D8%B0-20261218)
+- **النجم المصري سامي مغاوري ضيف هذا العدد من برنامج "رشيد شو".. الجمعة في 9 و25 دقيقة ليلا**: [Link](https://2m.ma/ar/news/%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%B3%D8%A7%D9%85%D9%8A-%D9%85%D8%BA%D8%A7%D9%88%D8%B1%D9%8A-%D8%B6%D9%8A%D9%81-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B1%D8%B4%D9%8A%D8%AF-%D8%B4%D9%88-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1-%D9%81%D9%8A-9-%D9%8825-20261218)
+
+
 ### bayern munich vs sv werder bremen standings (N/A, Fri, 18 Dec 2026 14:30:00 -0800)
 
 - **Match report: FC Bayern Women vs. Nürnberg, Bundesliga Matchday 12**: [Link](https://fcbayern.com/frauen/en/news/match-reports/2026/12/match-report-fc-bayern-women-nurnberg-bundesliga-matchday-12)
