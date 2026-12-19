@@ -1,3 +1,73 @@
+### classement fc barcelone – real sociedad (N/A, Sat, 19 Dec 2026 14:20:00 -0800)
+
+- **Liga : le FC Barcelone déroule en infériorité numérique face à la Real Sociedad**: [Link](https://www.footmercato.net/a48905993652395955-liga-le-fc-barcelone-deroule-en-inferiorite-numerique-face-a-la-real-sociedad)
+- **Xavi Espart et Pedri : deux retours attendus pour finir l'année**: [Link](https://www.fcbarcelona.fr/fr/football/equipe-premiere/actualites/4626306/xavi-espart-et-pedri-deux-retours-attendus-pour-finir-lannee)
+- **Barcelone veut se racheter face à la Real Sociedad, Raphinha entend poursuivre sa chasse à Messi et Ronaldo**: [Link](https://www.goal.com/fr/news/barcelone-veut-se-racheter-face-a-la-real-sociedad-raphinha-entend-poursuivre-sa-chasse-a-messi-et-ronaldo/bltc7159becf3bb832c)
+
+
+### fc barcelona vs real sociedad standings (N/A, Sat, 19 Dec 2026 14:20:00 -0800)
+
+- **Barcelona vs Real Sociedad: Spanish La Liga live text and stats**: [Link](https://www.bbc.com/sport/football/live/cjx2rzrz326et)
+- **Raphinha double helps 10-man Liga leaders Barca beat Real Sociedad**: [Link](https://www.france24.com/en/live-news/20261219-raphinha-double-helps-10-man-liga-leaders-barca-beat-real-sociedad-1)
+- **Thousands rally against Israel’s new government, in photos**: [Link](https://www.bastillepost.com/global/article/6473849-thousands-rally-against-israels-new-government-in-photos)
+
+
+### لعب (N/A, Sat, 19 Dec 2026 13:40:00 -0800)
+
+- **مبيعات GTA 6 تُقدر بنحو 61.8 مليون نسخة وتتصدر ألعاب 2026**: [Link](https://www.saudigamer.com/gta-vi-sales-2026-alinea-analytics/)
+- **'جي تي إيه 6': انتصار بمليارات الدولارات في صناعة مُهدَّدة**: [Link](https://www.middle-east-online.com/%D8%AC%D9%8A-%D8%AA%D9%8A-%D8%A5%D9%8A%D9%87-6-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D9%85%D9%8F%D9%87%D8%AF%D9%91%D9%8E%D8%AF%D8%A9)
+- **سرقة الوقت الكبرى...**: [Link](https://alghad.com/Section-114/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%B3%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-2107456)
+
+
+### corée du sud (N/A, Sat, 19 Dec 2026 13:20:00 -0800)
+
+- **Maroc-Corée du Sud : les promesses et les limites d’un rapprochement**: [Link](https://mobile.telquel.ma/2026/12/17/maroc-coree-du-sud-les-promesses-et-les-limites-dun-rapprochement_2023407)
+- **Meknès: Le miracle économique coréen décrypté à l’ENCG**: [Link](https://www.leconomiste.com/flash-infos/meknes-le-miracle-economique-coreen-decrypte-a-lencg/)
+- **La Corée du Sud multiplie par vingt ses achats de précurseurs marocains pour batteries en novembre**: [Link](https://barlamane.com/fr/la-coree-du-sud-multiplie-par-vingt-ses-achats-de-precurseurs-marocains-pour-batteries-en-novembre/)
+
+
+### champions league afrique (N/A, Sat, 19 Dec 2026 13:20:00 -0800)
+
+- **MAS Fès Thrash Horoya 4-0 to Move Second in CAF Champions League Group D**: [Link](https://www.moroccoworldnews.com/2026/12/351973/mas-fes-thrash-horoya-4-0-to-move-second-in-caf-champions-league-group-d/)
+- **Al-Karma challenges injuries and aims for victory… | Yalla Shoot**: [Link](https://www.ysscores.com/en/news/14126844/al-karma-challenges-injuries-and-aims-for-victory-over-horoya)
+- **MAS Fes vs Horoya AC prediction and betting tips 19 December 2026**: [Link](https://dailysports.net/predictions/will-mas-claim-their-first-win-in-group-d-caf-champions-league-prediction-mas-vs-horoya/)
+
+
+### caf champions league (N/A, Sat, 19 Dec 2026 13:10:00 -0800)
+
+- **RS Berkane edges Simba while MAS Fes thrashes Horoya in TotalEnergies CAF Champions League**: [Link](https://www.cafonline.com/caf-champions-league/news/rs-berkane-edges-simba-while-mas-fes-thrashes-horoya-in-totalenergies-caf-champions-league/)
+- **Bubista: “Winning against Simba will boost our chances of qualifying for the next round of the Champions League”**: [Link](https://www.elbotola.com/en/article/2026-12-18-14-46-729.html)
+- **Muscle injury rules Mounir Chouiar out of Renaissa… | Yalla Shoot**: [Link](https://www.ysscores.com/en/news/14127858/muscle-injury-rules-mounir-chouiar-out-of-renaissance-de-berkane-clash-with-simba-sc)
+
+
+### الجيش الملكي (N/A, Sat, 19 Dec 2026 13:10:00 -0800)
+
+- **الجيش الملكي يفاجئ عزام التنزاني بهدف قاتل في كأس الكونفدرالية الإفريقية**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%8A%D9%81%D8%A7%D8%AC%D8%A6-%D8%B9%D8%B2%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%86%D8%B2%D8%A7%D9%86%D9%8A-%D8%A8%D9%87%D8%AF%D9%81-1858580.html)
+- **بركان لتأمين الصدارة و"الماص" لإنعاش آماله.. مواجهتان حاسمتان للأندية المغربية في العصبة الإفريقية**: [Link](https://radiomars.ma/%D8%A8%D8%B1%D9%83%D8%A7%D9%86-%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D8%B5-%D9%84%D8%A5%D9%86%D8%B9%D8%A7%D8%B4-%D8%A2/)
+- **كأس الكونفدرالية: الجيش الملكي والرجاء الرياضي في مواجهتين حاسمتين لمواصلة المشوار الإفريقي – اليوم 24**: [Link](https://alyaoum24.com/2065460.html)
+
+
+### ligue des champions de la caf (N/A, Sat, 19 Dec 2026 13:00:00 -0800)
+
+- **Ligue des champions : le MAS se relance en fanfare, la RSB conforte son leadership**: [Link](https://radiomars.ma/fr/?p=9573)
+- **LdC de la CAF : le MAS domine le Horoya et se relance**: [Link](https://fr.hespress.com/501206-ldc-de-la-caf-le-mas-domine-le-horoya-et-se-relance.html)
+- **Le Maghreb Fès bat Horoya Conakry 4-0 en Ligue des champions d’Afrique**: [Link](https://www.yabiladi.com/articles/details/211094/maghreb-horoya-conakry-ligue-champions.html)
+
+
+### barca (N/A, Sat, 19 Dec 2026 13:00:00 -0800)
+
+- **Gli Stati Uniti confermano l'attacco a un'imbarcazione sospettata di trasportare droga nel Mar dei Caraibi, in cui sono morte 3 persone.**: [Link](https://www.vietnam.vn/it/my-xac-nhan-tan-cong-tau-nghi-cho-ma-tuy-o-bien-caribbe-3-nguoi-thiet-mang)
+- **Pacifico, tre uomini sopravvivono al raid Usa contro un narco-sommergibile: raccolti da un mercantile, saranno consegnati alla Colombia**: [Link](https://www.notiziegeopolitiche.net/pacifico-tre-uomini-sopravvivono-al-raid-usa-contro-un-narco-sommergibile-raccolti-da-un-mercantile-saranno-consegnati-alla-colombia/)
+- **Il video dell'operazione della marina statunitense contro i narcos: il missile centra il motoscafo e lo fa saltare in aria**: [Link](https://video.corriere.it/esteri/il-video-dell-operazione-della-marina-statunitense-contro-i-narcos-il-missile-centra-il-motoscafo-e-lo-fa-saltare-in-aria/1e2a6056-4e7c-44c4-88cd-e0e049097xlk)
+
+
+### استيراد (N/A, Sat, 19 Dec 2026 12:40:00 -0800)
+
+- **مواشي موريتانيا تنتظر اتفاقا مع المغرب**: [Link](https://www.hespress.com/%D9%85%D9%88%D8%A7%D8%B4%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1-1857269.html)
+- **هل سيضحي المغاربة هذا العام؟ أزمة الأغنام تعيد الجدل إلى الواجهة**: [Link](https://www.aljazeera.net/ebusiness/2026/12/18/%D9%87%D9%84-%D9%8A%D8%B6%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A3%D8%B2%D9%85%D8%A9)
+- **مصدر رفيع بـ”الفلاحة”: الحكومة السابقة أخطأت بتقديرات الأضاحي.. وإلغاء العيد اختصاص ملكي**: [Link](https://madar21.com/471851.html)
+
+
 ### météo demain (N/A, Sat, 19 Dec 2026 12:10:00 -0800)
 
 - **Dépression Diane : un week-end très agité avec coup de vent, fortes vagues, pluie abondante et neige**: [Link](https://actualite.lachainemeteo.com/actualite-meteo/2026-12-18/depression-diane-un-week-end-tres-agite-avec-coup-de-vent-fortes-vagues-pluie-abondante-et-neige-95291)
