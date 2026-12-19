@@ -1,3 +1,29 @@
+### الطقس (N/A, Fri, 18 Dec 2026 22:10:00 -0800)
+
+- **بالصور .. ثلوج تغطي مرتفعات أزيلال**: [Link](https://www.hespress.com/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%AB%D9%84%D9%88%D8%AC-%D8%AA%D8%BA%D8%B7%D9%8A-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D8%AA-%D8%A3%D8%B2%D9%8A%D9%84%D8%A7%D9%84-1858007.html)
+- **طقس بارد مصحوب بأمطار خفيفة متوقع اليوم الاثنين**: [Link](https://ar.telquel.ma/%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%85%D8%B9-%D8%B2%D8%AE%D8%A7%D8%AA-%D9%85%D8%B7%D8%B1%D9%8A%D8%A9-%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85/)
+- **مديرية الأرصاد الجوية تحذر من تساقطات ثلجية وهبات رياح قوية بعد غد الأحد بعدد من المناطق – اليوم 24**: [Link](https://alyaoum24.com/2065515.html)
+
+
+### tiempo (N/A, Fri, 18 Dec 2026 22:10:00 -0800)
+
+
+
+
+### météo (N/A, Fri, 18 Dec 2026 22:00:00 -0800)
+
+- **Météo. Les prévisions météorologiques du samedi 19 décembre 2026 à Beaupréau et ses environs**: [Link](https://www.ouest-france.fr/meteo/pays-de-la-loire/beaupreau-en-mauges-49600/la-meteo-du-jour-a-beaupreau-en-mauges-3b48b848-3db7-4e9f-9de9-9800845012de)
+- **Météo. Quel temps fera-t-il à Beaupréau et ses environs le mardi 15 décembre 2026 ?**: [Link](https://www.ouest-france.fr/meteo/pays-de-la-loire/beaupreau-en-mauges-49600/la-meteo-du-jour-a-beaupreau-en-mauges-10d0fb0f-348d-46f8-acd3-a94ffabf8be7)
+- **Météo. La météo du vendredi 18 décembre 2026 à Beaupréau et ses environs**: [Link](https://www.ouest-france.fr/meteo/pays-de-la-loire/beaupreau-en-mauges-49600/la-meteo-du-jour-a-beaupreau-en-mauges-9e2bfc33-5763-4622-aba0-effcc3d008de)
+
+
+### weather (N/A, Fri, 18 Dec 2026 22:00:00 -0800)
+
+- **Winter Storm Warning Issued in 3 States as 8 Inches of Snow, 50 mph Winds Expected**: [Link](https://www.mensjournal.com/news/winter-storm-warning-issued-in-3-states-as-8-inches-of-snow-50-mph-winds-expected)
+- **The weekend is ahead with a drop in temperatures and calmer conditions**: [Link](https://www.alaskasnewssource.com/2026/12/18/weekend-is-ahead-with-drop-temperatures-calmer-conditions/)
+- **Winter Weather Advisory Issued As 15 Inches Of Snow Hit Popular Ski Destination In Alaska**: [Link](https://travel.yahoo.com/advice/safety/articles/winter-weather-advisory-issued-15-054354786.html)
+
+
 ### المكتب الوطني للمطارات (N/A, Fri, 18 Dec 2026 16:40:00 -0800)
 
 - **حكم بإرجاع 248 مليونا لمكتب المطارات**: [Link](https://www.hespress.com/%D8%AD%D9%83%D9%85-%D8%A8%D8%A5%D8%B1%D8%AC%D8%A7%D8%B9-248-%D9%85%D9%84%D9%8A%D9%88%D9%86%D8%A7-%D9%84%D9%85%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-1857845.html)
