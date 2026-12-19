@@ -1,3 +1,73 @@
+### وزارة التربية والتعليم (N/A, Sat, 19 Dec 2026 04:40:00 -0800)
+
+- **وزارة التربية تقرر "إعادة اختبارات"**: [Link](https://www.hespress.com/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-1858311.html)
+- **بعد شكايات بشأن النتائج.. وزارة التربية الوطنية تقرر إعادة اختبارات مباراة توظيف الأساتذة المساعدين في ثلاثة تخصصات**: [Link](https://2m.ma/ar/news/%D8%A8%D8%B9%D8%AF-%D8%B4%D9%83%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D8%B1%D8%B1-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-20261219)
+- **بعد رصد حالات الغش.. بنعبد الله يأمر بإعادة إجراء مباراة توظيف الأساتذة المساعدين بـ 3 مراكز**: [Link](https://ar.lesiteinfo.com/maroc/%D8%A8%D8%B9%D8%AF-%D8%B1%D8%B5%D8%AF-%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B4-%D8%A8%D9%86%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%A3%D9%85%D8%B1-%D8%A8%D8%A5%D8%B9-1039913.html)
+
+
+### طنجة (N/A, Sat, 19 Dec 2026 04:40:00 -0800)
+
+- **إطلاق خط جوي مباشر بين طنجة والعاصمة الإيرلندية دبلن**: [Link](https://rue20.com/1053766.html)
+- **أيرلندا تسعى لتعزيز التجارة والاستثمار مع المغرب بعد تبادل تجاوز مليار يورو**: [Link](https://ar.yabiladi.com/articles/details/210927/%D8%A3%D9%8A%D8%B1%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%B3%D8%B9%D9%89-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1.html)
+- **“رايان إير” تعتزم إطلاق خط جوي مباشر يربط دبلن بطنجة خلال عام 2027**: [Link](https://tanja24.com/%D8%B1%D8%A7%D9%8A%D8%A7%D9%86-%D8%A5%D9%8A%D8%B1-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%AE%D8%B7-%D8%AC%D9%88%D9%8A-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%8A%D8%B1%D8%A8/)
+
+
+### السنغال (N/A, Sat, 19 Dec 2026 04:10:00 -0800)
+
+- **"طاس" ترفض طعن المغرب ضد هاس**: [Link](https://www.hespress.com/%D8%B7%D8%A7%D8%B3-%D8%AA%D8%B1%D9%81%D8%B6-%D8%B7%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%B6%D8%AF-%D9%87%D8%A7%D8%B3-1857257.html)
+- **ملف "كان 2025".. العلمي لـ"فبراير": هذا ما ينتظر الجامعة بعد رفض طلب التجريح**: [Link](https://febrayer.com/1173530.html)
+- **"الطاس" يرفض طلب الجامعة الملكية المغربية لكرة القدم بشأن إبعاد المحكم أولريش هاس**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%B7%D8%A7%D8%B3-%D9%8A%D8%B1%D9%81%D8%B6-%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1/)
+
+
+### brentford – newcastle (N/A, Sat, 19 Dec 2026 03:50:00 -0800)
+
+- **Brentford vs Newcastle LIVE! Premier League match updates, news and score**: [Link](https://www.skysports.com/football/live-blog/13610623/brentford-vs-newcastle-live-premier-league-match-updates-news-and-score)
+- **Premier League live: score, updates and analysis**: [Link](https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-city-leeds-united-liverpool-tottenham-spurs-latest-news-qdnglc7nx)
+- **Latest. Confirmed line-up: Magpies unchanged at Brentford**: [Link](https://www.newcastleunited.com/en/news/confirmed-line-up-magpies-unchanged-at-brentford)
+
+
+### تصدير (N/A, Sat, 19 Dec 2026 03:00:00 -0800)
+
+- **قرار المغرب بتعليق تصدير السردين يفاقم أزمة مصانع التعليب الإسبانية**: [Link](https://www.hespress.com/%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A8%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B1%D8%AF%D9%8A%D9%86-%D9%8A%D9%81%D8%A7%D9%82-1857904.html)
+- **​الصناعة السمكية في إسبانيا تتضرر جراء قرار تعليق صادرات السردين من المغرب**: [Link](https://barlamane.com/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%85%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AA%D8%B6%D8%B1%D8%B1-%D8%AC%D8%B1%D8%A7/)
+- **إسبانيا تستغيث.. المغرب خلانا بلا سردين!**: [Link](https://www.attasiaa.com/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D8%BA%D9%8A%D8%AB-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%AE%D9%84%D8%A7%D9%86%D8%A7-%D8%A8%D9%84%D8%A7-%D8%B3%D8%B1%D8%AF%D9%8A%D9%86/)
+
+
+### emmanuel macron (N/A, Sat, 19 Dec 2026 02:40:00 -0800)
+
+- **Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat**: [Link](https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html)
+- **Maison à 2,3 millions d’euros, assurances-vie… Comment le patrimoine d’Emmanuel Macron a évolué depuis 2022**: [Link](https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219)
+- **Revenus, épargne et dettes : ce que les chiffres révèlent du patrimoine présidentiel au-delà des indemnités**: [Link](https://www.parlons-politique.fr/analyses-opinions/revenus-epargne-et-dettes-ce-que-les-chiffres-revelent-du-patrimoine-presidentiel-au-dela-des-indemnites_33436/)
+
+
+### الأمم المتحدة (N/A, Sat, 19 Dec 2026 01:30:00 -0800)
+
+- **UN to pick caretaker chief after no deal on secretary-general, diplomat says**: [Link](https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/)
+- **A Succession Crisis at the UN**: [Link](https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/)
+- **UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader**: [Link](https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361)
+
+
+### تزييف (N/A, Sat, 19 Dec 2026 01:10:00 -0800)
+
+- **المغرب يسجل ارتفاعا بنسبة 203 بالمائة في عمليات التزييف العميق**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B3%D8%AC%D9%84-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9%D8%A7-%D8%A8%D9%86%D8%B3%D8%A8%D8%A9-203-%D8%A8%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%A9-%D9%81%D9%8A-1857991.html)
+- **الاحتيال المدعوم بالذكاء الاصطناعي: التصنيع الجديد للجريمة السيبرانية يهدد الشركات**: [Link](https://ar.industries.ma/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D8%B9%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7/)
+- **"غوغل" تحذر من 5 أساليب احتيال جديدة**: [Link](https://barlamane.com/%D8%BA%D9%88%D8%BA%D9%84-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-5-%D8%A3%D8%B3%D8%A7%D9%84%D9%8A%D8%A8-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9/)
+
+
+### air france (N/A, Fri, 18 Dec 2026 23:30:00 -0800)
+
+- **Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande**: [Link](https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html)
+- **"Une alerte au niveau du cargo": un vol Air France Paris-Miami dérouté en Islande après le déclenchement de l'alarme incendie par le pilote**: [Link](https://www.bfmtv.com/international/europe/une-alerte-au-niveau-du-cargo-un-vol-air-france-paris-miami-deroute-en-islande-apres-le-declenchement-de-l-alarme-incendie-par-le-pilote_AV-202612190096.html)
+- **Un avion Air France atterrit en urgence en Islande après le déclenchement d'une alarme à bord**: [Link](https://www.tf1info.fr/justice-faits-divers/videos/video-un-avion-air-france-atterrit-en-urgence-en-islande-apres-le-declenchement-d-une-alarme-a-bord-2046-2483612.html)
+
+
+### عباس عراقجي (N/A, Fri, 18 Dec 2026 23:10:00 -0800)
+
+- **هل تتغير معطيات الحرب على إيران؟ | عبدالحليم قنديل**: [Link](https://www.alquds.co.uk/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86/)
+- **"نقاش الساعة".. معادلة الردع بين واشنطن وطهران وارتداداتها بالعراق ولبنان وسوريا**: [Link](https://www.aljazeera.net/video/niqash-alsaaea/2026/12/16/%D9%86%D9%82%D8%A7%D8%B4-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D8%AF%D8%B9-%D8%A8%D9%8A%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86)
+- **"المعادلات العسكرية في المنطقة تغيّرت".. عراقجي يؤكد أن الحرب لن تنتهي إلا باعتراف واشنطن بهزيمتها**: [Link](https://arabic.euronews.com/2026/12/17/araghchi-says-the-war-will-only-end-when-washington-admits-defeat)
+
+
 ### الطقس (N/A, Fri, 18 Dec 2026 22:10:00 -0800)
 
 - **بالصور .. ثلوج تغطي مرتفعات أزيلال**: [Link](https://www.hespress.com/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%AB%D9%84%D9%88%D8%AC-%D8%AA%D8%BA%D8%B7%D9%8A-%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D8%AA-%D8%A3%D8%B2%D9%8A%D9%84%D8%A7%D9%84-1858007.html)
