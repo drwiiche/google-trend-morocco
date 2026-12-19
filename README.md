@@ -1,3 +1,69 @@
+### météo demain (N/A, Sat, 19 Dec 2026 12:10:00 -0800)
+
+- **Dépression Diane : un week-end très agité avec coup de vent, fortes vagues, pluie abondante et neige**: [Link](https://actualite.lachainemeteo.com/actualite-meteo/2026-12-18/depression-diane-un-week-end-tres-agite-avec-coup-de-vent-fortes-vagues-pluie-abondante-et-neige-95291)
+- **Week-end agité : pluie, vent et neige en montagne avec la dépression DIANE**: [Link](https://meteofrance.com/actualites/week-end-agite-pluie-vent-et-neige-en-montagne-avec-la-depression-diane)
+- **Tempête Diane : 65 départements placés en vigilance jaune ! Alerte à la neige, aux fortes pluies et aux vents violents**: [Link](https://www.tameteo.com/actualites/previsions/tempete-diane-65-departements-places-en-vigilance-jaune-alerte-a-la-neige-aux-fortes-pluies-et-aux-vents-violents.html)
+
+
+### الطقس غدًا (N/A, Sat, 19 Dec 2026 12:10:00 -0800)
+
+- **«حر في عز ديسمبر».. بيان عاجل بشأن حالة الطقس: «ارتفاع 7 درجات مئوية»**: [Link](https://www.almasryalyoum.com/news/details/4441831)
+- **تحذير من الأرصاد: فرق 10 درجات بين العظمى والصغرى ونصائح بارتداء ملابس شتوية**: [Link](https://www.youm7.com/story/2026/12/19/%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D9%81%D8%B1%D9%82-10-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%B8%D9%85%D9%89-%D9%88%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89-%D9%88%D9%86%D8%B5%D8%A7%D8%A6%D8%AD/7660490)
+- **الأرصاد: ارتفاع طفيف في درجات الحرارة حتى الخميس المقبل وشبورة كثيفة على الطرق**: [Link](https://www.albawabhnews.com/5450440)
+
+
+### raphinha (N/A, Sat, 19 Dec 2026 12:10:00 -0800)
+
+- **Preview: Barcelona vs Real Sociedad - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-real-sociedad-prediction-team-news-lineups_611360.html)
+- **In numbers: Barcelona’s year-end record offers warning ahead of Real Sociedad clash**: [Link](https://barcauniversal.com/in-numbers-barcelonas-year-end-record-offers-warning-ahead-of-real-sociedad-clash/)
+- **History won't wait twice: Flick chases a feat Guardiola and Luis Enrique never reached**: [Link](https://www.goal.com/en/news/history-won-t-wait-twice-flick-chases-a-feat-guardiola-and-luis-enrique-never-reached/blt7f3ceb898bfd5caa)
+
+
+### weather tomorrow (N/A, Sat, 19 Dec 2026 12:00:00 -0800)
+
+- **Weather forecast for tonight and tomorrow (December 20, 2026): Northern Vietnam will experience intense cold, while Central Vietnam will have thunderstorms.**: [Link](https://www.vietnam.vn/en/du-bao-thoi-tiet-dem-nay-va-ngay-mai-20-12-2026-bac-bo-ret-dam-trung-bo-mua-dong)
+- **Cold spell brings severe cold to Hanoi, frost, ice in mountainous areas**: [Link](https://vietnam.vnanet.vn/english/tin-van/cold-spell-brings-severe-cold-to-hanoi-frost-ice-in-mountainous-areas-482865.html)
+- **Powerful cold surge to hit northern Vietnam, Hanoi temperatures to drop to 9°C**: [Link](https://vietnamnet.vn/en/powerful-cold-surge-to-hit-northern-vietnam-hanoi-temperatures-to-drop-to-9c-2586327.html)
+
+
+### classement rb leipzig – borussia dortmund (N/A, Sat, 19 Dec 2026 12:00:00 -0800)
+
+- **RB Leipzig 2-0 Borussia Dortmund: Leverkusen top Bundesliga going into 2027**: [Link](https://www.bbc.com/sport/football/live/c3j4rjrj7qqxt)
+- **Match Preview: Borussia Dortmund travel to RB Leipzig**: [Link](https://www.fearthewall.com/bvb-league/25643/match-preview-borussia-dortmund-travel-to-rb-leipzig)
+- **Borussia Dortmund player ratings vs RB Leipzig: Waldemar Anton and Julian Ryerson see red in disappointing defeat**: [Link](https://sports.yahoo.com/soccer/articles/borussia-dortmund-player-ratings-vs-194553125.html)
+
+
+### tiempo mañana (N/A, Sat, 19 Dec 2026 12:00:00 -0800)
+
+
+
+
+### météo pour demain (N/A, Sat, 19 Dec 2026 12:00:00 -0800)
+
+- **Les températures attendues ce samedi 19 décembre 2026**: [Link](https://fr.hespress.com/501037-les-temperatures-attendues-ce-samedi-19-decembre-2026.html)
+- **Météo: les couleurs du ciel ce samedi 19 décembre**: [Link](https://h24info.ma/maroc/meteo-les-couleurs-du-ciel-ce-samedi-19-decembre/)
+- **Météo. Un samedi 19 décembre pluvieux dans plusieurs régions, quelques flocons sur le Rif et le Moyen Atlas**: [Link](https://fr.le360.ma/societe/meteo-un-samedi-19-decembre-pluvieux-dans-plusieurs-regions-quelques-flocons-sur-le-rif-et-le-moyen_RP2C66G5WBFNLJ3CCEUQP26WAE/)
+
+
+### saint-pierre milizac ضد بي اس جي (N/A, Sat, 19 Dec 2026 11:50:00 -0800)
+
+- **Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/c933gkgkxmpnt)
+- **Saint-Pierre Milizac vs. PSG Lineups, Live Stream, How & Where to Watch Coupe de France on TV**: [Link](https://athlonsports.com/soccer/saint-pierre-milizac-vs-psg-lineups-live-stream-how-where-to-watch-coupe-de-france-on-tv)
+- **Hakimi leads PSG absentees for Coupe de France tie**: [Link](https://www.goal.com/en/news/hakimi-leads-psg-absentees-for-coupe-de-france-tie/bltd99158393f16a601)
+
+
+### meteo di domani (N/A, Sat, 19 Dec 2026 11:50:00 -0800)
+
+
+
+
+### classement liverpool – tottenham (N/A, Sat, 19 Dec 2026 11:40:00 -0800)
+
+- **Liverpool 2-1 Tottenham, Premier League : Gakpo fait plier les Spurs**: [Link](https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/liverpool-tottenham-live/691451)
+- **Premier League 2026/2027 : Suivez le match de la 16e journée entre Liverpool et Tottenham EN DIRECT**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/liverpool-tottenham_mtc21883031/live-commentary.shtml)
+- **Angleterre: Gakpo offre à Liverpool un succès précieux contre Tottenham**: [Link](https://sport.le360.ma/football/premier-league/angleterre-gakpo-offre-a-liverpool-un-succes-precieux-contre-tottenham_CLX6O2VGMREB5LPVX75IHT6QXI/)
+
+
 ### classement manchester city – hull city (N/A, Sat, 19 Dec 2026 09:20:00 -0800)
 
 - **Manchester City 2-1 Hull, Premier League : match terminé**: [Link](https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/manchester-city-hull-live/691452)
