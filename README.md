@@ -1,3 +1,66 @@
+### kylian mbappé (N/A, Sun, 20 Dec 2026 12:30:00 -0800)
+
+- **Real Madrid Beat Osasuna as Mbappe Breaks Messi Scoring Records**: [Link](https://www.limapagi.id/en/mbappe-breaks-messi-scoring-records)
+- **Mbappe Surpasses Messi With 459 Career Goals Before Turning 28**: [Link](https://demokratis.co.id/en/mbappe-surpasses-messi-career-goals)
+- **Kylian Mbappé Turns 28 With More Career Goals Than Lionel Messi and Cristiano Ronaldo Had at the Same Age**: [Link](https://www.beinsports.com/en-us/soccer/la-liga/articles/kylian-mbapp%C3%A9-turns-28-ahead-of-lionel-messi-and-cristiano-ronaldo-in-remarkable-goalscoring-statistic-2026-12-20)
+
+
+### atalanta – naples (N/A, Sun, 20 Dec 2026 11:50:00 -0800)
+
+- **Preview: Atalanta BC vs Napoli - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-napoli-prediction-team-news-lineups_611483.html)
+- **Napoli: Lucca and Rrahmani absent from training camp for transfer reasons**: [Link](https://www.goal.com/en/news/napoli-lucca-and-rrahmani-absent-from-training-camp-for-transfer-reasons/bltc3f69d7ae3a6cc34)
+- **Atalanta-Napoli: Sarri and Allegri name their starting XIs**: [Link](https://www.tufutbolero.com/en/news/atalanta-napoli-sarri-and-allegri-name-their-starting-xis-9ba1bd)
+
+
+### deportivo – real madrid (N/A, Sun, 20 Dec 2026 11:10:00 -0800)
+
+- **Deportivo - Real Madrid, en directo | Última hora de LALIGA EA Sports en vivo hoy**: [Link](https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html)
+- **Fútbol: Sigue las noticias de última hora en directo**: [Link](https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-gol-anulado-a-mbappe-por-fuera-de-juego/GzDSvkAT/)
+- **¡Romáaaaaan! ¡La que ha sacado a bocajarro!**: [Link](https://es.besoccer.com/noticia/directo-deportivo-a-coruna-real-madrid-laliga-jornada17-1448849)
+
+
+### ديبورتيفو ضد الريال (N/A, Sun, 20 Dec 2026 11:10:00 -0800)
+
+- **قرار مفاجئ من مورينيو في تشكيلة الريال لمواجهة لاكورونيا**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%81%D8%A7%D8%AC%D9%8A%D9%94-%D9%85%D9%86-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%81%D9%8A-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%84%D8%A7%D9%83%D9%88%D8%B1%D9%88%D9%86%D9%8A%D8%A7/bltf2617375aeffd732)
+- **موعد مباراة ريال مدريد ضد ديبورتيفو لاكورونيا في الدوري الإسباني والقنوات الناقلة**: [Link](https://www.aljazeera.net/sport/2026/12/19/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%AF%D9%8A%D8%A8%D9%88%D8%B1%D8%AA%D9%8A%D9%81%D9%88)
+- **مباشر.. مباراة ريال مدريد ضد ديبورتيفو لاكورونيا في الدوري الإسباني.. لحظة بلحظة**: [Link](https://www.ajnet.me/sport/liveblog/2026/12/20/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%AF%D9%8A%D8%A8%D9%88%D8%B1%D8%AA%D9%8A%D9%81%D9%88)
+
+
+### classement arsenal – man utd (N/A, Sun, 20 Dec 2026 10:40:00 -0800)
+
+- **Suivez Arsenal - Manchester United En direct - Premier League - 16e journée**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/arsenal-manchester-united_mtc21883281/live-commentary.shtml)
+- **Erling Haaland s’indigne d’un penalty accordé à Manchester United**: [Link](https://www.footmercato.net/a652608504829176795-erling-haaland-sindigne-dun-penalty-accorde-a-manchester-united)
+- **Premier League: Manchester United dernier après sa défaite face à Arsenal**: [Link](https://sport.le360.ma/football/premier-league/premier-league-manchester-united-dernier-apres-sa-defaite-face-a-arsenal_MM2VZSJ43RFK5GWKSKK22YLJCA/)
+
+
+### نهضة خميس الزمامرة ضد الكوكب (N/A, Sun, 20 Dec 2026 10:40:00 -0800)
+
+- **الكوكب ينال نقطة في ملعب الزمامرة**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%83%D9%88%D9%83%D8%A8-%D9%8A%D9%86%D8%A7%D9%84-%D9%86%D9%82%D8%B7%D8%A9-%D9%81%D9%8A-%D9%85%D9%84%D8%B9%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%85%D8%B1%D8%A9-1859132.html)
+- **الجولة 11.. صراع الصدارة والهروب من القاع يشعل مواجهات اليوم بالبطولة الاحترافية**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-11-%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%88%D8%A8-%D9%85%D9%86-%D8%A7%D9%84%D9%82%D8%A7%D8%B9/)
+- **التعادل السلبي يحسم لقاء الكوكب المراكشي ونهضة الزمامرة**: [Link](https://assabah.ma/972472.html)
+
+
+### coupe du monde de football 2030 (N/A, Sun, 20 Dec 2026 10:00:00 -0800)
+
+- **Mondial 2030: après le Grand Stade Hassan II et l’IBC de Casablanca, le Théâtre royal de Rabat inquiète à son tour l’Espagne**: [Link](https://sport.le360.ma/coupe-du-monde/mondial-2030-apres-le-grand-stade-hassan-ii-et-libc-de-casablanca-le-theatre-royal-de-rabat-inquiete_RGBEEWANW5B3RBZPG3HIFTOEW4/)
+- **Le Fonds d’héritage de la FIFA exonéré de TVA sans limite de durée**: [Link](https://ledesk.ma/2026/12/18/le-fonds-dheritage-de-la-fifa-exonere-de-tva-sans-limite-de-duree/)
+- **Le Maroc pourrait accueillir deux Coupes du monde à un an d’intervalle**: [Link](https://www.bladi.net/maroc-pourrait-accueillir-deux-coupes-monde-an-intervalle,125691.html)
+
+
+### kooora (N/A, Sun, 20 Dec 2026 10:00:00 -0800)
+
+- **"استخدم ألفاظًا نابية".. فرديناند يفتح النار على ثنائي مانشستر يونايتد بعد صدمة أرسنال**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A7%D9%94%D9%84%D9%81%D8%A7%D8%B8%D9%8B%D8%A7-%D9%86%D8%A7%D8%A8%D9%8A%D8%A9--%D9%81%D8%B1%D8%AF%D9%8A%D9%86%D8%A7%D9%86%D8%AF-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%AB%D9%86%D8%A7%D9%8A%D9%94%D9%8A-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%B5%D8%AF%D9%85%D8%A9-%D8%A7%D9%94%D8%B1%D8%B3%D9%86%D8%A7%D9%84/bltebd9e26421eeab93)
+- **إيفرا في تصريح صادم: أتمنى هبوط مانشستر يونايتد.. وهذه أسبابي**: [Link](https://www.alarabiya.net/sport/2026/12/16/%D8%A7%D9%8A%D9%81%D8%B1%D8%A7-%D9%81%D9%8A-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D8%B5%D8%A7%D8%AF%D9%85-%D8%A7%D8%AA%D9%85%D9%86%D9%89-%D9%87%D8%A8%D9%88%D8%B7-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%88%D9%87%D8%B0%D9%87-%D8%A7%D8%B3%D8%A8%D8%A7%D8%A8%D9%8A)
+- **منافسة شرسة على ضم برونو فرنانديز**: [Link](https://www.ysscores.com/ar/news/14127403/%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A9-%D8%B4%D8%B1%D8%B3%D8%A9-%D8%B9%D9%84%D9%89-%D8%B6%D9%85-%D8%A8%D8%B1%D9%88%D9%86%D9%88-%D9%81%D8%B1%D9%86%D8%A7%D9%86%D8%AF%D9%8A%D8%B2)
+
+
+### flashscore (N/A, Sun, 20 Dec 2026 10:00:00 -0800)
+
+- **PDC World Championship: Nathan Aspinall vs Jimmy van Schie**: [Link](https://decrypt.co/predict/pdc-world-championship-nathan-aspinall-vs-jimmy-van-schie--pxv06)
+- **Darts Betting Tips: Saturday's 1.79/1 Double Bet of the Day**: [Link](https://insights.betfred.com/darts/darts-world-championship/darts-betting-tips-saturday-19-december-2026/)
+- **Nathan Aspinall reveals emotional unseen tribute to his grandad before sounding world title warning**: [Link](https://talksport.com/darts/4778330/nathan-aspinall-tribute-grandad-world-title-ally-pally/)
+
+
 ### classement celta vigo – atlético madrid (N/A, Sun, 20 Dec 2026 09:30:00 -0800)
 
 - **Celta Vigo vs. Atletico Madrid - Game Highlights**: [Link](https://www.espn.com/video/clip/_/id/50838409/celta-vigo-vs-atletico-madrid-game-highlights)
