@@ -1,3 +1,73 @@
+### sunderland – crystal palace (N/A, Sun, 20 Dec 2026 05:20:00 -0800)
+
+- **Preview: Sunderland vs Crystal Palace - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html)
+- **Licensable picture: Premier League - Nottingham Forest v Everton**: [Link](https://www.reutersconnect.com/item/premier-league-nottingham-forest-v-everton/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxMUVRTTg)
+- **Sunderland vs Crystal Palace LIVE, Score, Goals and Premier League Updates**: [Link](https://www.vavel.com/en-us/soccer/2026/12/20/1284592-sunderland-vs-crystal-palace-live-score-premier-league.html)
+
+
+### rca (N/A, Sun, 20 Dec 2026 05:20:00 -0800)
+
+- **VIDEO |Șoferii pot circula de duminică fără să aibă la ei permisul de conducere și talonul mașinii în original / O simplă fotografie pe telefon cu documentele e suficientă în cazul unui control / Regula se aplică doar pentru documentele emise de statul român**: [Link](https://www.g4media.ro/video-soferii-pot-circula-de-duminica-fara-sa-aiba-la-ei-permisul-de-conducere-si-talonul-masinii-in-original-o-simpla-fotografie-pe-telefon-cu-documentele-e-suficienta-in-cazul-unui-control.html)
+- **Schimbare importantă pentru șoferi, de azi: Nu vor mai fi amendați dacă nu au actele…**: [Link](https://www.economica.net/schimbare-importanta-pentru-soferi-de-azi-nu-vor-mai-fi-amendati-daca-nu-au-actele-la-ei_1006793.html)
+- **Actele la controlul rutier: nu mai este obligatoriu originalul pentru documentele românești, de duminică, 20 decembrie 2026**: [Link](https://ziarulfaclia.ro/actele-la-controlul-rutier-nu-mai-este-obligatoriu-originalul-pentru-documentele-romanesti-de-duminica-20-decembrie-2026/)
+
+
+### rayo – málaga (N/A, Sun, 20 Dec 2026 04:20:00 -0800)
+
+- **Preview: Rayo Vallecano vs Malaga - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html)
+- **Rayo-Málaga, Sunday in LaLiga: Málaga arrive after five straight losses**: [Link](https://www.tufutbolero.com/en/news/rayo-malaga-sunday-in-laliga-malaga-arrive-after-five-2e51cc)
+- **Rayo Vallecano vs Malaga predictions today (1pm KO): Hosts to see off the division's bottom side**: [Link](https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-today-20-12-2026/)
+
+
+### mouton (N/A, Sun, 20 Dec 2026 03:20:00 -0800)
+
+- **Pour un mouton vendu au Maroc, l’Espagne en livre désormais plus de huit à l’Algérie**: [Link](https://www.bladi.net/mouton-vendu-maroc-espagne-livre-desormais-huit-algerie,125694.html)
+- **Ovins espagnols : l’Algérie absorbe plus de la moitié des exportations**: [Link](https://just-infodz.com/algerie-exportations-ovins-espagne-2026/)
+- **L’Algérie devance désormais largement le Maroc sur le marché du mouton espagnol**: [Link](https://lanouvelletribune.info/2026/12/lalgerie-devance-desormais-largement-le-maroc-sur-le-marche-du-mouton-espagnol/)
+
+
+### raja vs ahly (N/A, Sun, 20 Dec 2026 03:20:00 -0800)
+
+- **Raja put final touches in preparation to face Al Ahly in the Confederation Cup tomorrow, Sunday**: [Link](https://www.elbotola.com/en/article/2026-12-19-17-53-295.html)
+- **Al Ahly Coach Sami Qomsan Expresses Admiration for Moroccan Clubs**: [Link](https://www.moroccoworldnews.com/2026/12/351870/al-ahly-coach-sami-qomsan-expresses-admiration-for-moroccan-clubs/)
+- **CAF Confederation Cup – Al Ahly welcomes back Afsha and Dari for the clash against Raja**: [Link](https://beninwebtv.com/en/caf-confederation-cup-al-ahly-welcomes-back-afsha-and-dari-for-the-clash-against-raja/)
+
+
+### benyamin netanyahou (N/A, Sun, 20 Dec 2026 03:20:00 -0800)
+
+- **Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent**: [Link](https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/)
+- **Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again**: [Link](https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html)
+- **Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office**: [Link](https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot)
+
+
+### quinte (N/A, Sun, 20 Dec 2026 01:20:00 -0800)
+
+- **Vidéos > Pronostics Quinté PMU - 100% Quinté du Dimanche 20 décembre à Paris-Vincennes**: [Link](https://www.paris-turf.com/videos/100-quinte/PLiP3xALYCPVT-BvNhHQRv0LD2kOPyfcCB/video/Ol3g0YczrmY)
+- **Les pronos hippiques du dimanche 20 décembre 2026**: [Link](https://rmcsport.bfmtv.com/paris-hippique/les-pronos-hippiques-du-dimanche-20-decembre-2026_AD-202612180530.html)
+- **Quinté du dimanche 20 décembre, à Vincennes : Paul Ploquin vise un nouveau Groupe I pour terminer l’année**: [Link](https://www.leparisien.fr/sports/hippisme/quinte-du-dimanche-20-decembre-a-vincennes-paul-ploquin-vise-un-nouveau-groupe-i-pour-terminer-lannee-19-12-2026-TJMPPAZDDBEFHDR7UQFDVYDBPU.php)
+
+
+### ستاد رين (N/A, Sun, 20 Dec 2026 00:40:00 -0800)
+
+- **إيفرتون ونابولي يدخلان سباق التعاقد مع ياسر زابيري**: [Link](https://radiomars.ma/%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-%D9%88%D9%86%D8%A7%D8%A8%D9%88%D9%84%D9%8A-%D9%8A%D8%AF%D8%AE%D9%84%D8%A7%D9%86-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85/)
+- **الركراكي يطوي صفحة نهائي كأس إفريقيا ويركز على المغامرة الجديدة بفرنسا**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D9%8A%D8%B7%D9%88%D9%8A-%D8%B5%D9%81%D8%AD%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%88-1858108.html)
+- **الركراكي: تدريب رين طموح وليس حلما**: [Link](https://assabah.ma/971845.html)
+
+
+### المدير العام للأمن الوطني (N/A, Sun, 20 Dec 2026 00:00:00 -0800)
+
+- **حموشي يسلم الأوسمة الملكية لموظفي ومتقاعدي مديرية الأمن الوطني**: [Link](https://www.hespress.com/%D8%AD%D9%85%D9%88%D8%B4%D9%8A-%D9%8A%D8%B3%D9%84%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A-%D9%88%D9%85%D8%AA-1858547.html)
+- **تسليم أوسمة ملكية سامية لأطر وموظفي ومتقاعدي المديرية العامة للأمن الوطني**: [Link](https://assabah.ma/972218.html)
+- **تسليم أوسمة ملكية سامية لأطر وموظفي ومتقاعدي المديرية العامة للأمن الوطني**: [Link](https://2m.ma/ar/news/%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%A3%D9%88%D8%B3%D9%85%D8%A9-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%B3%D8%A7%D9%85%D9%8A%D8%A9-%D9%84%D8%A3%D8%B7%D8%B1-%D9%88%D9%85%D9%88%D8%B8%D9%81%D9%8A-%D9%88%D9%85%D8%AA%D9%82%D8%A7%D8%B9%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-20261219)
+
+
+### بنيامين نتنياهو (N/A, Sat, 19 Dec 2026 23:50:00 -0800)
+
+- **آيزنكوت يدين اعتداءات أنصار نتنياهو**: [Link](https://www.hespress.com/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-1858826.html)
+- **تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق**: [Link](https://www.alarabiya.net/arab-and-world/2026/12/20/%D8%AA%D9%84-%D8%A7%D8%A8%D9%8A%D8%A8-%D8%AA%D8%B4%D8%AA%D8%B9%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D9%88%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%AA%D9%88%D8%AB%D9%82)
+- **نتنياهو يؤجج الشارع ضد آيزنكوت.. لماذا يخيم شبح اغتيال رابين على إسرائيل؟**: [Link](https://www.aljazeera.net/politics/2026/12/19/%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%A4%D8%AC%D8%AC-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D8%B6%D8%AF-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D9%85%D8%A7%D8%B0%D8%A7)
+
+
 ### الطقس اليوم (N/A, Sat, 19 Dec 2026 23:20:00 -0800)
 
 - **ماذا قالت «الأرصاد» عن حالة الطقس يوم الأحد 20 ديسمبر ودرجات الحرارة المتوقعة؟**: [Link](https://www.almasryalyoum.com/news/details/4442797)
