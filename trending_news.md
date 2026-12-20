@@ -1,3 +1,73 @@
+### classement celta vigo – atlético madrid (N/A, Sun, 20 Dec 2026 09:30:00 -0800)
+
+- **Celta Vigo vs. Atletico Madrid - Game Highlights**: [Link](https://www.espn.com/video/clip/_/id/50838409/celta-vigo-vs-atletico-madrid-game-highlights)
+- **Celta - Atletico LIVE. LALIGA EA Sports latest updates**: [Link](https://www.marca.com/en/soccer/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-live.html)
+- **Sunday's La Liga predictions including Celta Vigo vs Atletico Madrid, Deportivo vs Real Madrid**: [Link](https://www.sportsmole.co.uk/football/rayo-vallecano/la-liga-predictions/feature/can-real-madrid-keep-the-pressure-on-barcelona-sundays-la-liga-predictions_611514.html)
+
+
+### getafe – levante (N/A, Sun, 20 Dec 2026 09:10:00 -0800)
+
+- **Alineaciones de Getafe y Levante por la LaLiga: formaciones probables**: [Link](https://bolavip.com/pe/futbol-europeo/alineaciones-de-getafe-y-levante-por-la-laliga-formaciones-probables)
+- **Calatrava y Rosón para paliar las bajas en el centro del campo**: [Link](https://as.com/futbol/primera/calatrava-y-roson-para-paliar-las-bajas-en-el-centro-del-campo-f202612-n/)
+- **El Levante quiere 'comerse los turrones' fuera del descenso**: [Link](https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/el-levante-quiere-comerse-los-turrones-fuera-del-descenso)
+
+
+### محمد منير (N/A, Sun, 20 Dec 2026 09:10:00 -0800)
+
+- **أشرف زكي يغادر تكريمه مصدوماً فور سماعه خبر وفاة محمد منير**: [Link](https://www.lahamag.com/article/243902-%D8%A3%D8%B4%D8%B1%D9%81-%D8%B2%D9%83%D9%8A-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1-%D8%AA%D9%83%D8%B1%D9%8A%D9%85%D9%87-%D9%85%D8%B5%D8%AF%D9%88%D9%85%D8%A7-%D9%81%D9%88%D8%B1-%D8%B3%D9%85%D8%A7%D8%B9%D9%87-%D8%AE%D8%A8%D8%B1-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1)
+- **شافكي المنيري تحسم الجدل حول وفاة محمد منير**: [Link](https://al-ain.com/article/the-truth-about-death-mohamed-mounir)
+- **محمد الحلو يوجه رسالة مؤثرة لصديقه: مفيش غير منير واحد في مصر والعالم العربي**: [Link](https://www.almasryalyoum.com/news/details/4443054)
+
+
+### deportivo alavés – elche (N/A, Sun, 20 Dec 2026 08:50:00 -0800)
+
+- **El Elche CF quiere atragantarse con el turrón y no con el descenso**: [Link](https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso)
+- **El Alavés persigue corroborar su racha ante el Elche**: [Link](https://www.noticiasdealava.eus/alaves/2026/12/20/alaves-elche-laliga-previa-11874168.html)
+- **Sánchez Flores hace un «llamamiento» para llenar Mendizorroza**: [Link](https://www.elcorreo.com/alaves/alaves-sanchez-flores-llamamiento-llenar-mendizorroza-20261220202110-nt.html)
+
+
+### إسبانيا (N/A, Sun, 20 Dec 2026 08:50:00 -0800)
+
+- **سفارة إسبانيا تحذر من مخاطر "الحريك"**: [Link](https://www.hespress.com/%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D9%83-1858832.html)
+- **سبتة.. إنقاذ 14 مهاجرا خلال محاولة عبور بحري نحو جنوب إسبانيا**: [Link](https://presstetouan.com/%D8%B3%D8%A8%D8%AA%D8%A9-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-14-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A8%D8%AD/)
+- **من سبتة إلى الجزيرة الخضراء.. مهاجرون يخاطرون بحياتهم للتسلل داخل الشاحنات**: [Link](https://www.ariffino.net/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D9%88-%D9%85%D8%AC%D8%AA%D9%85%D8%B9/%D9%85%D9%86-%D8%B3%D8%A8%D8%AA%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D9%88%D9%86-%D9%8A%D8%AE)
+
+
+### supercoupe d'arabie saoudite (N/A, Sun, 20 Dec 2026 08:50:00 -0800)
+
+- **Bonsu Baah absent lors des matchs d'Al-Qadsiah con… | Yalla Shoot**: [Link](https://www.ysscores.com/fr/news/14129026/bonsu-baah-absent-lors-des-matchs-dal-qadsiah-contre-al-khaleej-et-al-shabab)
+- **Vidéo : dès son premier but, Kinteh entre dans l'histoire de la Supercoupe d'Arabie saoudite**: [Link](https://www.goal.com/fr/news/video-des-son-premier-but-kinteh-entre-dans-l-histoire-de-la-supercoupe-d-arabie-saoudite/bltbced7f80e5edf265)
+- **Al-Ahli fait le point sur la participation de Mendy à la finale de la Supercoupe saoudienne**: [Link](https://fr.news.yahoo.com/sport/al-ahli-fait-point-participation-153746944.html)
+
+
+### بث مباشر مباريات اليوم (N/A, Sun, 20 Dec 2026 08:40:00 -0800)
+
+- **ضجة في الكواليس.. منافس المغرب الفاسي يعلق على أخبار إقامة قمة بيراميدز في القاهرة وهذا هو قراره النهائي!**: [Link](https://radiomars.ma/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84/)
+- **الهلال السوداني يوقف قطار بيراميدز.. موكوينا يكشف الأسباب وزينباور فخور باللاعبين**: [Link](https://www.aljazeera.net/sport/2026/12/19/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D9%88%D9%82%D9%81-%D9%82%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2)
+- **الهلال يرفض السقوط.. ويفرض التعادل على بيراميدز في القاهرة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D9%84%D8%B3%D9%82%D9%88%D8%B7--%D9%88%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B9%D9%84%D9%89-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/blt21934f6363691817)
+
+
+### zeturf vincennes (N/A, Sun, 20 Dec 2026 08:40:00 -0800)
+
+- **Vidéos > Pronostics Quinté PMU - 100% Quinté du Dimanche 20 décembre à Paris-Vincennes**: [Link](https://www.paris-turf.com/videos/100-quinte/PLiP3xALYCPVT-BvNhHQRv0LD2kOPyfcCB/video/Ol3g0YczrmY)
+- **Les pronos hippiques du dimanche 20 décembre 2026**: [Link](https://rmcsport.bfmtv.com/paris-hippique/les-pronos-hippiques-du-dimanche-20-decembre-2026_AD-202612180530.html)
+- **Quinté du dimanche 20 décembre, à Vincennes : Paul Ploquin vise un nouveau Groupe I pour terminer l’année**: [Link](https://www.leparisien.fr/sports/hippisme/quinte-du-dimanche-20-decembre-a-vincennes-paul-ploquin-vise-un-nouveau-groupe-i-pour-terminer-lannee-19-12-2026-TJMPPAZDDBEFHDR7UQFDVYDBPU.php)
+
+
+### حسنية أكادير ضد النادي المكناسي (N/A, Sun, 20 Dec 2026 08:30:00 -0800)
+
+- **حسنية أكادير تواجه الكوديم "ويكلو" بالدار البيضاء**: [Link](https://radiomars.ma/%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%AD%D8%B3%D9%86%D9%8A%D8%A9-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7/)
+- **حسنية أكادير يعلن إجراء مباراته أمام النادي المكناسي دون جمهور – اليوم 24**: [Link](https://alyaoum24.com/2065601.html)
+- **الإصابات تعمق أزمة الحسنية**: [Link](https://assabah.ma/971222.html)
+
+
+### مباراة الرجاء اليوم (N/A, Sun, 20 Dec 2026 08:10:00 -0800)
+
+- **كيف استقبلت جماهير الأهلي بدر بانون في "ملعب الرعب"؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D9%8A%D9%81-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D8%AA-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D8%A8%D8%AF%D8%B1-%D8%A8%D8%A7%D9%86%D9%88%D9%86-%D9%81%D9%8A-%D9%85%D9%84%D8%B9%D8%A8-%D8%A7%D9%84%D8%B1%D8%B9%D8%A8/blt846230c8eca88eb3)
+- **تقدير واحترام كبير من مكونات الأهلي لنجمهم السابق بدر بانون 😍**: [Link](https://www.elbotola.com/video/details/6b27ec0a100a5045b6e690fb)
+- **بسبب واقعة القاهرة.. الرجاء يستنكر تعرض عميده بانون للسب والشتم**: [Link](https://radiomars.ma/%D8%A8%D8%B3%D8%A8%D8%A8-%D9%88%D8%A7%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D8%AA%D8%B9%D8%B1%D8%B6/)
+
+
 ### sunderland – crystal palace (N/A, Sun, 20 Dec 2026 05:20:00 -0800)
 
 - **Preview: Sunderland vs Crystal Palace - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html)
