@@ -1,3 +1,36 @@
+### الطقس اليوم (N/A, Sat, 19 Dec 2026 23:20:00 -0800)
+
+- **ماذا قالت «الأرصاد» عن حالة الطقس يوم الأحد 20 ديسمبر ودرجات الحرارة المتوقعة؟**: [Link](https://www.almasryalyoum.com/news/details/4442797)
+- **درجات الحرارة اليوم الاحد 20 ديسمبر 2026 في مصر.. الصغرى تصل إلى درجة واحدة**: [Link](https://www.altreeq.com/553877)
+- **الأرصاد: ارتفاع طفيف وتدريجي في درجات الحرارة اليوم الأحد**: [Link](https://www.nogoumfm.net/2026/12/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B7%D9%81%D9%8A%D9%81-%D9%88%D8%AA%D8%AF%D8%B1%D9%8A%D8%AC%D9%8A-%D9%81%D9%8A-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7-3/)
+
+
+### سردين (N/A, Sat, 19 Dec 2026 23:20:00 -0800)
+
+- **قرار المغرب بتعليق تصدير السردين يفاقم أزمة مصانع التعليب الإسبانية**: [Link](https://www.hespress.com/%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A8%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B1%D8%AF%D9%8A%D9%86-%D9%8A%D9%81%D8%A7%D9%82-1857904.html)
+- **​الصناعة السمكية في إسبانيا تتضرر جراء قرار تعليق صادرات السردين من المغرب**: [Link](https://barlamane.com/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%85%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AA%D8%B6%D8%B1%D8%B1-%D8%AC%D8%B1%D8%A7/)
+- **إسبانيا تستغيث.. المغرب خلانا بلا سردين!**: [Link](https://www.attasiaa.com/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D8%BA%D9%8A%D8%AB-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%AE%D9%84%D8%A7%D9%86%D8%A7-%D8%A8%D9%84%D8%A7-%D8%B3%D8%B1%D8%AF%D9%8A%D9%86/)
+
+
+### akhbarona (N/A, Sat, 19 Dec 2026 23:00:00 -0800)
+
+
+
+
+### الطقس (N/A, Sat, 19 Dec 2026 22:50:00 -0800)
+
+- **توقعات طقس اليوم الأحد بالمغرب**: [Link](https://www.hespress.com/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-84-1858634.html)
+- **تساقطات ثلجية وأمطار قوية غدا الأحد بهذه المناطق**: [Link](https://assabah.ma/972182.html)
+- **نشرة إنذارية: ثلوج تصل إلى 25 سم ورياح بسرعة 85 كلم/س وأمطار تصل إلى 30 ملم**: [Link](https://ar.le360.ma/societe/EWQJAFHTWZHIDGOIR7NJZRBBQE/)
+
+
+### سلوى خطاب (N/A, Sat, 19 Dec 2026 16:30:00 -0800)
+
+- **سلوى خطاب تستعرض ما حدث في وجهها بعد عملية التجميل**: [Link](https://www.lahamag.com/article/243901-%D8%B3%D9%84%D9%88%D9%89-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%81%D9%8A-%D9%88%D8%AC%D9%87%D9%87%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D9%8A%D9%84)
+- **من سلوى خطاب إلى نجوم هوليود.. حكاية شد الوجه العميق بين استعادة الشباب وكابوس التشوه**: [Link](https://www.elbalad.news/7223360)
+- **ملامح أكثر إشراقا.. سلوى خطاب تكشف سبب خضوعها لجراحة شد الوجه العميق**: [Link](https://www.youm7.com/story/2026/12/19/%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D8%A3%D9%83%D8%AB%D8%B1-%D8%A5%D8%B4%D8%B1%D8%A7%D9%82%D8%A7-%D8%B3%D9%84%D9%88%D9%89-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%AA%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%AE%D8%B6%D9%88%D8%B9%D9%87%D8%A7-%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%B4%D8%AF/7661497)
+
+
 ### antónio guterres (N/A, Sat, 19 Dec 2026 15:30:00 -0800)
 
 - **Trump Unites With Russia to Sideline the UN**: [Link](https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/)
