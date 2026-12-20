@@ -1,3 +1,17 @@
+### antónio guterres (N/A, Sat, 19 Dec 2026 15:30:00 -0800)
+
+- **Trump Unites With Russia to Sideline the UN**: [Link](https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/)
+- **UN set for caretaker leader: Here’s what we know**: [Link](https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know)
+- **UN to pick caretaker chief after no deal on secretary-general, diplomat says**: [Link](https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/)
+
+
+### 20 décembre (N/A, Sat, 19 Dec 2026 15:10:00 -0800)
+
+- **Horoscope du Dimanche 20 décembre 2026 : une Lune rêveuse et un dimanche de veille de fêtes qui chuchote des secrets avant le grand sprint**: [Link](https://www.letribunaldunet.fr/horoscope/horoscope-20-decembre-2026.html)
+- **Taureau, Vierge, Capricorne et Cancer : une vague de chance et d'abondance ce 20 décembre**: [Link](https://www.mariefrance.fr/astro/taureau-vierge-capricorne-et-cancer-une-vague-de-chance-et-dabondance-ce-20-decembre-1322312.html)
+- **Horoscope du jour: 20 décembre 2026**: [Link](https://www.noovomoi.ca/horoscope/traditionnel/article/horoscope-du-jour-20-decembre-2026/)
+
+
 ### classement fc barcelone – real sociedad (N/A, Sat, 19 Dec 2026 14:20:00 -0800)
 
 - **Liga : le FC Barcelone déroule en infériorité numérique face à la Real Sociedad**: [Link](https://www.footmercato.net/a48905993652395955-liga-le-fc-barcelone-deroule-en-inferiorite-numerique-face-a-la-real-sociedad)
