@@ -1,3 +1,73 @@
+### اليوم 24 (N/A, Mon, 21 Dec 2026 11:50:00 -0800)
+
+- **الحزب الشعبي اليميني و"فوكس" المتطرف يتفقان على إدارة البرلمان الإسباني**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86%D9%8A-%D9%88%D9%81%D9%88%D9%83%D8%B3-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81-%D9%8A-1859486.html)
+- **فوكس يدعو إلى فرض عقوبات على المغرب وإنهاء الاتفاقيات التجارية مع الاتحاد الأوروبي – اليوم 24**: [Link](https://alyaoum24.com/2066049.html)
+- **التعاون الأمني المغربي الإسباني.. هل تهدد التسريبات الاستخباراتية سنوات من الثقة بين الرباط ومدريد؟**: [Link](https://barlamane.com/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D9%87%D9%84-%D8%AA%D9%87/)
+
+
+### sénégal (N/A, Mon, 21 Dec 2026 11:50:00 -0800)
+
+- **Sénégal | Dette : les créanciers publics soutiennent le programme du FMI**: [Link](https://afrimag.net/senegal-creanciers-publics-programme-fmi/)
+- **Sénégal : Une semaine décisive en vue de la mise en œuvre du nouvel accord de partenariat avec le FMI**: [Link](https://www.sikafinance.com/marches/senegal-une-semaine-decisive-en-vue-de-la-mise-en-%C5%93uvre-du-nouvel-accord-de-partenariat-avec-le-fmi_66472)
+- **FMI : « bouffée d’oxygène » ou « tutelle déguisée » ? Le dilemme de la dette**: [Link](https://www.seneweb.com/fr/news/Economie/fmi-bouffee-doxygene-ou-tutelle-deguisee-le-dilemme-de-la-dette_n_999007063.html)
+
+
+### gta vi pc (N/A, Mon, 21 Dec 2026 11:50:00 -0800)
+
+- **GTA 6 PC Port Vodka 0.9.0 Improves Frame Pacing & Reduces Stutters**: [Link](https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/)
+- **The latest PengVIn update for GTA VI has taught the game to adapt video memory to any graphics card.**: [Link](https://en.gamegpu.com/news/igry/svezhij-apdejt-pengvin-dlya-gta-vi-nauchil-igru-adaptirovat-videopamyat-pod-lyubuyu-videokartu?coupert_at_worker=5b38d0e1-622b-47bd-aec2-2e50bc124c40&coupert_at_probe=1)
+- **Fans use AI to run an unofficial version of GTA VI on PCs: Read Take-Two Interactive’s takedown notice pu**: [Link](https://timesofindia.indiatimes.com/technology/tech-news/fans-use-ai-to-run-an-unofficial-version-of-gta-vi-on-pcs-read-take-two-interactives-takedown-notice-published-by-microsoft-owned-github/articleshow/136891842.cms)
+
+
+### تشيلسي ضد أستون فيلا (N/A, Mon, 21 Dec 2026 11:30:00 -0800)
+
+- **جدول مباريات اليوم الإثنين 21 ديسمبر 2026 .. القنوات الناقلة والمعلقين**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-21-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt3ffa76ba0d81809d)
+- **ألونسو يوضح سبب جلوس بالمر بديلا أمام أستون فيلا وعودة جواو بيدرو لقائمة تشيلسي**: [Link](https://www.akhbrna.ae/sports/alwnsw-ywdh-sbb-jlws-balmr/)
+- **ابرز الاحداث الرياضية ليوم الاثنين في 21-12-2026**: [Link](https://www.elsport.com/news/show/852560/%D8%A7%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-21-12-2026)
+
+
+### ath. bilbao – betis (N/A, Mon, 21 Dec 2026 11:20:00 -0800)
+
+- **Athletic Club - Betis en directo: LaLiga EA Sports hoy, en vivo**: [Link](https://as.com/futbol/athletic-club-betis-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/)
+- **Uriarte: "Terzic es una persona normal, algo que ya es complicado entre los entrenadores"**: [Link](https://www.marca.com/futbol/athletic/2026/12/21/uriarte-terzic-persona-normal-complicado-entrenadores.html)
+- **¡EN VIVO! Chelsea y Aston Villa juegan un partidazo para meterse en la pelea por la Premier League**: [Link](https://www.espn.com.ve/futbol/inglaterra/nota/_/id/17664863/chelsea-vs-aston-villa-en-vivo-premier-league)
+
+
+### chelsea – aston villa (N/A, Mon, 21 Dec 2026 11:20:00 -0800)
+
+- **Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/c68x00pwg0wqt)
+- **Paul Merson: Chelsea’s chance to challenge Arsenal**: [Link](https://dave.sport/news/paul-merson-chelsea-title-race/)
+- **Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence**: [Link](https://sports.yahoo.com/soccer/articles/insiders-stamford-bridge-slightly-fishy-195000134.html)
+
+
+### أتلتيك بيلباو ضد ريال بتيس (N/A, Mon, 21 Dec 2026 11:20:00 -0800)
+
+- **الزلزولي أساسي وسنادي في الدكة**: [Link](https://www.hesport.com/%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A-%D9%88%D8%B3%D9%86%D8%A7%D8%AF%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%83%D8%A9-464488.html)
+- **الزلزولي ونيكو ويليامز.. مواجهة في إسبانيا وباريس سان جيرمان يراقب**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-%D9%88%D9%86%D9%8A%D9%83%D9%88-%D9%88%D9%8A%D9%84%D9%8A%D8%A7%D9%85%D8%B2-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D8%B1%D8%A7%D9%82%D8%A8/29324)
+- **توقعات مباراة أتلتيك بلباو وريال بيتيس: مواجهة بين فريقين يتمتعان بمستوى جيد.**: [Link](https://www.vietnam.vn/ar/nhan-dinh-athletic-club-vs-real-betis-man-so-tai-cua-hai-doi-vao-phom)
+
+
+### classement al ittihad – al shabab (N/A, Mon, 21 Dec 2026 11:20:00 -0800)
+
+- **Preview: Al Ittihad vs Al Shabab - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-shabab-prediction-team-news-lineups_611534.html)
+- **Al-Ittihad coach sparks debate with surprising verdict despite Al-Shabab scoring four**: [Link](https://www.goal.com/en/news/al-ittihad-coach-sparks-debate-with-surprising-verdict-despite-al-shabab-scoring-four/blt1452fdee4d6803d4)
+- **Watch Steven Bergwijn scores equalizer to make it 1-1 - FS2**: [Link](https://www.fox.com/watch/clip/fmc-5806ngr9hpd5ucwh/steven-bergwijn-scores-equalizer-to-make-it-1-1)
+
+
+### rio ave – benfica (N/A, Mon, 21 Dec 2026 11:00:00 -0800)
+
+- **Rafa Silva e Jhon Durán fora de Rio Ave x Benfica por lesão**: [Link](https://www.tufutbolero.com/pt/noticias/rafa-silva-e-jhon-duran-fora-de-rio-ave-x-benfica-por-lesao-2d3cf3)
+- **Pavlidis: "Dérbi? Espero um estádio cheio e uma atmosfera muito boa"**: [Link](https://www.sporttv.pt/noticias/918857/pavlidis-derbi-espero-um-estadio-cheio-e-uma-atmosfera-muito-boa)
+- **Direto: siga a conferência de Marco Silva**: [Link](https://www.abola.pt/noticias/direto-siga-a-conferencia-de-marco-silva-2026122121012521963)
+
+
+### mohammed vi (N/A, Mon, 21 Dec 2026 10:20:00 -0800)
+
+- **Meir Cohen, natif d’Essaouira, choisi comme premier ambassadeur d’Israël au Maroc**: [Link](https://ledesk.ma/encontinu/meir-cohen-natif-dessaouira-choisi-comme-premier-ambassadeur-disrael-au-maroc/)
+- **Le Premier ministre israélien remercie le roi Mohammed VI pour son «message touchant» et s’engage à renforcer les liens avec Rabat**: [Link](https://fr.le360.ma/politique/le-premier-ministre-israelien-remercie-le-roi-mohammed-vi-pour-son-message-touchant-et-sengage-a_2RPKIHWGHFCKTL4DFMMC2ACISQ/)
+- **Gadi Eisenkot accueille chaleureusement Abderrahim Bayoud, porteur d’un message Royal**: [Link](https://maroc-diplomatique.net/gadi-eisenkot-accueille-chaleureusement-abderrahim-bayoud-porteur-dun-message-royal/)
+
+
 ### كأس الأمم الإفريقية (N/A, Mon, 21 Dec 2026 04:30:00 -0800)
 
 - **يهم المغرب.. تنزانيا تكشف مستجدات مهمة بخصوص كأس إفريقيا**: [Link](https://sport.lesiteinfo.com/competitions-continentales/508409.html)
