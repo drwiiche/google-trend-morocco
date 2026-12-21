@@ -1,3 +1,71 @@
+### كأس الأمم الإفريقية (N/A, Mon, 21 Dec 2026 04:30:00 -0800)
+
+- **يهم المغرب.. تنزانيا تكشف مستجدات مهمة بخصوص كأس إفريقيا**: [Link](https://sport.lesiteinfo.com/competitions-continentales/508409.html)
+- **«كوكا كولا» تجدد شراكتها مع «الكاف» لرعاية كأس أمم إفريقيا 2027**: [Link](http://casa24.ma/sport/70375.html)
+- **كأس أمم إفريقيا 2027: تصاعد الشكوك بشأن جاهزية كينيا وتنزانيا وأوغندا لتنظيم البطولة**: [Link](https://ar.industries.ma/%D9%83%D8%A3%D8%B3-%D8%A3%D9%85%D9%85-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-2027-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%B4%D9%83%D9%88%D9%83-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AC%D8%A7%D9%87/)
+
+
+### باريس سان جيرمان (N/A, Mon, 21 Dec 2026 04:00:00 -0800)
+
+- **المغربي يونس إيدير يقتفي أثر مبابي ويدخل تاريخ باريس سان جيرمان**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%8A%D9%88%D9%86%D8%B3-%D8%A5%D9%8A%D8%AF%D9%8A%D8%B1-%D9%8A%D9%82%D8%AA%D9%81%D9%8A-%D8%A3%D8%AB%D8%B1-%D9%85%D8%A8%D8%A7%D8%A8%D9%8A-%D9%88%D9%8A%D8%AF-1858981.html)
+- **إيـدر يدخـل تاريـخ باريـس**: [Link](https://assabah.ma/972375.html)
+- **حكيمي يتصدر الغائبين عن سان جيرمان في كأس فرنسا**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A7%D9%84%D8%BA%D8%A7%D9%8A%D9%94%D8%A8%D9%8A%D9%86-%D8%B9%D9%86-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86-%D9%81%D9%8A-%D9%83%D8%A7%D9%94%D8%B3-%D9%81%D8%B1%D9%86%D8%B3%D8%A7/bltd99158393f16a601)
+
+
+### ambassadeur (N/A, Mon, 21 Dec 2026 01:50:00 -0800)
+
+- **Meir Cohen, natif d’Essaouira, choisi comme premier ambassadeur d’Israël au Maroc**: [Link](https://ledesk.ma/encontinu/meir-cohen-natif-dessaouira-choisi-comme-premier-ambassadeur-disrael-au-maroc/)
+- **Maroc-Israël: du temps de la prudence à celui de l’action concrète**: [Link](https://fr.le360.ma/politique/maroc-israel-du-temps-de-la-prudence-a-celui-de-laction-concrete_XDWJH3DXQZCBJHI5BLFS6X6PVI/)
+- **Après une mesure similaire de Rabat, Israël nomme pour la première fois un ambassadeur au Maroc**: [Link](https://www.france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc)
+
+
+### رايان إير (N/A, Mon, 21 Dec 2026 01:10:00 -0800)
+
+
+
+
+### fédération royale marocaine de football (N/A, Mon, 21 Dec 2026 01:00:00 -0800)
+
+- **La FRMF primée de deux Prix de l’Union arabe de la culture sportive (ASCA)**: [Link](https://frmf.ma/fr/articles/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%AA%D8%AA%D9%88%D8%AC-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%AA%D9%8A%D9%86-%D9%85%D9%86-%D8%B7%D8%B1%D9%81-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%84%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9)
+- **La FRMF et les Lionceaux de l’Atlas U20 récompensés au Caire**: [Link](https://radiomars.ma/fr/?p=9528)
+- **La FRMF et les champions du monde U20 distingués par l’Union arabe de la culture sportive**: [Link](https://sport.le360.ma/football/la-frmf-et-les-champions-du-monde-u20-distingues-par-lunion-arabe-de-la-culture-sportive_MNWKZEFOHJBLNP5GCTO5OIPGBU/)
+
+
+### يسرائيل كاتس (N/A, Mon, 21 Dec 2026 00:50:00 -0800)
+
+- **عاجل. إسقاط النظام في طهران ليس أولوية.. مصير اليورانيوم الإيراني عالي التخصيب يقلق آيزنكوت**: [Link](https://arabic.euronews.com/2026/12/21/eisenkots-iran-strategy-nuclear-threat-takes-priority-over-regime-change)
+- **كاتس يتهم أيزنكوت بإفشال هجوم أميركي إسرائيلي على إيران**: [Link](https://www.alaraby.co.uk/politics/%D9%83%D8%A7%D8%AA%D8%B3-%D9%8A%D8%AA%D9%87%D9%85-%D8%A3%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A8%D8%A5%D9%81%D8%B4%D8%A7%D9%84-%D9%87%D8%AC%D9%88%D9%85-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86)
+- **بن غفير يتهم آيزنكوت بالتستر على مسيرات إيرانية استهدفت "إسرائيل" في اليوم الذي أدت فيه حكومته اليمين الدستورية**: [Link](https://www.sarayanews.com/article/1128045/%D8%A8%D9%86-%D8%BA%D9%81%D9%8A%D8%B1-%D9%8A%D8%AA%D9%87%D9%85-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A8%D8%A7%D9%84%D8%AA%D8%B3%D8%AA%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA)
+
+
+### radio mars (N/A, Mon, 21 Dec 2026 00:40:00 -0800)
+
+- **Exclusif : Nouveau renfort au KACM**: [Link](https://radiomars.ma/fr/?p=9620)
+- **OM : Aguerd et Harit s’illustrent**: [Link](https://radiomars.ma/fr/?p=9616)
+- **Castanet 0-5 OM, Coupe de France : Marseille assure face à Castanet**: [Link](https://www.lequipe.fr/Football/match-direct/coupe-de-france/2026-2027/castanet-om-live/706143)
+
+
+### فيديو (N/A, Sun, 20 Dec 2026 23:50:00 -0800)
+
+- **"لا تلمسوني".. مراهقة إيرانية تقتحم الملعب لمعانقة لاعبها المفضل (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/21/%D9%85%D8%B1%D8%A7%D9%87%D9%82%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D8%AD%D8%AC%D8%A7%D8%A8)
+- **إيرانية تثير تفاعلا واسعا بعد اقتحام ملعب دون حجاب لمعانقة لاعب**: [Link](https://www.hespress.com/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D8%A7-%D9%88%D8%A7%D8%B3%D8%B9%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85-%D9%85-1858972.html)
+- **مشجعة تحتضن لاعب استقلال طهران في إيران.. هل يُعاقب؟**: [Link](https://www.alaraby.co.uk/sport/%D9%85%D8%B4%D8%AC%D8%B9%D8%A9-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%87%D9%84-%D9%8A%D9%8F%D8%B9%D8%A7%D9%82%D8%A8)
+
+
+### أشرف بن شرقي (N/A, Sun, 20 Dec 2026 23:10:00 -0800)
+
+- **نجم الرجاء السابق يوجه نصيحة لـ أشرف بن شرقي بعد الهزيمة أمام الأهلي**: [Link](https://www.almasryalyoum.com/news/details/4443927)
+- **تطور جديد في « قضية » بنشرقي مع الأهلي بعد هزم الرجاء**: [Link](https://ar.sport.le360.ma/football/lions-atlas/SCURJCHQ35BV3NLKPUCBQWGFTQ/)
+- **الأهلي المصري يغلق الباب أمام العروض الخليجية ويرفض التفريط في بنشرقي**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%BA%D9%84%D9%82-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D9%88%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D9%81%D8%B1%D9%8A%D8%B7-%D9%81%D9%8A-%D8%A8%D9%86%D8%B4%D8%B1%D9%82%D9%8A/29304)
+
+
+### ستاد رين (N/A, Sun, 20 Dec 2026 23:00:00 -0800)
+
+- **الركراكي يفتتح مشواره الفرنسي بسداسية**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D9%85%D8%B4%D9%88%D8%A7%D8%B1%D9%87-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D8%A8%D8%B3%D8%AF%D8%A7%D8%B3%D9%8A-1858959.html)
+- **الرگراگي بدا مع رين الفرنسي برباح كبير**: [Link](https://www.goud.ma/%D8%A7%D9%84%D8%B1%DA%AF%D8%B1%D8%A7%DA%AF%D9%8A-%D8%A8%D8%AF%D8%A7-%D9%85%D8%B9-%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D8%A8%D8%B1%D8%A8%D8%A7%D8%AD-%D9%83%D8%A8%D9%8A%D8%B1-1061862/)
+- **"اذهبوا إلى العطلة برؤوس مرفوعة".. تصريحات الركراكي بعد أول مباراة مع رين**: [Link](https://www.aljazeera.net/sport/2026/12/20/%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D9%84-%D9%85%D8%B4%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D8%B9-%D8%B1%D9%8A%D9%86-%D8%A8%D8%B3%D8%AF%D8%A7%D8%B3%D9%8A%D8%A9)
+
+
 ### kick (N/A, Sun, 20 Dec 2026 19:10:00 -0800)
 
 - **‘Vile and Disgusting,’ ‘It’s a Clown Show’ — ESPN Legend Linda Cohn Tears Into WNBA Podcast Over ‘Character Assassination’ of Caitlin Clark**: [Link](https://sports.yahoo.com/wnba/articles/vile-disgusting-clown-show-espn-051209849.html)
