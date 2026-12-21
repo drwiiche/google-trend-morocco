@@ -1,3 +1,45 @@
+### إسماعيل صيباري (N/A, Sun, 20 Dec 2026 15:20:00 -0800)
+
+- **صمت المغربي إسماعيل صيباري خلال احتفال بايرن ميونخ بأعياد الميلاد (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/20/%D8%A8%D8%A7%D9%8A%D8%B1%D9%86-%D9%85%D9%8A%D9%88%D9%86%D9%8A%D8%AE-%D8%B5%D9%8A%D8%A8%D8%A7%D8%B1%D9%8A-%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3)
+- **صيباري يثير تفاعلا بعدم مشاركته في غناء أغنية عيد الميلاد مع بايرن ميونخ**: [Link](https://alquds.com/ar/posts/530274-saibari-bayern-christmas-video-reaction)
+- **صمت المغربي إسماعيل صيباري خلال احتفال بايرن ميونخ بأعياد الميلاد (فيديو)**: [Link](https://a5r5br.net/article/8705600)
+
+
+### mohamed mounir (N/A, Sun, 20 Dec 2026 14:50:00 -0800)
+
+- **The Acting Professions Syndicate Nominates Mohamed Mounir for the Nile Award in Arts**: [Link](https://www.egypttoday.com/Article/4/151165/The-Acting-Professions-Syndicate-Nominates-Mohamed-Mounir-for-the-Nile)
+- **Musicians Syndicate denies reports of Mohamed Mounir’s death**: [Link](https://egyptian-gazette.com/egypt/musicians-syndicate-denies-reports-of-mohamed-mounirs-death/)
+- **Why Mohamed Mounir's Love Resonates in Generations' Hearts**: [Link](https://see.news/why-mohamed-mounirs-love-resonates-in-generations-hearts)
+
+
+### classement deportivo – real madrid (N/A, Sun, 20 Dec 2026 14:10:00 -0800)
+
+- **Pour son anniversaire, Kylian Mbappé porte le Real Madrid à La Corogne en Liga**: [Link](https://www.lequipe.fr/Football/Actualites/Kylian-mbappe-porte-le-real-madrid-a-la-corogne-en-liga/1752383)
+- **Deportivo la Corogne-Real Madrid : les compositions officielles**: [Link](https://www.footmercato.net/a5565440006975286314-deportivo-la-corogne-real-madrid-les-compositions-officielles)
+- **Espagne: Mbappé fait plier la Corogne et ramène le Real Madrid à 8 points du Barça**: [Link](https://sport.le360.ma/football/botola/espagne-mbappe-fait-plier-la-corogne-et-ramene-le-real-madrid-a-8-points-du-barca_NVOZT5KRORFV5DAMAPMRUPZTOI/)
+
+
+### deportivo de la coruna vs real madrid standings (N/A, Sun, 20 Dec 2026 14:10:00 -0800)
+
+- **Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona**: [Link](https://www.bbc.com/sport/football/live/crx2035y84l2t)
+- **Mbappe double helps Madrid close year with a win**: [Link](https://www.beinsports.com/en-nz/football/laliga/articles-video/mbappe-double-helps-madrid-close-year-with-a-win-2026-12-20)
+- **Violent storm hits Deportivo La Coruña's stadium: what now for the Real Madrid clash?**: [Link](https://www.goal.com/en/news/violent-storm-hits-deportivo-la-coruna-s-stadium-what-now-for-the-real-madrid-clash/blt8a4c5c8ca15fcb87)
+
+
+### la liga (N/A, Sun, 20 Dec 2026 13:50:00 -0800)
+
+- **Preview: Rayo Vallecano vs Malaga - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html)
+- **Licensable picture: SOCCER - LaLiga - Rayo Vallecano vs. Málaga**: [Link](https://www.reutersconnect.com/item/soccer-laliga-rayo-vallecano-vs-malaga/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRVhZM08)
+- **beIN Highlights Vallecano - Malaga | LaLiga | Yalla Shoot**: [Link](https://www.ysscores.com/en/video/411590)
+
+
+### arsenal f.c. vs manchester united f.c. (N/A, Sun, 20 Dec 2026 12:10:00 -0800)
+
+- **Man Utd bottom of the table at Christmas - what does history tell us?**: [Link](https://www.bbc.com/sport/football/articles/c6jrrd7gr1d2o)
+- **Bruno Fernandes is in denial, it could cost Man United everything**: [Link](https://www.footballinsider247.com/manchester-united/bruno-fernandes-is-in-denial-it-could-cost-man-united-everything)
+- **Man United's next five fixtures compared to relegation rivals after Arsenal loss**: [Link](https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-next-five-fixtures-35082353)
+
+
 ### kylian mbappé (N/A, Sun, 20 Dec 2026 12:30:00 -0800)
 
 - **Real Madrid Beat Osasuna as Mbappe Breaks Messi Scoring Records**: [Link](https://www.limapagi.id/en/mbappe-breaks-messi-scoring-records)
