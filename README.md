@@ -1,3 +1,30 @@
+### kick (N/A, Sun, 20 Dec 2026 19:10:00 -0800)
+
+- **‘Vile and Disgusting,’ ‘It’s a Clown Show’ — ESPN Legend Linda Cohn Tears Into WNBA Podcast Over ‘Character Assassination’ of Caitlin Clark**: [Link](https://sports.yahoo.com/wnba/articles/vile-disgusting-clown-show-espn-051209849.html)
+- **Caitlin Clark’s brother goes on wild rant over podcast comments about Fever star: ‘Zero shame’**: [Link](https://nypost.com/2026/12/19/sports/caitlin-clarks-brother-colin-goes-on-wild-rant-over-vile-podcast-comments-about-fever-star/)
+- **‘What Did I Lie or Slander Someone About?’ ‘You Need to Get Real’ — WNBA Podcaster Doubles Down on ‘High Off Her Own Supply’ Jab at Caitlin Clark Amid Backlash**: [Link](https://www.aol.com/articles/did-lie-slander-someone-real-114548000.html)
+
+
+### gta vi (N/A, Sun, 20 Dec 2026 16:20:00 -0800)
+
+- **Iran bans sale of GTA 6 over violence and nudity**: [Link](https://www.bbc.com/news/articles/ckddd77d0769o)
+- **Iran’s ban on GTA VI game over nudity, violence hard to enforce**: [Link](https://www.magzter.com/stories/newspaper/The-Straits-Times/IRANS-BAN-ON-GTA-VI-GAME-OVER-NUDITY-VIOLENCE-HARD-TO-ENFORCE)
+- **Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes**: [Link](https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html)
+
+
+### abdellah boussouf (N/A, Sun, 20 Dec 2026 15:50:00 -0800)
+
+- **Abdellah Boussouf et Saïd Fekkak poursuivis en liberté mais interdits de sortie de territoire**: [Link](https://www.yabiladi.com/articles/details/211128/abdellah-boussouf-said-fekkak-poursuivis.html)
+- **Le secrétaire général du CCME, Abdellah Boussouf, placé sous contrôle judiciaire pour détournement de fonds publics et diffusion d’allégations mensongères**: [Link](https://barlamane.com/fr/le-secretaire-general-du-ccme-abdellah-boussouf-place-sous-controle-judiciaire-pour-detournement-de-fonds-publics-et-diffusion-dallegations-mensongeres/)
+
+
+### classement hassania agadir – cod meknès (N/A, Sun, 20 Dec 2026 11:20:00 -0800)
+
+- **Morocco’s Hassania Agadir beat Botola Pro leaders COD Meknes 2-1**: [Link](https://africa.dailynewsegypt.com/botola-pro-hassania-agadir-meknes/)
+- **CODM fall to Hassania and miss the chance to strengthen their league leadership**: [Link](https://www.elbotola.com/en/article/2026-12-20-18-15-584.html)
+- **Ayoub Benaadi returns to training with Hassania d'… | Yalla Shoot**: [Link](https://www.ysscores.com/en/news/14126678/ayoub-benaadi-returns-to-training-with-hassania-dagadir)
+
+
 ### إسماعيل صيباري (N/A, Sun, 20 Dec 2026 15:20:00 -0800)
 
 - **صمت المغربي إسماعيل صيباري خلال احتفال بايرن ميونخ بأعياد الميلاد (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/20/%D8%A8%D8%A7%D9%8A%D8%B1%D9%86-%D9%85%D9%8A%D9%88%D9%86%D9%8A%D8%AE-%D8%B5%D9%8A%D8%A8%D8%A7%D8%B1%D9%8A-%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3)
