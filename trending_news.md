@@ -1,3 +1,50 @@
+### caisse marocaine des retraites (N/A, Mon, 21 Dec 2026 23:20:00 -0800)
+
+- **La CMR inscrit la hausse des pensions à son programme 2027**: [Link](https://ledesk.ma/2026/12/21/la-cmr-inscrit-la-hausse-des-pensions-a-son-programme-2027/)
+- **Retraites : cinq ans de service suffiront pour bénéficier d’une pension minimale de 1.700 dirhams**: [Link](https://mobile.telquel.ma/instant-t/2026/12/21/retraites-cinq-ans-de-service-suffiront-pour-beneficier-dune-pension-minimale-de-1-700-dirhams_2023939/)
+- **Pensions de retraite : Lekjaa explique les nouveautés concernant les pensions minimales et les veuves**: [Link](https://fr.hespress.com/501385-pensions-de-retraite-lekjaa-explique-les-nouveautes-concernant-les-pensions-minimales-et-les-veuves.html)
+
+
+### المغرب (N/A, Mon, 21 Dec 2026 22:50:00 -0800)
+
+- **المنصوري تفتح النار على "الأحرار".. وتتوقع تراجع سعر اللحوم إلى 85 درهماً**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D9%8A-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%AD%D8%B1%D8%A7%D8%B1-%D8%A8%D8%B3%D8%A8%D8%A8-1859588.html)
+- **رئيسة الحكومة: حماية القدرة الشرائية مسؤولية جماعية وأولوية مشتركة**: [Link](https://ar.le360.ma/politique/SI3TXBJJEZD7HE762Q54GG3ZCM/)
+- **المنصوري تستبعد تسقيف أسعار المحروقات**: [Link](https://assabah.ma/972753.html)
+
+
+### نادي الرجاء الرياضي (N/A, Mon, 21 Dec 2026 22:40:00 -0800)
+
+- **بايرن ميونيخ يستحضر مواجهة الرجاء في نهائي مونديال الأندية 2013**: [Link](https://radiomars.ma/%D8%A8%D8%A7%D9%8A%D8%B1%D9%86-%D9%85%D9%8A%D9%88%D9%86%D9%8A%D8%AE-%D9%8A%D8%B3%D8%AA%D8%AD%D8%B6%D8%B1-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%81%D9%8A-%D9%86/)
+- **بايرن يستحضر ذكريات مواجهة الرجاء**: [Link](https://www.hesport.com/%D8%A8%D8%A7%D9%8A%D8%B1%D9%86-%D9%8A%D8%B3%D8%AA%D8%AD%D8%B6%D8%B1-%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA%D9%87-%D9%85%D8%B9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%88-464453.html)
+- **بايرن ميونخ يستحضر مواجهته أمام الرجاء الرياضي في نهائي مونديال الأندية**: [Link](https://alaoual.com/%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/506024.html)
+
+
+### ez abde (N/A, Mon, 21 Dec 2026 22:20:00 -0800)
+
+- **Nico Williams contra Abde, choque de extremos esta noche en Bilbao**: [Link](https://www.mundodeportivo.com/futbol/athletic-bilbao/20261221/1004265327/nico-williams-abde-choque-extremos-noche-san-mames.html)
+- **Nico Williams y Abde se miden en San Mamés entre rumores del PSG**: [Link](https://betsuites.com/noticias/nico-williams-abde-athletic-betis-san-mames/)
+- **La última oferta de locura por Ez Abde… ¡incluye a Marco Asensio!**: [Link](https://www.fichajes.com/a4048635553602724698-la-ultima-oferta-de-locura-por-ez-abde-incluye-a-marco-asensio)
+
+
+### عبد الصمد الزلزولي (N/A, Mon, 21 Dec 2026 22:10:00 -0800)
+
+- **الزلزولي يحسم قراره.. وهذه محطته المفضلة وسط صراع الكبار**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D9%82%D8%B1%D8%A7%D8%B1%D9%87--%D9%88%D9%87%D8%B0%D9%87-%D9%85%D8%AD%D8%B7%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A9-%D9%88%D8%B3%D8%B7-%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1/blt4ba1d3594a645c3d)
+- **الزلزولي يحدد وجهته المقبلة بعد الرحيل عن ريال بيتيس**: [Link](https://sport.lesiteinfo.com/elbotola/508498.html)
+- **بينهم نجم عربي.. 5 مرشحين لتدعيم هجوم أرسنال في يناير**: [Link](https://www.365scores.com/ar/news/magazine/%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D9%86%D8%AC%D9%85-%D8%B9%D8%B1%D8%A8%D9%8A-5-%D9%85%D8%B1%D8%B4%D8%AD%D9%8A%D9%86-%D9%84%D8%AA%D8%AF%D8%B9%D9%8A%D9%85-%D9%87%D8%AC%D9%88%D9%85-%D8%A3%D8%B1%D8%B3/)
+
+
+### tiempo (N/A, Mon, 21 Dec 2026 22:00:00 -0800)
+
+
+
+
+### x (N/A, Mon, 21 Dec 2026 19:50:00 -0800)
+
+- **Amazon's nuclear deal lights up Vistra and X-Energy stocks**: [Link](https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html)
+- **Amazon and Vistra exploring small modular reactors for Beaver Valley**: [Link](https://www.post-gazette.com/western-pennsylvania/beaver-valley-power-amazon-vistra-xenergy-IVZLVW624NEP3PTBAIMBM4SCQU/)
+- **Amazon, Vistra, X-Energy Plan Pennsylvania Nuclear Project**: [Link](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/amazon-vistra-x-energy-plan-pennsylvania-nuclear-project-HYAhLghFzwcnFc3ZVmnq)
+
+
 ### anne hidalgo (N/A, Mon, 21 Dec 2026 17:20:00 -0800)
 
 - **“Je suis passée à autre chose” : désormais basée à Bruxelles, Anne Hidalgo ne regrette pas d’avoir quitté la mairie de Paris il y a 9 mois**: [Link](https://www.gala.fr/politique/je-suis-passee-a-autre-chose-desormais-basee-a-bruxelles-anne-hidalgo-ne-regrette-pas-d-avoir-quitte-la-mairie-de-paris-il-y-a-9-mois-20261220)
