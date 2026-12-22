@@ -1,3 +1,71 @@
+### عز الدين ميداوي (N/A, Tue, 22 Dec 2026 09:00:00 -0800)
+
+
+
+
+### المديرية العامة للأمن الوطني (N/A, Tue, 22 Dec 2026 09:00:00 -0800)
+
+- **الحصيلة السنوية للمديرية العامة للأمن الوطني برسم سنة 2026**: [Link](https://www.mapexpress.ma/ar/actualite/%D8%A7%D9%84%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%A3%D9%85-3/%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D9%88%D8%AC%D9%87%D8%A7%D8%AA/)
+- **790 ألف قضية و755 ألف موقوف.. الأمن الوطني يكشف حصيلة 2026**: [Link](https://assabah.ma/972810.html)
+- **المغرب يتسلم 42 مبحوثا عنه دوليا.. وتوقيف 87 مطلوبا للعدالة الأجنبية**: [Link](https://kifache.com/470078/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%AA%D8%B3%D9%84%D9%85-42-%D9%85%D8%A8%D8%AD%D9%88%D8%AB%D8%A7-%D8%B9%D9%86%D9%87-%D8%AF%D9%88%D9%84%D9%8A%D8%A7-%D9%88%D8%AA%D9%88%D9%82%D9%8A%D9%81-87/)
+
+
+### المشجع (N/A, Tue, 22 Dec 2026 08:50:00 -0800)
+
+- **القضاء يؤخر محاكمة والدة مشجع رجاوي**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A%D8%A4%D8%AE%D8%B1-%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D8%A9-%D9%85%D8%B4%D8%AC%D8%B9-%D8%B1%D8%AC%D8%A7%D9%88%D9%8A-1859931.html)
+- **تأجيل محاكمة والدة الراحل يوسف بجاج.. "أصبحت متهمة بعدما كنت أطالب بحق ابني"**: [Link](https://inews.ma/news/8880091)
+- **أصيبت بنوبة هستيرية.. تأجيل محاكمة نورة الشعبي إلى نهاية دجنبر الجاري**: [Link](https://alhayatalyaoumia.ma/%D8%A3%D8%B5%D9%8A%D8%A8%D8%AA-%D8%A8%D9%86%D9%88%D8%A8%D8%A9-%D9%87%D8%B3%D8%AA%D9%8A%D8%B1%D9%8A%D8%A9-%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D9%86%D9%88%D8%B1%D8%A9/)
+
+
+### mohammed vi (N/A, Tue, 22 Dec 2026 08:40:00 -0800)
+
+- **Après une mesure similaire de Rabat, Israël nomme pour la première fois un ambassadeur au Maroc**: [Link](https://www.france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc)
+- **Meir Cohen, natif d’Essaouira, choisi comme premier ambassadeur d’Israël au Maroc**: [Link](https://ledesk.ma/encontinu/meir-cohen-natif-dessaouira-choisi-comme-premier-ambassadeur-disrael-au-maroc/)
+- **Le Premier ministre israélien remercie le roi Mohammed VI pour son «message touchant» et s’engage à renforcer les liens avec Rabat**: [Link](https://fr.le360.ma/politique/le-premier-ministre-israelien-remercie-le-roi-mohammed-vi-pour-son-message-touchant-et-sengage-a_2RPKIHWGHFCKTL4DFMMC2ACISQ/)
+
+
+### كوبا (N/A, Tue, 22 Dec 2026 08:00:00 -0800)
+
+- **نيوزويك: 5 خيارات عسكرية أمام إدارة ترمب لضرب كوبا**: [Link](https://www.aljazeera.net/news/2026/12/22/%D9%86%D9%8A%D9%88%D8%B2%D9%88%D9%8A%D9%83-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-5-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85)
+- **عاجل. - من الهجوم الجوي إلى الاجتياح الشامل.. خمسة سيناريوهات للتحرّك الأميركي المحتمل ضد كوبا**: [Link](https://arabic.euronews.com/2026/12/22/us-cuba-tensions-five-possible-scenarios-for-trumps-next-move)
+- **كوبا في مواجهة واشنطن.. ما هو موقف الصين؟**: [Link](https://www.mc-doualiya.com/%D8%A2%D8%B3%D9%8A%D8%A7-%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D9%89%D8%A1/20261222-%D9%83%D9%88%D8%A8%D8%A7-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%85%D8%A7-%D9%87%D9%88-%D9%85%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%B5%D9%8A%D9%86)
+
+
+### هالة زايد (N/A, Tue, 22 Dec 2026 07:30:00 -0800)
+
+- **نقل هالة زايد إلى العناية المركزة.. وحالتها حرجة**: [Link](https://www.alarabiya.net/arab-and-world/egypt/2026/12/22/%D8%AD%D8%A7%D9%84%D8%A9-%D9%87%D8%A7%D9%84%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D8%AD%D8%B1%D8%AC%D8%A9-%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9)
+- **"عدت من الموت".. هالة زايد وزيرة الصحة السابقة تتعرض لوعكة صحية**: [Link](https://www.masrawy.com/news/news_egypt/details/2026/12/22/3097521/-%D8%B9%D8%AF%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D9%87%D8%A7%D9%84%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%AA%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D9%88%D8%B9%D9%83%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9)
+- **ما تطورات الحالة الصحية لهالة زايد وزيرة الصحة السابقة في مصر؟**: [Link](https://www.almashhad.com/article/773112298002792-News/549397989391777-%D9%85%D8%A7-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D9%87%D8%A7%D9%84%D8%A9-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/)
+
+
+### kevin durant (N/A, Tue, 22 Dec 2026 07:30:00 -0800)
+
+- **Kevin Durant ‘shocked’ by Nike terminating lifetime contract over rival U18 league - The Athletic**: [Link](https://www.nytimes.com/athletic/7882049/2026/12/21/kevin-durant-nike-contract-terminated/)
+- **Paolo Banchero also is expected to remove his backing of Futures League and continue his relationship with Nike after signing with Jordan Br**: [Link](https://uk.sports.yahoo.com/news/paolo-banchero-expected-remove-backing-163019313.html)
+- **LeBron James, Paolo Banchero Reportedly Set to End Backing of Youth Circuit After Durant's Nike Exit**: [Link](https://bleacherreport.com/articles/25548274-lebron-james-paolo-banchero-reportedly-set-end-backing-youth-circuit-after-durants-nike-exit)
+
+
+### coupe du monde de football (N/A, Tue, 22 Dec 2026 07:20:00 -0800)
+
+- **Coupe du Monde 2030 : l’Espagne déclare la guerre au Maroc !**: [Link](https://www.footmercato.net/a2282298635778843125-coupe-du-monde-2030-lespagne-declare-la-guerre-au-maroc)
+- **Mondial 2030: «Il n’y a aucune humiliation pour qui que ce soit», le journaliste de Marca Juan Castro rejette le discours de Feijóo et plaide pour le Bernabéu**: [Link](https://sport.le360.ma/coupe-du-monde/mondial-2030-il-ny-a-aucune-humiliation-pour-qui-que-ce-soit-le-journaliste-de-marca-juan-castro_AQGZHBCLRJA2TFRMCTWE57G33Y/)
+- **Mondial 2030 : Madrid exprime ses inquiétudes et s’interroge sur la place du Maroc**: [Link](https://radiomars.ma/fr/?p=9576)
+
+
+### أشرف داري (N/A, Tue, 22 Dec 2026 07:20:00 -0800)
+
+- **مدرب الرجاء يبرر السقوط أمام الأهلي.. وقمصان يوجه رسالة قوية للاعبين**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%8A%D8%A8%D8%B1%D8%B1-%D8%A7%D9%84%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A--%D9%88%D9%82%D9%85%D8%B5%D8%A7%D9%86-%D9%8A%D9%88%D8%AC%D9%87-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86/blt94f512321e0118f5)
+- **بالفيديو.. ملخص وأهداف مباراة الأهلي والرجاء في الكونفيدرالية الأفريقية 2026-2027**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/20/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%81%D9%8A)
+- **ميطا 3 | الأهلي يؤزم الرجاء**: [Link](https://www.hespress.com/%D9%85%D9%8A%D8%B7%D8%A7-3-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%A4%D8%B2%D9%85-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-1859146.html)
+
+
+### أمين عدلي (N/A, Tue, 22 Dec 2026 07:00:00 -0800)
+
+- **أمين عدلي يروي كواليس مؤثرة من أصعب أيام حياته مع منتخب المغرب**: [Link](https://www.aljazeera.net/sport/2026/12/22/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%AF%D9%84%D9%8A-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%85%D8%A4%D8%AB%D8%B1)
+- **أمين عدلي يكشف لأول مرة تفاصيل ما فعلته الجامعة معه بعد وفاة والدته.. «لن أنسى هذا الموقف»**: [Link](https://radiomars.ma/%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%AF%D9%84%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%A7-%D9%81%D8%B9%D9%84%D8%AA%D9%87/)
+- **"لعبت الكرة لأشتري لها منزلا".. عدلي يستعيد ذكرياته مع والدته**: [Link](https://sport.lesiteinfo.com/internationaux/508507.html)
+
+
 ### caisse marocaine des retraites (N/A, Mon, 21 Dec 2026 23:20:00 -0800)
 
 - **La CMR inscrit la hausse des pensions à son programme 2027**: [Link](https://ledesk.ma/2026/12/21/la-cmr-inscrit-la-hausse-des-pensions-a-son-programme-2027/)
