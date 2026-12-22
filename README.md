@@ -1,3 +1,38 @@
+### anne hidalgo (N/A, Mon, 21 Dec 2026 17:20:00 -0800)
+
+- **“Je suis passée à autre chose” : désormais basée à Bruxelles, Anne Hidalgo ne regrette pas d’avoir quitté la mairie de Paris il y a 9 mois**: [Link](https://www.gala.fr/politique/je-suis-passee-a-autre-chose-desormais-basee-a-bruxelles-anne-hidalgo-ne-regrette-pas-d-avoir-quitte-la-mairie-de-paris-il-y-a-9-mois-20261220)
+- **Anne Hidalgo n'habite plus à Paris, elle a posé ses valises dans une autre capitale frontalière qui fait 162 km²**: [Link](https://www.purepeople.com/article/anne-hidalgo-nhabite-plus-a-paris-elle-a-pose-ses-valises-dans-une-autre-capitale-frontaliere-qui-fait-162-km_a557252/1)
+- **"Elle s'éclate" : nouveau pays, nouveau job... que devient Anne Hidalgo 9 mois après avoir quitté la Mairie de Paris**: [Link](https://www.ladepeche.fr/2026/12/21/elle-seclate-nouveau-pays-nouveau-job-neuf-mois-apres-avoir-quitte-la-mairie-de-paris-que-devient-anne-hidalgo-13714034.php)
+
+
+### roi maroc coree du sud (N/A, Mon, 21 Dec 2026 15:20:00 -0800)
+
+- **Maroc-Corée du Sud: la diversification stratégique à l’épreuve de l’exécution industrielle**: [Link](https://www.challenge.ma/maroc-coree-du-sud-la-diversification-strategique-a-lepreuve-de-lexecution-industrielle-328391/)
+- **La Corée du Sud multiplie par vingt ses achats de précurseurs marocains pour batteries en novembre**: [Link](https://barlamane.com/fr/la-coree-du-sud-multiplie-par-vingt-ses-achats-de-precurseurs-marocains-pour-batteries-en-novembre/)
+- **Maroc-Corée du Sud : les promesses et les limites d’un rapprochement**: [Link](https://mobile.telquel.ma/2026/12/17/maroc-coree-du-sud-les-promesses-et-les-limites-dun-rapprochement_2023407)
+
+
+### classement chelsea – aston villa (N/A, Mon, 21 Dec 2026 14:20:00 -0800)
+
+- **Suivez Chelsea - Aston Villa En direct - Premier League - 16e journée**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/chelsea-aston-villa_mtc21883013/live-commentary.shtml)
+- **Chelsea 0-2 Aston Villa, Premier League : Aston Villa s'offre Chelsea !**: [Link](https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/chelsea-aston-villa-live/691449)
+- **Chelsea - Aston Villa : les compositions officielles**: [Link](https://www.footmercato.net/a8666587064231693962-chelsea-aston-villa-les-compositions-officielles)
+
+
+### famalicão – porto (N/A, Mon, 21 Dec 2026 13:50:00 -0800)
+
+- **Direto: siga a conferência de Francesco Farioli**: [Link](https://www.abola.pt/noticias/direto-siga-a-conferencia-de-francesco-farioli-2026122123010057556)
+- **Óscar de melhor ator foi para Aranda: as notas do Famalicão**: [Link](https://sapo.pt/artigo/oscar-de-melhor-ator-foi-para-aranda-as-notas-do-famalicao-6b29be2254412a97a3e782fc)
+- **"No lance em que sofremos o 3-4, podíamos ter feito nós o golo do 4-3..."**: [Link](https://www.noticiasaominuto.com/desporto/3103441/no-lance-em-que-sofremos-o-3-4-podiamos-ter-feito-nos-o-golo-do-4-3)
+
+
+### chelsea vs aston villa (N/A, Mon, 21 Dec 2026 11:30:00 -0800)
+
+- **Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/c68x00pwg0wqt)
+- **Alysson heads Aston Villa in front of Chelsea**: [Link](https://www.nbcsports.com/watch/watch/premier-league/alysson-heads-aston-villa-in-front-of-chelsea)
+- **Aston Villa revive a 66-year-old memory at Chelsea's fortress**: [Link](https://www.yardbarker.com/soccer/articles/aston_villa_revive_a_66_year_old_memory_at_chelseas_fortress/s1_17790_44745325)
+
+
 ### اليوم 24 (N/A, Mon, 21 Dec 2026 11:50:00 -0800)
 
 - **الحزب الشعبي اليميني و"فوكس" المتطرف يتفقان على إدارة البرلمان الإسباني**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86%D9%8A-%D9%88%D9%81%D9%88%D9%83%D8%B3-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81-%D9%8A-1859486.html)
