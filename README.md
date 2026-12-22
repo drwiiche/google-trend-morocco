@@ -1,3 +1,66 @@
+### supercoupe d'italie (N/A, Tue, 22 Dec 2026 13:50:00 -0800)
+
+- **Inter-Lazio en direct aujourd’hui : sur quelle chaîne et en streaming voir le match ?**: [Link](https://www.goal.com/fr/news/inter-lazio-en-direct-aujourd-hui-sur-quelle-chaine-et-en-streaming-voir-le-match/blt92a47969a02a9437)
+- **À quelle heure et sur quelle chaîne voir la finale de la Supercoupe d'Italie entre l'Inter et la Lazio ?**: [Link](https://www.lequipe.fr/Football/Actualites/Super-coupe-d-italie-a-quelle-heure-et-sur-quelle-chaine-voir-la-finale-entre-l-inter-et-la-lazio/1752464)
+- **Lazio : l’hommage de Gattuso à Sarri avant la Supercoupe**: [Link](https://www.footmercato.net/a886476415035764162-lazio-lhommage-de-gattuso-a-sarri-avant-la-supercoupe)
+
+
+### نادي خيتافي (N/A, Tue, 22 Dec 2026 13:00:00 -0800)
+
+- **خيتافي يخطف لاعبا مغربيا بارزا من أندية البطولة الاحترافية**: [Link](https://sport.lesiteinfo.com/internationaux/508533.html)
+- **أجرى ريال مدريد قرعة لتوزيع تذاكر التدريب المفتوح المخصص للأعضاء**: [Link](https://www.realmadrid.com/ar-AE/news/club/latest-news/el-real-madrid-llevo-a-cabo-el-sorteo-de-entradas-para-el-entrenamiento-a-puerta-abierta-para-los-socios-21-12-2026)
+- **قرار جديد من ريال مدريد قبل نهاية العام**: [Link](https://www.365scores.com/ar/news/magazine/%D9%82%D8%B1%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%82%D8%A8%D9%84-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85/)
+
+
+### بدر بانون (N/A, Tue, 22 Dec 2026 12:50:00 -0800)
+
+- **بدر بانون: "غدا أنا خصيمكم أمام الله"**: [Link](https://www.hesport.com/%D8%A8%D8%AF%D8%B1-%D8%A8%D8%A7%D9%86%D9%88%D9%86-%D8%BA%D8%AF%D8%A7-%D8%A3%D9%86%D8%A7-%D8%AE%D8%B5%D9%8A%D9%85%D9%83%D9%85-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%84%D9%87-464548.html)
+- **تعرض للسباب حين وصل إلى مصر.. الرجاء المغربي يدعم بانون ببيان رسمي**: [Link](https://www.aljazeera.net/sport/2026/12/18/%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D9%84%D8%B3%D8%A8%D8%A7%D8%A8-%D8%AD%D9%8A%D9%86-%D9%88%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1)
+- **ماتياس يعتذر من جماهير الرجاء الغاضبة 🟢🙏**: [Link](https://www.elbotola.com/video/details/6b281fc8fd019cd5a7aa272f)
+
+
+### الإنتر ضد لاتسيو (N/A, Tue, 22 Dec 2026 12:00:00 -0800)
+
+- **قبل السوبر.. مدير لاتسيو يسخر من صدارة الدوري: نحن مستأجرون ونأمل ألا يطردونا!**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1--%D9%85%D8%AF%D9%8A%D8%B1-%D9%84%D8%A7%D8%AA%D8%B3%D9%8A%D9%88-%D9%8A%D8%B3%D8%AE%D8%B1-%D9%85%D9%86-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%86%D8%AD%D9%86-%D9%85%D8%B3%D8%AA%D8%A7%D9%94%D8%AC%D8%B1%D9%88%D9%86-%D9%88%D9%86%D8%A7%D9%94%D9%85%D9%84-%D8%A7%D9%94%D9%84%D8%A7-%D9%8A%D8%B7%D8%B1%D8%AF%D9%88%D9%86%D8%A7/blt2a1535731e59e7d8)
+- **السوبر الإيطالي.. إنتر لمعادلة يوفنتوس ولاتسيو لمواصلة التألق**: [Link](https://www.alaraby.co.uk/sport/%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-%D8%A5%D9%86%D8%AA%D8%B1-%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D9%8A%D9%88%D9%81%D9%86%D8%AA%D9%88%D8%B3-%D9%88%D9%84%D8%A7%D8%AA%D8%B3%D9%8A%D9%88-%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D9%84%D9%82)
+- **الكأس السوبر الإيطالية: لاتسيو يصطدم بانتر في صراع على أول ألقاب الموسم**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261221-%D8%A7%D9%84%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D8%A7%D8%AA%D8%B3%D9%8A%D9%88-%D9%8A%D8%B5%D8%B7%D8%AF%D9%85-%D8%A8%D8%A7%D9%86%D8%AA%D8%B1-%D9%81%D9%8A-%D8%B5%D8%B1%D8%A7%D8%B9-%D8%B9%D9%84%D9%89-%D8%A3%D9%88%D9%84-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85)
+
+
+### inter vs lazio (N/A, Tue, 22 Dec 2026 11:50:00 -0800)
+
+- **Licensable picture: Supercoppa Italiana - Final - Inter Milan v Lazio**: [Link](https://www.reutersconnect.com/item/supercoppa-italiana-final-inter-milan-v-lazio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ00xTEtGUkg)
+- **Licensable picture: German singer and Berlin icon Frank Zander hosts his 32nd annual Christmas dinner for homeless and disadvantaged people, in Berlin**: [Link](https://www.reutersconnect.com/item/german-singer-and-berlin-icon-frank-zander-hosts-his-32nd-annual-christmas-dinner-for-homeless-and-disadvantaged-people-in-berlin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjNEUEFMTjZMUw)
+- **Aftermath of a Russian drone attack in Kyiv**: [Link](https://www.reutersconnect.com/item/aftermath-of-a-russian-drone-attack-in-kyiv/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjREUEFLOElSUg)
+
+
+### inter milan (N/A, Tue, 22 Dec 2026 11:50:00 -0800)
+
+- **Inter Milan vs Lazio: When and where to watch the Italian Super Cup final in Morocco**: [Link](https://en.hespress.com/151607-inter-milan-vs-lazio-when-and-where-to-watch-the-italian-super-cup-final-in-morocco.html)
+- **Inter vs Lazio Prediction & Lineups (22 Dec 2026)**: [Link](https://footballpredictions.com/footballpredictions/italy-super-cup-predictions/inter-vs-lazio-prediction-22-12-2026/)
+- **Licensable picture: Italia: Italian Super Cup Football F.C. Internazionale Milano vs SS Lazio 2026**: [Link](https://www.reutersconnect.com/item/italia-italian-super-cup-football-fc-internazionale-milano-vs-ss-lazio-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDSDg5VU8)
+
+
+### inter – lazio (N/A, Tue, 22 Dec 2026 11:30:00 -0800)
+
+- **Più soldi a chi vince, è cambiato tutto: Inter e Lazio, quanto paga portarsi a casa la Supercoppa**: [Link](https://www.gazzetta.it/Calcio/Serie-A/22-12-2026/supercoppa-italiana-quanto-vale-vincerla-il-montepremi-e-le-cifre-in-palio.shtml)
+- **Inter-Lazio, formazioni ufficiali: Chivu sceglie Lautaro e Thuram**: [Link](https://www.365scores.com/it/news/serie-a/inter-lazio-formazioni-ufficiali-chivu-sceglie-lautaro-e-thuram/)
+- **Inter, Marotta: "Scambio Luis Henrique-Ghilardi? Baccin si muove per cogliere le opportunità"**: [Link](https://www.sportmediaset.mediaset.it/mercato/inter-marotta-scambio-luis-henrique-ghilardi-baccin-si-muove-per-cogliere-le-opportunita_120447749-202602k.shtml)
+
+
+### نصير مزراوي (N/A, Tue, 22 Dec 2026 10:00:00 -0800)
+
+- **بعد مباراة أرسنال.. هذا ما قرره مدرب مانشستر يونايتد بشأن مستقبل نصير مزراوي في الميركاتو!**: [Link](https://radiomars.ma/%D9%85%D8%B2%D8%B1%D8%A7%D9%88%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D8%B5%D9%81%D9%82%D8%A9-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84%D9%8A%D8%A9-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9/)
+- **بوتشيتينو يحول مزراوي مرة أخرى إلى قلب دفاع ثالث**: [Link](https://www.almountakhab.com/node/16234361)
+- **مانشستر يونايتد يدخل سباق آرتشي براون: 3 أهداف و5 تمريرات حاسمة في 21 مباراة**: [Link](https://newturkpost.com/news/216253-manshstr-yonaytd-ydkhl-sbak-artshy-braon-3-ahdaf-o5-tmryrat-hasm-fy-21-mbara-wnhlra)
+
+
+### القوات المسلحة الملكية المغربية (N/A, Tue, 22 Dec 2026 10:00:00 -0800)
+
+- **بريظ يستقبل قائد القوات البرية الهندية**: [Link](https://www.hespress.com/%D8%A8%D8%B1%D9%8A%D8%B8-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A-1860001.html)
+- **المفتش العام للقوات المسلحة الملكية يستقبل رئيس أركان القوات البرية في الجيش الهندي**: [Link](https://ar.le360.ma/societe/MMS3VJT2GREDHBU4URW7JCLCVQ/)
+- **الرباط.. المغرب والهند يبحثان تعزيز التعاون العسكري**: [Link](https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A/4167736)
+
+
 ### عز الدين ميداوي (N/A, Tue, 22 Dec 2026 09:00:00 -0800)
 
 
