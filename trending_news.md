@@ -1,3 +1,66 @@
+### الأهلي ضد النصر (N/A, Wed, 23 Dec 2026 07:40:00 -0800)
+
+- **مباشر مباراة النصر ضد الأهلي في نهائي كأس السوبر السعودي 2026.. لحظة بلحظة**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/23/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A)
+- **نصف قرن من الإخفاق.. عبء تاريخي ثقيل للنصر أمام الأهلي**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%86%D8%B5%D9%81-%D9%82%D8%B1%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%95%D8%AE%D9%81%D8%A7%D9%82--%D8%B9%D8%A8%D8%A1-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D8%AB%D9%82%D9%8A%D9%84-%D9%84%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A/blt832fdc6fac52bbc5)
+- **بوسيتش: الفريق الأفضل في التعامل مع التفاصيل سيحصد السوبر**: [Link](https://sa.hihi2.com/2026/12/22/p251347.html)
+
+
+### al-ahli saudi – al-nassr fc (N/A, Wed, 23 Dec 2026 07:30:00 -0800)
+
+- **Live Blog: Al-Ahli vs. Al-Nassr | Saudi Super Cup**: [Link](https://www.beinsports.com/en-us/soccer/articles/live-blog-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23)
+- **Postecoglou: Cristiano Ronaldo is ready, he's not like us ordinary people**: [Link](https://m.dongqiudi.com/en/article/100101688)
+- **Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup**: [Link](https://www.reutersconnect.com/item/al-kholood-v-al-nassr-saudi-super-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVE01)
+
+
+### khvicha kvaratskhelia (N/A, Wed, 23 Dec 2026 06:00:00 -0800)
+
+- **Paris Saint-Germain compete with Barcelona for Kvaratskhelia's brother**: [Link](https://www.elbotola.com/en/article/2026-12-22-15-46-421.html)
+- **Bayern Munich and Chelsea keep close watch on Kvaratskhelia's brother**: [Link](https://www.goal.com/en/news/bayern-munich-and-chelsea-keep-close-watch-on-kvaratskhelia-s-brother/bltcf4196ecbcc10bb3)
+- **PSG to compete with Barça to sign Dinamo Tbilissi’s Tornike Kvaratskhelia**: [Link](https://www.getfootballnewsfrance.com/2026/psg-to-compete-with-barca-to-sign-dinamo-tbilissis-tornike-kvaratskhelia/)
+
+
+### نزع السلاح (N/A, Wed, 23 Dec 2026 05:40:00 -0800)
+
+- **"مجلس السلام" يشترط نزع سلاح حماس بالكامل والحركة تتهمه بتبني موقف إسرائيل**: [Link](https://www.aljazeera.net/news/2026/12/23/%D8%B9%D9%82%D8%A8-%D9%84%D9%82%D8%A7%D8%A1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85)
+- **ليبرمان: نستعد لاحتلال مدينة غزة والمخيمات… سنستولي حتى على مسدسات الأطفال “اللعبة”**: [Link](https://www.alquds.co.uk/%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%86%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AE/)
+- **قبل لقاء ترامب.. آيزنكوت يضع خطاً أحمر بشأن غزة: لا وقف للضربات حتى لو طلب "مجلس السلام"**: [Link](https://arabic.euronews.com/2026/12/22/eisenkot-rejects-halting-gaza-strikes-outlines-iran-priorities-ahead-trump-meeting)
+
+
+### 2030 (N/A, Wed, 23 Dec 2026 05:20:00 -0800)
+
+- **US could face shortfall of grid equipment by 2030: Johns Hopkins report**: [Link](https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/)
+- **Cash amassed for data centers makes it harder to build anything else**: [Link](https://www.bizjournals.com/bizjournals/news/2026/12/22/data-center-affects-housing-other-construction.html)
+- **Data Centers Drive Up Higher Education Construction Costs**: [Link](https://www.bisnow.com/news/los-angeles/student-housing/data-centers-sucking-up-construction-materials-labor-higher-education)
+
+
+### وزارة التربية والتعليم (N/A, Wed, 23 Dec 2026 05:20:00 -0800)
+
+- **هل يتحمل المعلمون تكاليف الدورة التدريبية بالأكاديمية العسكرية؟ التعليم تجيب**: [Link](https://www.youlyou.com/126733)
+- **التعليم تكشف عن شروط تثبيت المعلمين وموعد تدريبات المعلمين في قوائم الانتظار**: [Link](https://www.mltzm.com/28419)
+- **عاجل | وزارة التربية والتعليم تطلق مبادرة جديدة لتعزيز التواصل المباشر مع المعلمين**: [Link](https://www.mwatan.news/1048445)
+
+
+### مصرف (N/A, Wed, 23 Dec 2026 04:20:00 -0800)
+
+- **المصارف والطاقة تتصدران أهداف القراصنة في دول الخليج**: [Link](https://www.alaraby.co.uk/economy/%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D9%81-%D9%88%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1%D8%A7%D9%86-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B5%D9%86%D8%A9-%D9%81%D9%8A-%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC)
+- **اقتصاد: مخاوف على بنوك اليمن ومحافظه الإلكترونية من هجوم سيبراني**: [Link](https://yemenfuture.net/news/43235)
+- **القرصنة تهدد التحويلات والاستيراد في الأردن**: [Link](https://www.alaraby.co.uk/economy/%D8%A7%D9%84%D9%82%D8%B1%D8%B5%D9%86%D8%A9-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86)
+
+
+### maroc (N/A, Wed, 23 Dec 2026 04:20:00 -0800)
+
+- **Au Bénin, Maroc Telecom rachète Celtiis pour dépasser le sud-africain MTN**: [Link](https://ledesk.ma/2026/12/23/au-benin-maroc-telecom-rachete-celtiis-pour-depasser-le-sud-africain-mtn/)
+- **Maroc Telecom : accord pour l’acquisition de SBIN au Bénin**: [Link](https://mobile.telquel.ma/instant-t/2026/12/23/maroc-telecom-accord-pour-lacquisition-de-sbin-au-benin_2024211/)
+- **Maroc Telecom prépare la création du premier opérateur télécom du Bénin**: [Link](https://medias24.com/2026/12/23/maroc-telecom-prepare-la-creation-du-premier-operateur-telecom-du-benin-1806603/)
+
+
+### محمد صلاح (N/A, Wed, 23 Dec 2026 03:50:00 -0800)
+
+- **“الفيفا” يبعثر أوراق الهداف التاريخي لمصر.. صراع العرش يدخل منعطفا جديدا بين صلاح وحسام حسن**: [Link](https://www.raialyoum.com/%D8%A7%D9%84%D9%81%D9%8A%D9%81%D8%A7-%D9%8A%D8%A8%D8%B9%D8%AB%D8%B1-%D8%A3%D9%88%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%84/)
+- **عدد أهداف محمد صلاح مع منتخب مصر.. وثيقة جديدة تكشف مفاجأة**: [Link](https://www.almashhad.com/article/218257510540304-sports/877442329866719-%D8%B9%D8%AF%D8%AF-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%85%D8%B9-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D8%B5%D8%B1-%D9%88%D8%AB%D9%8A%D9%82%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%A9/)
+- **محمد صلاح أم حسام حسن؟ تحديث جديد من فيفا يشعل صراع الهداف التاريخى**: [Link](https://www.youm7.com/story/2026/12/23/%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D8%A3%D9%85-%D8%AD%D8%B3%D8%A7%D9%85-%D8%AD%D8%B3%D9%86-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D9%81%D9%8A%D9%81%D8%A7-%D9%8A%D8%B4%D8%B9%D9%84/7666029)
+
+
 ### prix (N/A, Tue, 22 Dec 2026 23:30:00 -0800)
 
 - **Prix du carburant à Paris le 23 décembre 2026 : les stations les moins chères**: [Link](https://fr.headtopics.com/news/prix-du-carburant-a-paris-le-23-decembre-2026-les-90976905)
