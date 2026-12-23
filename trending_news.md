@@ -1,3 +1,24 @@
+### عام دراسي (N/A, Tue, 22 Dec 2026 15:20:00 -0800)
+
+- **امتحانات الإعدادية 2027.. مواعيد الاختبارات والإجازة وعودة الدراسة**: [Link](https://darelhilal.com/News/3369254.aspx)
+- **«تعليم القليوبية» تستعرض محاور تأمين امتحانات الفصل الدراسي الأول**: [Link](https://www.almasryalyoum.com/news/details/4445580)
+- **9 يناير بدء امتحانات الفصل الدراسي الأول في الشرقية**: [Link](https://akhbarelyom.com/news/newdetails/4927118/1/9-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D9%84)
+
+
+### reda belahyane (N/A, Tue, 22 Dec 2026 13:20:00 -0800)
+
+- **605 minutes of struggle, then the breakthrough: the Moroccan who has become one of the secrets behind Lazio's top spot**: [Link](https://www.goal.com/en-za/news/605-minutes-of-struggle-then-the-breakthrough-the-moroccan-who-has-become-one-of-the-secrets-behind-lazio-s-top-spot/blt6211a8f0331d2f92)
+- **Serie A: Belahyane’s market value soars**: [Link](https://mountakhab.net/en/serie-a-belahyanes-market-value-soars/)
+- **Lazio’s Reda Belahyane drawing N’Golo Kante comparisons — but statistics point to Lobotka**: [Link](https://africasoccer.com/lazios-reda-belahyane-drawing-ngolo-kante-comparisons-but-statistics-point-to-lobotka/)
+
+
+### lazio (N/A, Tue, 22 Dec 2026 13:00:00 -0800)
+
+- **La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu**: [Link](https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/inter-lazio-supercoppa-italiana-live-risultato-diretta.shtml)
+- **Gattuso a SM : "Massimo rispetto per Provedel, ho creduto in Mandas"**: [Link](https://www.fcinternews.it/l-avversario/gattuso-i-sm-i-massimo-provedel-creduto-mandas-1026159)
+- **Emozione Gattuso: "Supercoppa dedicata a quella poveraccia di mia moglie e…"**: [Link](https://mediasetinfinity.mediaset.it/video/supercoppaitaliana/emozione-gattuso-supercoppa-dedicata-a-quella-poveraccia-di-mia-moglie-e_F313477302001C20)
+
+
 ### supercoupe d'italie (N/A, Tue, 22 Dec 2026 13:50:00 -0800)
 
 - **Inter-Lazio en direct aujourd’hui : sur quelle chaîne et en streaming voir le match ?**: [Link](https://www.goal.com/fr/news/inter-lazio-en-direct-aujourd-hui-sur-quelle-chaine-et-en-streaming-voir-le-match/blt92a47969a02a9437)
