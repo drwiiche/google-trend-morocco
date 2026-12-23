@@ -1,3 +1,59 @@
+### prix (N/A, Tue, 22 Dec 2026 23:30:00 -0800)
+
+- **Prix du carburant à Paris le 23 décembre 2026 : les stations les moins chères**: [Link](https://fr.headtopics.com/news/prix-du-carburant-a-paris-le-23-decembre-2026-les-90976905)
+- **Carburants dans le Val-d'Oise : où faire le plein d'essence ou de gazole au meilleur prix ce mercredi 23 décembre**: [Link](https://www.leparisien.fr/economie/consommation/carburants-dans-le-val-doise-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mercredi-23-decembre-23-12-2026-2NLP3KBEWND7TEFD2ABDTNQJ7A.php)
+- **Carburants en Essonne : où faire le plein d'essence ou de gazole au meilleur prix ce mardi 22 décembre**: [Link](https://www.leparisien.fr/economie/consommation/carburants-en-essonne-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-22-decembre-22-12-2026-TQN2V3KFLVCCBAIMV7LQRSB7NE.php)
+
+
+### محكمة (N/A, Tue, 22 Dec 2026 23:00:00 -0800)
+
+- **بعد 6 سنوات من رحيله.. القضاء الأرجنتيني يصدر أحكامه بحق المتسببين في وفاة مارادونا**: [Link](https://www.aljazeera.net/sport/2026/12/22/%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86)
+- **الآن سيرقد في سلام.. ابنة مارادونا تعلق على أحكام القضاء الأرجنتيني**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D9%93%D9%86-%D8%B3%D9%8A%D8%B1%D9%82%D8%AF-%D9%81%D9%8A-%D8%B3%D9%84%D8%A7%D9%85--%D8%A7%D8%A8%D9%86%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D8%AA%D8%B9%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%94%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D9%94%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86%D9%8A/blt0304041207e8348d)
+- **قضية وفاة مارادونا.. السجن حتى 10 سنوات لثلاثة من أفراد الطاقم الطبي**: [Link](https://www.hespress.com/%D9%82%D8%B6%D9%8A%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%AD%D8%AA%D9%89-10-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%84%D8%AB-1860039.html)
+
+
+### ضريبة (N/A, Tue, 22 Dec 2026 22:40:00 -0800)
+
+- **"إقفال السنة المالية" يكشف كلفة الإصلاح الضريبي على الشركات الصغيرة**: [Link](https://www.hespress.com/%D8%A5%D9%82%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7-1860087.html)
+- **ترقب ارتفاع أسعار الهواتف الذكية بالمغرب في 2027 بعد مضاعفة رسوم الاستيراد أربع مرات – اليوم 24**: [Link](https://alyaoum24.com/2066080.html)
+- **الحكومة ترفع الضريبة على الشركات الكبرى إلى 40 في المائة.. الإجراء يهم الأرباح التي تتجاوز 100 مليون درهم**: [Link](https://alaoual.com/%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/506043.html)
+
+
+### عيد الأضحى (N/A, Tue, 22 Dec 2026 20:00:00 -0800)
+
+- **الرميد يرجح تكرار قرار إلغاء أضحية العيد**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B1%D9%85%D9%8A%D8%AF-%D9%8A%D8%B1%D8%AC%D8%AD-%D8%AA%D9%83%D8%B1%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%A3%D8%B6%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9-1859910.html)
+- **المغرب يخطط لاستيراد 50 ألف بقرة سنويا على مدار 5 سنوات**: [Link](https://www.aljazeera.net/ebusiness/2026/12/22/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-50-%D8%A3%D9%84%D9%81-%D8%A8%D9%82%D8%B1%D8%A9-%D8%B3%D9%86%D9%88%D9%8A%D8%A7)
+- **من يستفيد من الضرائب وكيف قفزت مداخيل الشركات 32%؟.. الأزمي يشكك في أرقام حكومة المنصوري**: [Link](https://ar.telquel.ma/%D8%A7%D9%84%D8%B1%D9%85%D9%8A%D8%AF-%D9%8A%D8%B5%D9%81-%D9%85%D8%B2%D8%A7%D9%8A%D8%AF%D8%A9-%D8%A7%D8%A8%D9%86-%D9%83%D9%8A%D8%B1%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D8%A7%D8%AD%D8%A8-%D8%A7/)
+
+
+### clint eastwood (N/A, Tue, 22 Dec 2026 18:30:00 -0800)
+
+- **Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96**: [Link](https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/)
+- **Reactions to the death of Hollywood great Clint Eastwood**: [Link](https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/reactions-death-hollywood-great-clint-075437458.html)
+- **20 Memorable Clint Eastwood Movies to Stream**: [Link](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html)
+
+
+### inter milan – lazio (N/A, Tue, 22 Dec 2026 16:50:00 -0800)
+
+- **Supercoppa Italiana 2026/27 Liveblog: Inter vs. Lazio**: [Link](https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio/)
+- **Gattuso wins Super Cup with Lazio, second trophy of his career**: [Link](https://www.mojkraj.hr/en/sports/gattuso-wins-super-cup-with-lazio-second-trophy-of-his-career)
+- **Licensable picture: 2026 Italian Super Cup Football Inter Milan v Lazio Dec 22nd**: [Link](https://www.reutersconnect.com/item/2026-italian-super-cup-football-inter-milan-v-lazio-dec-22nd/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUlNR09TUDAwMElGTjFXUw)
+
+
+### identité numérique (N/A, Tue, 22 Dec 2026 14:20:00 -0800)
+
+- **Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance**: [Link](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)
+- **Caméras-piétons pour tous les policiers, antidrones dans le ciel: comment la DGSN se prépare au Mondial 2030**: [Link](https://fr.le360.ma/societe/cameras-pietons-pour-tous-les-policiers-antidrones-dans-le-ciel-comment-la-dgsn-se-prepare-au_6P22O2R5QBE35MTXOUNWXRLQAA/)
+- **DGSN/Bilan 2026 : 755.000 personnes déférées devant la justice et 217.000 recherchés interpellés**: [Link](https://fr.hespress.com/501520-dgsn-bilan-2026-755-000-personnes-deferees-devant-la-justice-et-217-000-recherches-interpelles.html)
+
+
+### brahim díaz (N/A, Tue, 22 Dec 2026 13:40:00 -0800)
+
+- **Brahim Diaz faces winter dilemma at Real Madrid as youngsters duo move ahead**: [Link](https://www.sportsmole.co.uk/football/real-madrid/transfer-talk/news/mourinho-comment-puts-brahim-diaz-future-at-real-madrid-in-doubt_611657.html)
+- **Three Moroccan Footballers Make Forbes Middle East’s 30 Under 30 List**: [Link](https://www.moroccoworldnews.com/2026/12/352394/three-moroccan-footballers-make-forbes-middle-easts-30-under-30-list/)
+- **Nine Moroccans Make Forbes Middle East’s 2026 30 Under 30 List**: [Link](https://www.moroccoworldnews.com/2026/12/352285/nine-moroccans-make-forbes-middle-easts-2026-30-under-30-list/)
+
+
 ### عام دراسي (N/A, Tue, 22 Dec 2026 15:20:00 -0800)
 
 - **امتحانات الإعدادية 2027.. مواعيد الاختبارات والإجازة وعودة الدراسة**: [Link](https://darelhilal.com/News/3369254.aspx)
