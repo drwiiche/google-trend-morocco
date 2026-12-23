@@ -1,3 +1,72 @@
+### retraite (N/A, Wed, 23 Dec 2026 12:30:00 -0800)
+
+- **Retraites: Lekjaa promet de ne pas reporter la réforme, quoi qu’il en coûte**: [Link](https://fr.le360.ma/politique/retraites-lekjaa-promet-de-ne-pas-reporter-la-reforme-quoi-quil-en-coute_DQIHT4DNDVAZTJZZGH44ZL4CBM/)
+- **La CMR inscrit la hausse des pensions à son programme 2027**: [Link](https://ledesk.ma/2026/12/21/la-cmr-inscrit-la-hausse-des-pensions-a-son-programme-2027/)
+- **Loi de finances 2027 : ce qui va définitivement changer pour l’IR et l’IS**: [Link](https://mobile.telquel.ma/instant-t/2026/12/23/loi-de-finances-2027-ce-qui-va-definitivement-changer-pour-lir-et-lis_2024169/)
+
+
+### botola pro (N/A, Wed, 23 Dec 2026 12:30:00 -0800)
+
+- **Moghreb Tetouan sanction lifted: no fan ban for AS FAR clash**: [Link](https://www.goal.com/en/news/moghreb-tetouan-sanction-lifted-no-fan-ban-for-as-far-clash/blt500ec498d281ab78)
+- **Officially: Moghreb Atlético Tétouan hosts AS FAR… | Yalla Shoot**: [Link](https://www.ysscores.com/en/news/14131881/officially-moghreb-atl%C3%A9tico-t%C3%A9touan-hosts-as-far-rabat-with-its-fans-present)
+
+
+### الجيش الملكي ضد أمل تزنيت (N/A, Wed, 23 Dec 2026 12:20:00 -0800)
+
+- **ما القنوات الناقلة لمباراة الجيش الملكي وأمل تزنيت في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%88%D8%A7%D9%94%D9%85%D9%84-%D8%AA%D8%B2%D9%86%D9%8A%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/bltb6e7222055f467d2)
+- **الجيش الملكي ضد إتحاد أمل تيزنيت: نتائج مباشرة، تشكيلات ومواجهات سابقة**: [Link](https://www.365scores.com/ar/football/match/botola-pro-557/amal-tiznit-as-far-rabat-5455-30489-557)
+- **الجيش الملكي يطرح تذاكر مواجهة أمل تيزنيت ويكشف عن أسعارها**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%8A%D8%B7%D8%B1%D8%AD-%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A3%D9%85%D9%84-%D8%AA%D9%8A%D8%B2/)
+
+
+### anass houir alami (N/A, Wed, 23 Dec 2026 12:20:00 -0800)
+
+- **Affaire Badis : Anas Alami et Ali Ghannam acquittés d’un chef d’accusation en appel**: [Link](https://medias24.com/2026/12/23/affaire-badis-anas-alami-et-ali-ghannam-acquittes-dun-chef-daccusation-en-appel-1806538/)
+- **Affaire Madinat Badis : Anass Houir Alami et Mohamed Ali Ghannam acquittés**: [Link](https://ledesk.ma/2026/12/23/affaire-madinat-badis-anass-houir-alami-et-mohamed-ali-ghannam-acquittes/)
+- **Acquittement d’Anass Houir Alami et Mohamed Ali Ghannam dans l’affaire Madinat Badis à Al Hoceima**: [Link](https://www.maroc-hebdo.com/article/acquittement-danass-houir-alami-et-mohamed-ali-ghannam-dans-laffaire-madinat-badis-a-al-hoceima)
+
+
+### خبر (N/A, Wed, 23 Dec 2026 11:50:00 -0800)
+
+- **رغم حكم بإعدامها.. الشيخة حسينة تحدد موعد عودتها إلى بنغلاديش**: [Link](https://www.aljazeera.net/news/2026/12/23/%D8%B1%D8%BA%D9%85-%D8%AD%D9%83%D9%85-%D8%A8%D8%A5%D8%B9%D8%AF%D8%A7%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85)
+- **الشيخة حسينة تتحدى "الإعدام" وتحدد موعد العودة**: [Link](https://www.skynewsarabia.com/world/1913233-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D8%AA%D8%AA%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%88%D8%AA%D8%AD%D8%AF%D8%AF-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9)
+- **بنغلادش: الشيخة حسينة حاولت عبور الحدود من الجانب الهندي**: [Link](https://www.alaraby.co.uk/politics/%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D8%B4-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D8%AD%D8%A7%D9%88%D9%84%D8%AA-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AC%D8%A7%D9%86%D8%A8-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A)
+
+
+### loterie de noël (N/A, Wed, 23 Dec 2026 11:40:00 -0800)
+
+- **Foot : le père de Lamine Yamal décroche le gros lot à la loterie de Noël espagnole**: [Link](https://www.lefigaro.fr/sports/football/foot-le-pere-de-lamine-yamal-decroche-le-gros-lot-a-la-loterie-de-noel-espagnole-20261223)
+- **Le père de Lamine Yamal a gagné à la loterie de Noël en Espagne (vidéo)**: [Link](https://h24info.ma/sport/football/pere-lamine-yamal-loterie-de-noel-espagne/)
+- **L'homme le plus chanceux du pays? Le père de Lamine Yamal assure avoir gagné une très grosse somme à la loterie de Noël en Espagne**: [Link](https://rmcsport.bfmtv.com/football/l-homme-le-plus-chanceux-du-pays-le-pere-de-lamine-yamal-assure-avoir-gagne-une-tres-grosse-somme-a-la-loterie-de-noel-en-espagne_AV-202612220561.html)
+
+
+### خوليان ألفاريز (N/A, Wed, 23 Dec 2026 10:50:00 -0800)
+
+- **برشلونة ينتصر على أتلتيكو مدريد في معركة جوليان ألفاريز**: [Link](https://www.aljazeera.net/sport/2026/12/22/%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%AE%D9%88%D9%84%D9%8A%D8%A7%D9%86-%D8%A3%D9%84%D9%81%D8%A7%D8%B1%D9%8A%D8%B2-%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF)
+- **بعد شكوى أتلتيكو.. الاستئناف يحسم قضية ألفاريز لصالح برشلونة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%B9%D8%AF-%D8%B4%D9%83%D9%88%D9%89-%D8%A7%D9%94%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88--%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%94%D9%86%D8%A7%D9%81-%D9%8A%D8%AD%D8%B3%D9%85-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%94%D9%84%D9%81%D8%A7%D8%B1%D9%8A%D8%B2-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9/blt14c10e7b8c6cec7c)
+- **بقانون التقادم.. برشلونة ينجو من عقوبة الـ602 يورو**: [Link](https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%AF%D9%85-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D9%86%D8%AC%D9%88-%D9%85%D9%86-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%80602-%D9%8A%D9%88%D8%B1%D9%88)
+
+
+### botola (N/A, Wed, 23 Dec 2026 10:30:00 -0800)
+
+- **MAS Aims to Strengthen Botola Position Against Moghreb Tétouan**: [Link](https://www.moroccoworldnews.com/2026/12/352597/mas-aims-to-strengthen-botola-position-against-moghreb-tetouan/)
+- **Maghreb Fès vs Moghreb Tetouan: Home advantage tested in Moroccan league meeting**: [Link](https://ghanasoccernet.com/maghreb-fes-vs-moghreb-tetouan-home-advantage-tested-in-moroccan-league-meeting)
+- **MAS Fès announce squad list for clash against Mogh… | Yalla Shoot**: [Link](https://www.ysscores.com/en/news/14131716/mas-f%C3%A8s-announce-squad-list-for-clash-against-moghreb-atl%C3%A9tico-t%C3%A9touan)
+
+
+### المغرب الفاسي ضد المغرب التطواني (N/A, Wed, 23 Dec 2026 10:10:00 -0800)
+
+- **فوز ثمين للمغرب الفاسي على التطواني**: [Link](https://www.hespress.com/%D9%81%D9%88%D8%B2-%D8%AB%D9%85%D9%8A%D9%86-%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%A7%D9%86%D9%8A-1860658.html)
+- **المغرب الفاسي يحسم مواجهة المغرب التطواني**: [Link](https://assabah.ma/973156.html)
+- **تذاكر النادي المكناسي والمغرب الفاسي**: [Link](https://www.hesport.com/%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D9%83%D9%86%D8%A7%D8%B3%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-464570.html)
+
+
+### galatasaray – muş 1984 muşspor (N/A, Wed, 23 Dec 2026 10:10:00 -0800)
+
+- **Galatasaray ve Muşspor’dan Filistin’e destek pankartı**: [Link](https://www.konyasehirhaber.com/sehirspor/galatasaray-ve-musspordan-filistine-destek-pankarti-8104)
+- **Fatih Çardak: Bu maçtan alacağımız çok fazla deneyimler var! | İZLE**: [Link](https://www.aspor.com.tr/turkiye-kupasi/kupatv/turkiye-kupasi/fatih-cardak-bu-mactan-alacagimiz-cok-fazla-deneyimler-var-izle)
+- **Muşspor maçında Okan Buruk, Alanyaspor 11'ine göre 10 değişiklik yaptı**: [Link](https://www.sondakika.com/spor/haber-musspor-macinda-okan-buruk-alanyaspor-11-ine-gore-20555435/)
+
+
 ### الأهلي ضد النصر (N/A, Wed, 23 Dec 2026 07:40:00 -0800)
 
 - **مباشر مباراة النصر ضد الأهلي في نهائي كأس السوبر السعودي 2026.. لحظة بلحظة**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/23/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A)
