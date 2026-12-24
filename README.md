@@ -1,3 +1,73 @@
+### 2027 (N/A, Thu, 24 Dec 2026 11:30:00 -0800)
+
+- **12 anonymous executives predict the events that will shake up sports and media in 2027**: [Link](https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html)
+- **15 bold sports business predictions for 2027: A long MLB lockout, an NFL media shakeup and where Aaron Rodgers will land**: [Link](https://sports.yahoo.com/general/article/15-bold-sports-business-predictions-for-2027-a-long-mlb-lockout-an-nfl-media-shakeup-and-where-aaron-rodgers-will-land-154125385.html)
+- **Four fearless sports predictions for 2027**: [Link](https://www.naplespress.com/sports/four-fearless-sports-predictions-for-2027-in-collier-county/article_7da265b5-f147-4197-952f-5bf15f96a2ac.html)
+
+
+### نبيل باها (N/A, Thu, 24 Dec 2026 11:20:00 -0800)
+
+- **الجامعة تعيد باها لتدريب الفتيان**: [Link](https://assabah.ma/973061.html)
+- **تغييرات مرتقبة في قيادة المنتخبات السنية.. باتيلي باق وباها يعود**: [Link](https://radiomars.ma/%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9-%D9%81%D9%8A-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3/)
+- **تعديلات مرتقبة في منتخبات الفئات الصغرى المغربية**: [Link](https://www.almountakhab.com/node/13234406)
+
+
+### سيراميكا كليوباترا ضد الأهلي (N/A, Thu, 24 Dec 2026 10:40:00 -0800)
+
+- **ما القنوات الناقلة لمباراة سيراميكا كليوباترا والأهلي في الدوري المصري 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7-%D9%88%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/bltba95afc99d2d01ff)
+- **هدف جراديشار الاول في مرمي الاهلي بالدوري المصري**: [Link](https://www.btolat.com/video/97373)
+- **علي ماهر يتابع مباراة الأهلي وسيراميكا في مدرجات ملعب السلام**: [Link](https://www.masrawy.com/news/masrawytv/details/2026/12/24/3098942/%D8%B9%D9%84%D9%8A-%D9%85%D8%A7%D9%87%D8%B1-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A7-%D9%87%D9%84%D9%8A-%D9%88%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D9%81%D9%8A-%D9%85%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D9%85%D9%84%D8%B9%D8%A8-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85)
+
+
+### ترتيب الدوري المغربي (N/A, Thu, 24 Dec 2026 10:30:00 -0800)
+
+- **جدول مباريات اليوم الثلاثاء 22 ديسمبر 2026 .. القنوات الناقلة والمعلقين | كووورة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-22-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt4b7d5d75310d286f)
+- **ترتيب الدوري المصري قبل مواجهة الأهلي وسيراميكا.. بيراميدز في الصدارة**: [Link](https://www.youm7.com/story/2026/12/24/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9/7666956)
+- **البروفة الأخيرة قبل القمة.. الزمالك وبيراميدز في اختبارين مهمين اليوم**: [Link](https://pulse.mubasher.info/news/sport/109311/%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%81%D8%A9-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%8A-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D9%8A%D9%86-%D9%85%D9%87%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85)
+
+
+### jake paul vs cedric doumbe (N/A, Thu, 24 Dec 2026 10:30:00 -0800)
+
+- **Doumbe charges Paul at chaotic weigh-in**: [Link](https://www.bbc.com/sport/boxing/articles/c8933y353ygxo)
+- **Betr Promo Code FOXNEWS Unlocks a 50% Deposit Match up to $100 + a Mystery Free Entry Ahead of Jake Paul vs Cé**: [Link](https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-ahead-jake-paul-vs-ce)
+- **Jake Paul’s fiancée Jutta Leerdam rocks skimpy crop top ahead of Christmas Eve fight**: [Link](https://nypost.com/2026/12/24/sports/jake-paul-fiancee-jutta-leerdam-rocks-skimpy-crop-top-before-fight/)
+
+
+### kora live (N/A, Thu, 24 Dec 2026 10:30:00 -0800)
+
+- **ريس يعترف بأخطاء طرابزون.. ويكشف حديثه مع ريتشارليسون بعد رباعية الكأس**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D9%8A%D8%B3-%D9%8A%D8%B9%D8%AA%D8%B1%D9%81-%D8%A8%D8%A7%D9%94%D8%AE%D8%B7%D8%A7%D8%A1-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86--%D9%88%D9%8A%D9%83%D8%B4%D9%81-%D8%AD%D8%AF%D9%8A%D8%AB%D9%87-%D9%85%D8%B9-%D8%B1%D9%8A%D8%AA%D8%B4%D8%A7%D8%B1%D9%84%D9%8A%D8%B3%D9%88%D9%86-%D8%A8%D8%B9%D8%AF-%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%94%D8%B3/blt4f1ee3205c051be4)
+- **ملخص وأهداف مباراة طرابزون سبور ضد سيبات جينتشليك سبور في كأس تركيا**: [Link](https://www.annahar.com/sports/377970/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1-%D8%B6%D8%AF-%D8%B3%D9%8A%D8%A8%D8%A7%D8%AA-%D8%AC%D9%8A%D9%86%D8%AA%D8%B4%D9%84%D9%8A%D9%83-%D8%B3%D8%A8%D9%88%D8%B1-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7)
+- **مدرب طرابزون: أشركنا محمد صلاح رغم الإصابة.. ونستهدف لقب الدوري**: [Link](https://www.365scores.com/ar/news/magazine/%D9%85%D8%AF%D8%B1%D8%A8-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%A3%D8%B4%D8%B1%D9%83%D9%86%D8%A7-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%A5%D8%B5/)
+
+
+### مباراة اليوم (N/A, Thu, 24 Dec 2026 10:30:00 -0800)
+
+- **جدول مباريات اليوم الخميس 24 ديسمبر 2026 .. القنوات الناقلة والمعلقين | كووورة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-24-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/bltab1e43cce8d127a3)
+- **مواعيد مباريات اليوم.. ديربى الرجاء والوداد وطرابزون مع سيبات بكأس تركيا**: [Link](https://www.youm7.com/story/2026/12/24/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%AF%D9%8A%D8%B1%D8%A8%D9%89-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF-%D9%88%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D9%85%D8%B9-%D8%B3%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A8%D9%83%D8%A3%D8%B3/7666146)
+- **نهائي حاسم بين النصر والأهلي.. مواعيد مباريات اليوم الأربعاء**: [Link](https://www.arrajol.com/content/411747/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D8%AD%D8%A7%D8%B3%D9%85-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1)
+
+
+### rca (N/A, Thu, 24 Dec 2026 10:20:00 -0800)
+
+- **Reînnoirea poliței auto fără grabă și fără drumuri inutile: cum compari inteligent ofertele și alegi acoperirea potrivită**: [Link](https://moneybuzz.ro/reinnoirea-politei-auto-fara-graba-si-fara-drumuri-inutile-cum-compari-inteligent-ofertele-si-alegi-acoperirea-potrivita/)
+- **Tarifele RCA vor crește în 2027, anunță ASF. Pe cine dă vina pentru prețurile mari și ce soluții...**: [Link](https://ziare.com/rca/crestere-tarife-rca-numar-accidente-asf-mititelu-2055297)
+- **Silviu-Titus Păunescu (deputat AUR) - Concurența pe piața RCA, verificată la sursă: câte societăți au cerut să intre pe piața asigurărilor din România în ultimii 10 ani, câte au fost respinse și de ce**: [Link](https://partidulaur.ro/silviu-titus-paunescu-deputat-aur-concurenta-pe-piata-rca-verificata-la-sursa-cate-societati-au-cerut-sa-intre-pe-piata-asigurarilor-din-romania-in-ultimii-10-ani-cate-au-fost-respinse-si-de-ce/)
+
+
+### bruce willis (N/A, Thu, 24 Dec 2026 10:20:00 -0800)
+
+- **My husband Bruce Willis has FTD. We don't know who else does | Opinion**: [Link](https://www.usatoday.com/story/opinion/2026/12/22/bruce-willis-dementia-die-hard-christmas-movie/93296235007/)
+- **Why Bruce Willis' family are bracing for a 'difficult Christmas'**: [Link](https://www.dailymail.com/tvshowbiz/article-16385727/Bruce-Willis-dementia-hollywood-friends-family-christmas.html)
+- **Licensable video: Bruce Willis ne peut plus prononcer cette phrase culte de «Piège de cristal**: [Link](https://www.reutersconnect.com/item/bruce-willis-ne-peut-plus-prononcer-cette-phrase-culte-de-piege-de-cristal/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMjAzNjQ)
+
+
+### neige (N/A, Thu, 24 Dec 2026 10:20:00 -0800)
+
+- **Aux États-Unis, cette tempête de neige juste avant Noël tombe très mal**: [Link](https://www.huffingtonpost.fr/international/video/aux-etats-unis-cette-tempete-de-neige-juste-avant-noel-tombe-tres-mal_377792.html)
+- **États-Unis : les intempéries perturbent les transports lors de la journée la plus chargée de l’année dans les aéroports**: [Link](https://www.lefigaro.fr/international/etats-unis-les-intemperies-perturbent-les-transports-lors-de-la-journee-la-plus-chargee-de-l-annee-dans-les-aeroports-20261223)
+- **Tempête hivernale aux États-Unis : plus de 10 000 vols retardés à l’approche de Noël**: [Link](https://infostourisme.com/a-la-une/tempete-etats-unis-noel-2026-vols-annules-retards/2026/)
+
+
 ### yassine bounou (N/A, Thu, 24 Dec 2026 06:40:00 -0800)
 
 - **Joint training brings together Bono and Yamal in Dubai in the presence of Fermín López**: [Link](https://www.elbotola.com/en/article/2026-12-24-13-08-547.html)
