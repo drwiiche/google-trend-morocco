@@ -1,3 +1,73 @@
+### yassine bounou (N/A, Thu, 24 Dec 2026 06:40:00 -0800)
+
+- **Joint training brings together Bono and Yamal in Dubai in the presence of Fermín López**: [Link](https://www.elbotola.com/en/article/2026-12-24-13-08-547.html)
+- **Injured Barcelona megastar expected to return for open training session on December 29**: [Link](https://barcauniversal.com/injured-barcelona-megastar-expected-to-return-for-open-training-session-on-december-29/)
+- **Lamine Yamal and Ines Garcia spotted on a stylish dinner date in Dubai**: [Link](https://tribuna.com/en/blogs/lamine-yamal-and-ines-garcia-spotted-on-a-stylish-dinner-dat/)
+
+
+### robinho (N/A, Thu, 24 Dec 2026 05:50:00 -0800)
+
+- **Former Real Madrid star leaves prison for the first time after three years behind bars**: [Link](https://www.goal.com/en/news/former-real-madrid-star-leaves-prison-for-the-first-time-after-three-years-behind-bars/bltf8bc5847d4b0ac0a)
+- **Robinho leaves prison for Christmas under strict rules**: [Link](https://karlobag.eu/en/sports/robinho-leaves-prison-for-the-first-time-since-beginning-his-sentence-as-he-spen-tuwyw/)
+- **Robinho granted temporary release from prison for first time**: [Link](https://www.besoccer.com/new/robinho-granted-temporary-release-from-prison-for-first-time-1449258)
+
+
+### derby casablanca (N/A, Thu, 24 Dec 2026 04:30:00 -0800)
+
+- **Derby Raja - Wac : à force de restrictions, le football tue sa plus belle fête**: [Link](https://medias24.com/2026/12/23/derby-raja-wac-a-force-de-restrictions-le-football-tue-sa-plus-belle-fete-1806771/)
+- **Football : les ultras du Raja et du Wydad annoncent le boycott des deux derbys de Casablanca**: [Link](https://mobile.telquel.ma/instant-t/2026/12/23/les-ultras-du-raja-et-du-wydad-annoncent-le-boycott-des-deux-derbys-de-casablanca_2024163/)
+- **Derby casablancais: Bien plus qu’une rencontre footballistique**: [Link](https://www.leconomiste.com/derby-casablancais-bien-plus-qu-une-rencontre-footballistique/)
+
+
+### كاثرين بولارد (N/A, Thu, 24 Dec 2026 04:20:00 -0800)
+
+- **كاثرين بولارد تقود الأمم المتحدة مؤقتاً**: [Link](https://www.hespress.com/%D9%83%D8%A7%D8%AB%D8%B1%D9%8A%D9%86-%D8%A8%D9%88%D9%84%D8%A7%D8%B1%D8%AF-%D8%AA%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%85%D8%A4%D9%82%D8%AA-1860703.html)
+- **غوتيريش يهنئ كاثرين بولارد بقيادة الأمم المتحدة مؤقتا.. وهذه مدة ولايتها**: [Link](https://al3omk.com/1221885.html)
+- **من يختار الأمين العام للأمم المتحدة.. ومن يحاسبه حين يتكلّم؟**: [Link](https://arabi21.com/story/1810812/%D9%85%D9%86-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%88%D9%85%D9%86-%D9%8A%D8%AD%D8%A7%D8%B3%D8%A8%D9%87-%D8%AD%D9%8A%D9%86-%D9%8A%D8%AA%D9%83%D9%84%D9%85)
+
+
+### gabriel attal (N/A, Thu, 24 Dec 2026 03:00:00 -0800)
+
+- **Gabriel Attal et son compagnon Stéphane Séjourné ont franchi une étape importante : c’est à Paris, près de Montmartre, que leur couple a pris un nouveau tournant**: [Link](https://www.gala.fr/politique/gabriel-attal-et-son-compagnon-stephane-sejourne-ont-franchi-une-etape-importante-c-est-a-paris-pres-de-montmartre-que-leur-couple-a-pris-un-nouveau-tournant-20261223)
+- **Famille, pouvoir, Élysée : ce qu'a dit Gabriel Attal dans Dos à Dos**: [Link](https://attalpresident.fr/actualites/gabriel-attal-dos-a-dos-catherine-ceylac-famille-pouvoir)
+- **Gabriel Attal a été séduit par une femme avant d'être "amoureux" de Stéphane Séjourné qui ne "rêve pas" de devenir Premier homme : "on peut tous être attirés par un homme, une femme, sans éprouver du désir"**: [Link](https://www.closermag.fr/people/gabriel-attal-a-ete-seduit-par-une-femme-avant-detre-amoureux-de-stephane-sejourne-qui-ne-reve-pas-de-devenir-premier-homme-on-peut-tous-etre-attires-par-un-homme-une-femme-sans-eprouv-3676271)
+
+
+### موت (N/A, Thu, 24 Dec 2026 02:40:00 -0800)
+
+- **المجلس الوطني لحقوق الإنسان يدعو إلى تحقيقات مستقلة في "أحداث سبتة"**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AA-1860924.html)
+- **الموت والعنف والعنصرية.. تقرير حقوقي يكشف الوجه المظلم لما بعد “العبور الجماعي” إلى سبتة**: [Link](https://kifache.com/470288/11-%D9%88%D9%81%D8%A7%D8%A9-%D9%884553-%D9%85%D9%86%D8%B4%D9%88%D8%B1%D8%A7-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B6%D9%8A%D8%A7-%D9%88%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A7%D9%84/)
+- **المغرب: أحكام ثقيلة في ملف العبور الجماعي إلى سبتة وسط انتقادات حقوقية وحسرة الأسر**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/20261223-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%AB%D9%82%D9%8A%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D9%8A-%D8%A5%D9%84%D9%89-%D8%B3%D8%A8%D8%AA%D8%A9-%D9%88%D8%B3%D8%B7-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AD%D9%82%D9%88%D9%82%D9%8A%D8%A9-%D9%88%D8%AD%D8%B3%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1)
+
+
+### إثيوبيا (N/A, Thu, 24 Dec 2026 02:30:00 -0800)
+
+- **إثيوبيا تطالب مصر بتعويض 22.5 مليار دولار**: [Link](https://www.aljazeera.net/news/2026/12/23/%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A8%D8%AA%D8%B9%D9%88%D9%8A%D8%B6-22-5-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1)
+- **إثيوبيا تبحث عن أوراق ضغط جديدة في نزاعها المائي مع مصر**: [Link](https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5356099-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A3%D9%88%D8%B1%D8%A7%D9%82-%D8%B6%D8%BA%D8%B7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D9%86%D8%B2%D8%A7%D8%B9%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A-%D9%85%D8%B9-%D9%85%D8%B5%D8%B1)
+- **مصدر مسئول لـ«الشروق»: لجنة مصرية سودانية تحصر أضرار سد إثيوبيا**: [Link](https://www.shorouknews.com/mobile/news/view.aspx?cdate=23122026&id=afd16501-c85e-421a-aeff-5113e252367d)
+
+
+### watec bourse (N/A, Thu, 24 Dec 2026 02:10:00 -0800)
+
+- **Bourse : Watec sonne la cloche avec le plus fort taux de souscription de 2026**: [Link](https://telquel.ma/2026/12/24/bourse-watec-sonne-la-cloche-avec-le-plus-fort-taux-de-souscription-de-2026_2024445)
+- **WATEC: l’IPO sursouscrite 44,8 fois par 40.902 souscripteurs**: [Link](https://h24info.ma/economie/entreprises/watec-ipo-souscripteurs/)
+- **Bourse de Casablanca : WATEC fait son entrée**: [Link](https://www.leconomiste.com/flash-infos/bourse-de-casablanca-watec-fait-son-entree/)
+
+
+### maroc (N/A, Wed, 23 Dec 2026 23:20:00 -0800)
+
+- **Utilitaires : Jameel Motors lance la marque chinoise JMC au Maroc**: [Link](https://femmesdumaroc.com/inspiration/radar/utilitaires-jameel-motors-lance-la-marque-chinoise-jmc-au-maroc)
+- **Le chinois JMC s’attaque au marché marocain des pick-up**: [Link](https://www.lenouvelliste.ma/le-chinois-jmc-sattaque-au-marche-marocain-des-pick-up/)
+- **Jameel Motors investit le marché marocain des véhicules utilitaires avec JMC**: [Link](https://www.infomagazine.ma/automobile/jameel-motors-investit-le-marche-marocain-des-vehicules-utilitaires-avec-jmc-19772-2026/)
+
+
+### علم الأرصاد الجوية (N/A, Wed, 23 Dec 2026 23:20:00 -0800)
+
+- **الأرصاد تكشف حالة الطقس غدًا الخميس.. وتحذير عاجل لهذه الفئة**: [Link](https://www.almasryalyoum.com/news/details/4446659)
+- **القاهرة 29.. الأرصاد: غدا ذروة ارتفاع الحرارة**: [Link](https://www.masrawy.com/news/news_egypt/details/2026/12/23/3098387/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-29-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%BA%D8%AF%D8%A7-%D8%B0%D8%B1%D9%88%D8%A9-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9)
+- **«الأرصاد»: استمرار الارتفاع في درجات الحرارة على أغلب الأنحاء اليوم الأربعاء**: [Link](https://www.nogoumfm.net/2026/12/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%81%D9%8A-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7-4/)
+
+
 ### السنغال (N/A, Wed, 23 Dec 2026 22:40:00 -0800)
 
 - **محامو السنغال أمام «طاس» ينتظرون مستحقاتهم المالية**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%AD%D8%A7%D9%85%D9%88-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%B7%D8%A7%D8%B3-%D9%8A%D9%86%D8%AA%D8%B8%D8%B1%D9%88%D9%86-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9/29391)
