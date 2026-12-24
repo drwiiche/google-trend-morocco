@@ -1,3 +1,38 @@
+### السنغال (N/A, Wed, 23 Dec 2026 22:40:00 -0800)
+
+- **محامو السنغال أمام «طاس» ينتظرون مستحقاتهم المالية**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%AD%D8%A7%D9%85%D9%88-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%B7%D8%A7%D8%B3-%D9%8A%D9%86%D8%AA%D8%B8%D8%B1%D9%88%D9%86-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9/29391)
+- **في بيان رسمي.. "كاس" ترد على اتهامات المغرب بشأن المكالمة المزعومة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A--%D9%83%D8%A7%D8%B3-%D8%AA%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A8%D8%B4%D8%A7%D9%94%D9%86-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%B9%D9%88%D9%85%D8%A9/blte17d258f5a8c7302)
+- **حريمات: كأس أمم إفريقيا ضاع في الملعب – الرياضة**: [Link](https://anbaetv.ma/1198487)
+
+
+### زيتون (N/A, Wed, 23 Dec 2026 22:10:00 -0800)
+
+- **زيت الزيتون التونسي.. تراجعٌ في الإنتاج وسط تحديات مناخية وتنافسية شديدة**: [Link](https://www.aljazeera.net/ebusiness/2026/12/24/%D8%B2%D9%8A%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC)
+- **ديوان الزيت يعلن انطلاق برنامج خزن زيت الزيتون**: [Link](https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1541306/%D8%AF%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AE%D8%B2%D9%86-%D8%B2%D9%8A%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86)
+- **رئيس الدولة يُؤكّد دور البنوك العمومية والمؤسسات المصرفية في دعم الاقتصاد الوطني**: [Link](https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1130106-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%8A%D9%8F%D8%A4%D9%83%D9%91%D8%AF-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A/)
+
+
+### ترتيبات الجيش الملكي – أمل تزنيت (N/A, Wed, 23 Dec 2026 20:20:00 -0800)
+
+- **الجيش الملكي يحسم مواجهة أمل تزنيت**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A3%D9%85%D9%84-%D8%AA%D8%B2%D9%86%D9%8A%D8%AA-1860726.html)
+- **رغم النقص العددي.. الجيش الملكي يهزم أمل تيزنيت ويرتقي إلى المركز الثالث**: [Link](https://radiomars.ma/%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%B5-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF%D9%8A-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-%D9%8A%D9%87%D8%B2%D9%85-%D8%A3%D9%85%D9%84/)
+- **الجيش الملكي يفوز على أمل تزنيت بثنائية**: [Link](https://assabah.ma/973168.html)
+
+
+### game (N/A, Wed, 23 Dec 2026 16:10:00 -0800)
+
+- **Rockets 124-97 76ers (Dec 23, 2026) Game Recap**: [Link](https://www.espn.com/nba/recap/_/gameId/401910179)
+- **Observations after Sixers fall to another lopsided loss to Rockets**: [Link](https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-rockets-analysis-tyrese-maxey-jaylen-brown-nba/776428/)
+- **Skip Bayless accuses 76ers’ LeBron James of ducking Kevin Durant amid Nike drama**: [Link](https://sports.yahoo.com/nba/articles/skip-bayless-accuses-76ers-lebron-062445418.html)
+
+
+### كريستيانو رونالدو (N/A, Wed, 23 Dec 2026 13:10:00 -0800)
+
+- **بعد ريال مدريد.. عملاق أوروبي يهنئ كريستيانو بلقب السوبر السعودي**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%B9%D8%AF-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF--%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D8%A7%D9%94%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%8A%D9%87%D9%86%D9%8A%D9%94-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%A8%D9%84%D9%82%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/bltde6d4f3e2abdb067)
+- **رونالدو يعادل سجله مع مانشستر يونايتد بقميص النصر**: [Link](https://www.alarabiya.net/sport/2026/12/23/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%B9%D8%A7%D8%AF%D9%84-%D8%B3%D8%AC%D9%84%D9%87-%D9%85%D8%B9-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D8%A8%D9%82%D9%85%D9%8A%D8%B5-%D8%A7%D9%84%D9%86%D8%B5%D8%B1)
+- **186 من نقطة الجزاء و73 من خارج المنطقة.. هكذا سجل رونالدو 992 هدفا**: [Link](https://www.elbotola.com/article/2026-12-23-21-37-872.html)
+
+
 ### هلال الفردوسي (N/A, Wed, 23 Dec 2026 13:50:00 -0800)
 
 - **تفاصيل مصرع هلال الفردوسي بحادثة سير**: [Link](https://www.hespress.com/%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%B3%D9%8A%D8%B1-%D8%AA%D9%86%D9%87%D9%8A-%D8%AD%D9%8A%D8%A7%D8%A9-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3%D9%8A-1860762.html)
