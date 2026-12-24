@@ -1,3 +1,31 @@
+### هلال الفردوسي (N/A, Wed, 23 Dec 2026 13:50:00 -0800)
+
+- **تفاصيل مصرع هلال الفردوسي بحادثة سير**: [Link](https://www.hespress.com/%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%B3%D9%8A%D8%B1-%D8%AA%D9%86%D9%87%D9%8A-%D8%AD%D9%8A%D8%A7%D8%A9-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3%D9%8A-1860762.html)
+- **وفاة لاعب الفتح هلال الفردوسي في حادثة سير قرب سطات**: [Link](https://assabah.ma/973162.html)
+- **مأساة في الملاعب المغربية. رحيل اللاعب هلال الفردوسي إثر حادثة سير**: [Link](https://kifache.com/470227/%D9%85%D8%A3%D8%B3%D8%A7%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%83%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%84%D8%A7%D8%B9/)
+
+
+### ترتيبات المغرب الفاسي – المغرب التطواني (N/A, Wed, 23 Dec 2026 13:40:00 -0800)
+
+- **فوز ثمين للمغرب الفاسي على التطواني**: [Link](https://www.hespress.com/%D9%81%D9%88%D8%B2-%D8%AB%D9%85%D9%8A%D9%86-%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%A7%D9%86%D9%8A-1860658.html)
+- **الجروندي بعد الهزيمة أمام المغرب الفاسي: اللاعبون قدموا مباراة كبيرة**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%AC%D8%B1%D9%88%D9%86%D8%AF%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%87%D8%B2%D9%8A%D9%85%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%81%D8%A7/)
+- **المغرب الفاسي يحسم مواجهة المغرب التطواني**: [Link](https://assabah.ma/973156.html)
+
+
+### far (N/A, Wed, 23 Dec 2026 13:10:00 -0800)
+
+- **‘Pay your damn respects’: US envoy slams ‘stupid’ Flemish far right as jet spat escalates**: [Link](https://www.politico.eu/article/pay-your-damn-respects-us-envoy-slams-stupid-flemish-far-right-as-jet-spat-escalates/)
+- **US ambassador to Belgium threatens country: ‘Do not test me and President Trump’**: [Link](https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/)
+- **US envoy warns Belgium's F-35 delay puts NATO readiness, commitments at stake**: [Link](https://www.aa.com.tr/en/politics/us-envoy-warns-belgiums-f-35-delay-puts-nato-readiness-commitments-at-stake/4168543)
+
+
+### as far – union sportive amal tiznit (N/A, Wed, 23 Dec 2026 11:50:00 -0800)
+
+- **AS FAR coach after win over Amal Tiznit: “When we received**: [Link](https://www.elbotola.com/en/article/2026-12-23-23-20-298.html)
+- **FAR Rabat vs US Amal Tiznit - live score, predicted lineups and H2H stats**: [Link](https://www.fotmob.com/matches/far-rabat-vs-us-amal-tiznit/pk4xk1hu)
+- **FAR Rabat vs Amal Tiznit: match statistics and data**: [Link](https://betmines.com/matches/predictions-far-rabat-amal-tiznit_19920228)
+
+
 ### retraite (N/A, Wed, 23 Dec 2026 12:30:00 -0800)
 
 - **Retraites: Lekjaa promet de ne pas reporter la réforme, quoi qu’il en coûte**: [Link](https://fr.le360.ma/politique/retraites-lekjaa-promet-de-ne-pas-reporter-la-reforme-quoi-quil-en-coute_DQIHT4DNDVAZTJZZGH44ZL4CBM/)
