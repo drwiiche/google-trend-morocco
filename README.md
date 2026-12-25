@@ -1,3 +1,72 @@
+### أليخاندرو بالدي (N/A, Fri, 25 Dec 2026 11:20:00 -0800)
+
+- **بقيادة لابورتا.. اجتماع مرتقب في دبي لحسم مصير نجم برشلونة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%84%D8%A7%D8%A8%D9%88%D8%B1%D8%AA%D8%A7--%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D9%81%D9%8A-%D8%AF%D8%A8%D9%8A-%D9%84%D8%AD%D8%B3%D9%85-%D9%85%D8%B5%D9%8A%D8%B1-%D9%86%D8%AC%D9%85-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9/blte5c6bfe2311dfb65)
+- **اجتماع حاسم في دبي.. كبار أوروبا يتأهبون لضم نجم برشلونة**: [Link](https://www.aljazeera.net/sport/2026/12/25/%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%AD%D8%A7%D8%B3%D9%85-%D9%81%D9%8A-%D8%AF%D8%A8%D9%8A-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%8A%D8%AA%D8%A3%D9%87%D8%A8%D9%88%D9%86)
+- **برشلونة يقترب من حسم مستقبل بالدي**: [Link](https://arabic.pressbee.net/show11195239.html?title=%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D8%AD%D8%B3%D9%85-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A8%D8%A7%D9%84%D8%AF%D9%8A)
+
+
+### usm alger – mc alger (N/A, Fri, 25 Dec 2026 10:50:00 -0800)
+
+- **Après Tunis, les ultras du Mouloudia défient les instances d’Alger : « pas de derby sans droit au déplacement pour tous »**: [Link](https://maghrebemergent.news/fr/apres-tunis-les-ultras-du-mouloudia-defient-les-instances-dalger-pas-de-derby-sans-droit-au-deplacement-pour-tous/)
+- **USMA-MCA en direct : Mahrouz frôle le poteau ! (1-0)**: [Link](https://africafootunited.com/usma-mca-en-direct-mahrouz-frole-le-poteau-1-0/)
+- **Calendrier Ligue 1 algérienne : programme et horaires du week-end (25-26 décembre 2026)**: [Link](https://sportnewsafrica.com/actualites/calendrier-ligue-1-algerienne-programme-et-horaires-du-week-end-25-26-decembre-2026/)
+
+
+### مارين لوبان (N/A, Fri, 25 Dec 2026 10:30:00 -0800)
+
+- **صحافية فرنسية: سأطلب اللجوء في الجزائر إذا وصلت مارين لوبان إلى الرئاسة**: [Link](https://www.alquds.co.uk/%D8%B5%D8%AD%D8%A7%D9%81%D9%8A%D8%A9-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%B3%D8%A3%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D9%84%D8%AC%D9%88%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1/)
+- **فلورانس بوجي: "إذا فازت مارين لوبان بالرئاسيات في فرنسا سأطلب اللجوء السياسي في الجزائر"**: [Link](https://almasdar-dz.com/184228-%D9%81%D9%84%D9%88%D8%B1%D8%A7%D9%86%D8%B3-%D8%A8%D9%88%D8%AC%D9%8A--%D8%A5%D8%B0%D8%A7-%D9%81%D8%A7%D8%B2%D8%AA-%D9%85%D8%A7%D8%B1%D9%8A%D9%86-%D9%84%D9%88%D8%A8%D8%A7%D9%86-%D8%A8%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%B3%D8%A3%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D9%84%D8%AC%D9%88--%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1)
+
+
+### marché financier (N/A, Fri, 25 Dec 2026 10:20:00 -0800)
+
+- **Watec en Bourse : la ruée est venue de 922 gros souscripteurs**: [Link](https://ledesk.ma/2026/12/25/watec-en-bourse-la-ruee-est-venue-de-922-gros-souscripteurs/)
+- **WATEC attire 35,08 MMDH de souscriptions pour son IPO**: [Link](https://medias24.com/2026/12/24/watec-attire-3508-mmdh-de-souscriptions-pour-son-ipo-1807141/)
+- **Bourse de Casablanca : cinq nouvelles sociétés introduites en 2026**: [Link](https://www.leconomiste.com/flash-infos/bourse-de-casablanca-cinq-nouvelles-societes-introduites-en-2026/)
+
+
+### aid adha 2027 (N/A, Fri, 25 Dec 2026 09:30:00 -0800)
+
+- **Aïd al Adha 2027. L’ANOC propose deux mesures d’urgence**: [Link](https://medias24.com/2026/12/22/aid-al-adha-2027-lanoc-propose-deux-mesures-durgence-1806295/)
+- **Hausse des prix des fourrages : les éleveurs étranglés, les consommateurs en ligne de mire**: [Link](https://businessnews.com.tn/2026/12/24/hausse-des-prix-des-fourrages-les-eleveurs-etrangles-les-consommateurs-en-ligne-de-mire/1435216/)
+- **Benkirane : le mouton comme programme politique**: [Link](https://www.maroc-hebdo.com/article/benkirane-le-mouton-comme-programme-politique)
+
+
+### ديربي (N/A, Fri, 25 Dec 2026 09:20:00 -0800)
+
+- **بالفيديو: نجم الوداد يستفز جماهير الرجاء.. وبدر بانون يتدخل**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF-%D9%8A%D8%B3%D8%AA%D9%81%D8%B2-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D8%A8%D8%AA%D8%B5%D8%B1%D9%81-%D9%85%D8%AB%D9%8A%D8%B1/blt292487b3f4dbba5b)
+- **نصر الدين نابي يوضح سبب غياب باكاسو عن التشكيل الأساسي للوداد في الديربي**: [Link](https://radiomars.ma/nasreddine-nabi-explains-bakasso-absence-wydad-derby/)
+- **شاهد.. ملخص وأهداف مباراة الرجاء ضد الوداد في ديربي البطولة الاحترافية المغربية**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/24/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A)
+
+
+### وليد الركراكي (N/A, Fri, 25 Dec 2026 09:20:00 -0800)
+
+- **بداية تاريخية.. الركراكي يفرض أفكاره في الاختبار الأول مع رين**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9--%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%94%D9%81%D9%83%D8%A7%D8%B1%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84-%D9%85%D8%B9-%D8%B1%D9%8A%D9%86/blte66829dca616de91)
+- **الركراكي يحدد أولى مطالبه في الميركاتو الشتوي**: [Link](https://sport.lesiteinfo.com/internationaux/508734.html)
+- **حصة جد ثقيلة للركراكي في أول ظهور له مع رين الفرنسي**: [Link](https://ar.sport.le360.ma/football/2VUKU3BUO5HY5G2CXF5FFTDSBY/)
+
+
+### عاهل (N/A, Fri, 25 Dec 2026 09:20:00 -0800)
+
+- **الملك يرسل تعازيه إلى العاهل السعودي**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%8A%D8%B1%D8%B3%D9%84-%D8%AA%D8%B9%D8%A7%D8%B2%D9%8A%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%87%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-1861304.html)
+- **يتقدمهم محمد بن سلمان.. عشرات الأمراء السعوديين يؤدون صلاة الميت على الأميرة مشاعل بنت عبدالعزيز**: [Link](https://arabic.cnn.com/middle-east/article/2026/12/24/mohammed-bin-salman-funeral-prayer-princess-mashael-bint-abdulaziz)
+- **برقية تعزية من جلالة الملك محمد السادس إلى خادم الحرمين الشريفين**: [Link](https://alalam24.press.ma/274776/)
+
+
+### السعودية (N/A, Fri, 25 Dec 2026 09:00:00 -0800)
+
+- **موقف مُتكرر.. ديميرال يكشف سر إحراجه عند شراء القهوة في السعودية!**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%82%D9%81-%D9%85%D9%8F%D8%AA%D9%83%D8%B1%D8%B1--%D8%AF%D9%8A%D9%85%D9%8A%D8%B1%D8%A7%D9%84-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%B1-%D8%A7%D9%95%D8%AD%D8%B1%D8%A7%D8%AC%D9%87-%D8%B9%D9%86%D8%AF-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/blt34f402727fa4e8a2)
+- **ديميرال: في السعودية يرفضون أخد المال مني**: [Link](https://www.filgoal.com/articles/544866/%D8%AF%D9%8A%D9%85%D9%8A%D8%B1%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%8A%D8%B1%D9%81%D8%B6%D9%88%D9%86-%D8%A3%D8%AE%D8%AF-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D9%85%D9%86%D9%8A)
+- **ديميرال يوجه رسالة حاسمة بشأن مستقبله مع الأهلي**: [Link](https://www.365scores.com/ar/news/magazine/%D8%AF%D9%8A%D9%85%D9%8A%D8%B1%D8%A7%D9%84-%D9%8A%D9%88%D8%AC%D9%87-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%AD%D8%A7%D8%B3%D9%85%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%87/)
+
+
+### kacm (N/A, Fri, 25 Dec 2026 08:40:00 -0800)
+
+- **Ayoub Lakred taken to hospital after sudden fainting spell before FUS and Kawkab match**: [Link](https://www.elbotola.com/en/article/2026-12-25-16-23-681.html)
+- **Kawkab vs FUS Rabat Preview: Botola Pro D1 Tips**: [Link](https://www.football.com/gh/news/186769)
+- **Kawkab Marrakech announces change of kick-off time for match**: [Link](https://www.elbotola.com/en/article/2026-12-23-17-31-624.html)
+
+
 ### الصحراء الغربية (N/A, Fri, 25 Dec 2026 05:50:00 -0800)
 
 - **2026… عام تصاعد القمع المخزني على الصحراويين**: [Link](https://www.echoroukonline.com/2026-%D8%B9%D8%A7%D9%85-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%82%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%AE%D8%B2%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A)
