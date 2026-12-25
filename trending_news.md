@@ -1,3 +1,24 @@
+### ضريبة (N/A, Thu, 24 Dec 2026 22:20:00 -0800)
+
+- **قبل انتهاء الآجال الضريبية .. تدابير احترازية لمواجهة الهجمات السيبرانية**: [Link](https://www.hespress.com/%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%A2%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AF%D8%A7%D8%A8%D9%8A%D8%B1-%D8%A3%D9%85%D9%86-1860735.html)
+- **هجمات سيبرانية تدفع لتعزيز التدابير الإحترازية للخدمات الرقمية بالخزينة العامة للمملكة ومديرية الضرائب**: [Link](https://rue20.com/1054732.html)
+- **المديرية العامة للضرائب.. 31 دجنبر الجاري آخر أجل لعدة التزامات جبائية**: [Link](https://2m.ma/ar/news/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-31-%D8%AF%D8%AC%D9%86%D8%A8%D8%B1-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A2%D8%AE%D8%B1-%D8%A3%D8%AC%D9%84-%D9%84%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA-20261221)
+
+
+### سردين (N/A, Thu, 24 Dec 2026 22:10:00 -0800)
+
+- **مزواري يعلن تسقيف أسعار السردين في 5 دراهم – اليوم 24**: [Link](https://alyaoum24.com/2066959.html)
+- **تعليق تراخيص تصدير السردين إلى ما بعد رمضان.. هل ينعكس توجيه الإنتاج نحو السوق الوطنية على الأسعار؟**: [Link](https://2m.ma/ar/news/%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%AA%D8%B1%D8%A7%D8%AE%D9%8A%D8%B5-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B1%D8%AF%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D9%87%D9%84-%D9%8A%D9%86%D8%B9%D9%83%D8%B3-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-20261224)
+- **45 يوماً من الراحة البيولوجية.. المزواري يتحرك لحماية مخزون السردين وضمان وفرة الأسواق**: [Link](https://rue20.com/1055049.html)
+
+
+### combat cédric doumbé jake paul (N/A, Thu, 24 Dec 2026 16:40:00 -0800)
+
+- **Boxe: énorme Cédric Doumbè! Le Français met KO Jake Paul sur un terrible crochet du gauche au 6e round**: [Link](https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_LN-202612240205.html)
+- **DIRECT. Cédric Doumbé met KO Jake Paul d'un violent crochet au sixième round**: [Link](https://www.dazn.com/fr-FR/news/boxe/direct-jake-paul-cedric-doumbe-suivez-en-live-le-combat-de-boxe/1m7z8sksg4uc110xg35uowtwxj)
+- **Jake Paul contre Cédric Doumbé : diffusion, date et horaires du combat**: [Link](https://www.goal.com/fr/news/jake-paul-contre-cedric-doumbe-diffusion-date-et-horaires-du-combat/blta9dd2c1019075929)
+
+
 ### المجلس الرئاسي (N/A, Thu, 24 Dec 2026 15:50:00 -0800)
 
 - **الملك يثمن آفاق التعاون المثمر مع ليبيا**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D8%A2%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%AB%D9%85%D8%B1-%D9%85%D8%B9-%D9%84%D9%8A%D8%A8-1860927.html)
