@@ -1,3 +1,45 @@
+### المجلس الرئاسي (N/A, Thu, 24 Dec 2026 15:50:00 -0800)
+
+- **الملك يثمن آفاق التعاون المثمر مع ليبيا**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D8%A2%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%AB%D9%85%D8%B1-%D9%85%D8%B9-%D9%84%D9%8A%D8%A8-1860927.html)
+- **رئيس الوزراء يهنئ رئيس المجلس الرئاسي الليبي بذكرى استقلال بلاده**: [Link](https://alseyassah.com/article/477223/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D9%87%D9%86%D8%A6-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D8%A8%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%84%D8%A7%D8%AF%D9%87/)
+- **بودوارة: اجعلوا من ذكرى الاستقلال منطلقاً لمصالحة وطنية شاملة**: [Link](https://www.alsaaa24.com/2026/12/24/%D8%A8%D9%88%D8%AF%D9%88%D8%A7%D8%B1%D8%A9-%D8%A7%D8%AC%D8%B9%D9%84%D9%88%D8%A7-%D9%85%D9%86-%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%85%D9%86%D8%B7%D9%84/)
+
+
+### twitch (N/A, Thu, 24 Dec 2026 14:40:00 -0800)
+
+- **The Hottest Male Twitch Streamers, Ranked**: [Link](https://www.ranker.com/list/hottest-male-twitch-streamers)
+- **'Can I Call Anyone a G**ner?': Ethan Klein Takes Aim at Twitch CEO Dan Clancy Amid Klein's Own Affair Row**: [Link](https://www.ibtimes.co.uk/ethan-klein-dan-clancy-insult-twitch-criticism-1840730)
+- **“Guess we’re both gooners”: Ethan Klein takes swipe at Dan Clancy amid Twitch exit, before backtracking**: [Link](https://www.soapcentral.com/entertainment/guess-we-re-gooners-ethan-klein-takes-swipe-dan-clancy-amid-twitch-exit-backtracking)
+
+
+### dazn (N/A, Thu, 24 Dec 2026 13:40:00 -0800)
+
+- **Sports streamer DAZN explores sale, other options, sources say**: [Link](https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/)
+- **DAZN, amid big financial losses, explores possibility of sale**: [Link](https://www.boxingscene.com/articles/dazn-amid-big-financial-losses-explores-possibility-of-sale)
+- **Exclusive | Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue**: [Link](https://www.wsj.com/business/earnings/sports-streamer-dazn-expects-6-3-billion-in-2026-revenue-b1ffc59e)
+
+
+### combat cedric doumbe jake paul (N/A, Thu, 24 Dec 2026 13:40:00 -0800)
+
+- **Boxe: énorme Cédric Doumbè! Le Français met KO Jake Paul sur un terrible crochet du gauche au 6e round**: [Link](https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_LN-202612240205.html)
+- **DIRECT. Cédric Doumbé met KO Jake Paul d'un violent crochet au sixième round**: [Link](https://www.dazn.com/fr-FR/news/boxe/direct-jake-paul-cedric-doumbe-suivez-en-live-le-combat-de-boxe/1m7z8sksg4uc110xg35uowtwxj)
+- **Jake Paul - Cédric Doumbé : à quelle heure et sur quelle chaîne voir le combat en direct ?**: [Link](https://www.lequipe.fr/Guide-d-achat/High-tech-multimedia/Actualites/Jake-paul-cedric-doumbe-a-quelle-heure-et-sur-quelle-chaine-voir-le-combat-en-direct/1752926)
+
+
+### mariage (N/A, Thu, 24 Dec 2026 12:20:00 -0800)
+
+- **Une IA se fixe ses propres objectifs et créé son monde virtuel: un modèle expérimental d'Open AI suspendu trois jours après sa création**: [Link](https://information.tv5monde.com/international/une-ia-se-fixe-ses-propres-objectifs-et-cree-son-monde-virtuel-un-modele-experimental-dopen-ai-suspendu-trois-jours-apres-sa-creation-2849931)
+- **Navient, société américaine de prêts étudiants, enquête sur le vol présumé de 1,1 million de dossiers**: [Link](https://fr.tradingview.com/news/reuters.com,2026:newsml_L8N47Z0YL:0/)
+- **OpenAI révise son évaluation de la dérive des objectifs d’EIM-1 après le mariage des agents**: [Link](https://www.unite.ai/fr/openai-revises-eim-1-goal-drift-assessment-following-agent-wedding/)
+
+
+### قمر عملاق (N/A, Thu, 24 Dec 2026 11:40:00 -0800)
+
+- **بالصور: آخر وأكبر "قمر عملاق" في 2026 يضيء سماء الليل حول العالم**: [Link](https://www.bbc.com/arabic/articles/cj93370q2r1wo)
+- **القمر العملاق بأقرب نقطة من الأرض.. ينير سماء العالم والشرق الأوسط**: [Link](https://www.alarabiya.net/last-page/2026/12/24/%D8%A7%D9%84%D9%82%D9%85%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D8%A8%D8%A7%D9%82%D8%B1%D8%A8-%D9%86%D9%82%D8%B7%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%B1%D8%B6-%D9%8A%D9%86%D9%8A%D8%B1-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A7%D9%88%D8%B3%D8%B7)
+- **فيديو. أقرب بدر عملاق منذ 2018 يطل فوق تمثال المسيح الفادي في ريو دي جانيرو**: [Link](https://arabic.euronews.com/video/2026/12/24/closest-supermoon-since-2018-rises-over-christ-the-redeemer-in-rio)
+
+
 ### 2027 (N/A, Thu, 24 Dec 2026 11:30:00 -0800)
 
 - **12 anonymous executives predict the events that will shake up sports and media in 2027**: [Link](https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html)
