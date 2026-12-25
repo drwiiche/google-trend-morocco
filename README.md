@@ -1,3 +1,15 @@
+### salmane ben abdelaziz al saoud (N/A, Fri, 25 Dec 2026 13:50:00 -0800)
+
+
+
+
+### classement usm alger – mc alger (N/A, Fri, 25 Dec 2026 12:30:00 -0800)
+
+- **USM Alger vs MC Alger: Ligue 1 Preview and Tips**: [Link](https://www.football.com/gh/news/186551)
+- **Algerian Ligue 1 fixtures: weekend schedule and kick-off times (25-26 December 2026)**: [Link](https://sportnewsafrica.com/en/news/algerian-ligue-1-fixtures-weekend-schedule-and-kick-off-times-25-26-december-2026/)
+- **USM Alger End MC Alger Hoodoo with Derby Victory to Climb to Second**: [Link](https://en.africatopsports.com/usm-alger-end-mc-alger-hoodoo-with-derby-victory-to-climb-to-second/)
+
+
 ### أليخاندرو بالدي (N/A, Fri, 25 Dec 2026 11:20:00 -0800)
 
 - **بقيادة لابورتا.. اجتماع مرتقب في دبي لحسم مصير نجم برشلونة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%84%D8%A7%D8%A8%D9%88%D8%B1%D8%AA%D8%A7--%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D9%81%D9%8A-%D8%AF%D8%A8%D9%8A-%D9%84%D8%AD%D8%B3%D9%85-%D9%85%D8%B5%D9%8A%D8%B1-%D9%86%D8%AC%D9%85-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9/blte5c6bfe2311dfb65)
