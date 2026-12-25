@@ -1,3 +1,73 @@
+### الصحراء الغربية (N/A, Fri, 25 Dec 2026 05:50:00 -0800)
+
+- **2026… عام تصاعد القمع المخزني على الصحراويين**: [Link](https://www.echoroukonline.com/2026-%D8%B9%D8%A7%D9%85-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%82%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%AE%D8%B2%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A)
+- **سنة 2026: الثروات الطبيعية الصحراوية.. معركة قانونية ودبلوماسية متواصلة في مواجهة النهب المغربي**: [Link](https://www.spsrasd.info/ar/2026/12/24/19683.html)
+- **الصحراء الغربية: تقرير حقوقي يوثق الانتهاكات الجسيمة لحقوق الانسان طيلة 50 سنة من الاحتلال**: [Link](https://news.radioalgerie.dz/ar/node/102294)
+
+
+### تقاعد (N/A, Fri, 25 Dec 2026 05:40:00 -0800)
+
+- **المتقاعدون يطالبون بـ "المعاش المتحرك'"**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%AA%D9%82%D8%A7%D8%B9%D8%AF%D9%88%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8%D9%88%D9%86-%D8%A8%D9%80-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B4-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%B1%D9%83-1860981.html)
+- **تعبئة 1060 مليارا لتحسين المعاشات**: [Link](https://assabah.ma/973266.html)
+- **ستدخل حيز التنفيذ إبتداءا من يناير المقبل.. مجلس النواب يصادق على رفع الحد الأدنى للتقاعد ومعاشات الأرامل**: [Link](https://ar.le360.ma/economie/YYG7ZIVZT5DRJEIWSOLZOJGZE4/)
+
+
+### cuba (N/A, Fri, 25 Dec 2026 05:20:00 -0800)
+
+- **Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills**: [Link](https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346)
+- **Trump refuses to rule out US military action against Cuba amid escalating tensions**: [Link](https://www.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716)
+- **Trump issues new Cuba warning after Christmas calls to children**: [Link](https://www.yahoo.com/news/politics/articles/trump-issues-cuba-warning-christmas-233025726.html)
+
+
+### serie harry potter (N/A, Fri, 25 Dec 2026 05:00:00 -0800)
+
+- **Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye**: [Link](https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics)
+- **J.K. Rowling’s haters can’t stand her popularity**: [Link](https://spectator.com/article/j-k-rowlings-haters-cant-stand-her-popularity/)
+- **‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)**: [Link](https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/)
+
+
+### نادي اتحاد طنجة (N/A, Fri, 25 Dec 2026 04:30:00 -0800)
+
+- **بركان ينفصل عن ثلاثة لاعبين**: [Link](https://assabah.ma/973241.html)
+- **اتحاد طنجة يستعيد أيمن سديل قادماً من نهضة بركان**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A-%D9%84%D8%B7%D9%86%D8%AC%D8%A9-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A3%D9%8A%D9%85%D9%86-%D8%B3%D8%A7%D8%AF/)
+- **اتحاد طنجة يفتتح « الميركاتو » بالتعاقد مع رجاوي سابق**: [Link](https://ar.sport.le360.ma/football/botola/NGJQ7XZ2BFDY7BP2JAN47NUEV4/)
+
+
+### تمثال (N/A, Fri, 25 Dec 2026 03:50:00 -0800)
+
+- **أطول من تمثال المسيح في البرازيل.. الجزائر تخلّد الأمير عبد القادر**: [Link](https://www.alarabiya.net/north-africa/algeria/2026/12/24/%D8%A7%D8%B7%D9%88%D9%84-%D9%85%D9%86-%D8%AA%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%AA%D8%AE%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1)
+- **لتكن «القوة» مع تبون: الأمير عبد القادر يشهر سيف الليزر**: [Link](https://ar.le360.ma/monde/XZHADZV4FVCJRLIRTIAQ6KG56M/)
+- **سيف الأمير عبد القادر سيُرى من عرض البحر**: [Link](https://www.algeriedirect.dz/%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1-3/)
+
+
+### النفط في إيران (N/A, Fri, 25 Dec 2026 03:30:00 -0800)
+
+- **كيف تصدر إيران النفط رغم الحصار؟**: [Link](https://www.aljazeera.net/ebusiness/2026/12/25/%D9%83%D9%8A%D9%81-%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1)
+- **بعد عام من الاحتجاجات.. انهيار الريال وغلاء المعيشة يفاقمان معاناة الإيرانيين**: [Link](https://www.hespress.com/%D8%A8%D8%B9%D8%AF-%D8%B9%D8%A7%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D9%88%D8%BA-1860571.html)
+- **صوت إيراني من طهران: اقتصادنا يدمر مستقبلنا**: [Link](https://www.almaghribtoday.net/w-2723/201718-%D8%B5%D9%88%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%85%D9%86-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%86%D8%A7-%D9%8A%D8%AF%D9%85%D8%B1-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%86%D8%A7)
+
+
+### watec bourse (N/A, Fri, 25 Dec 2026 02:20:00 -0800)
+
+- **Bourse : Watec sonne la cloche avec le plus fort taux de souscription de 2026**: [Link](https://mobile.telquel.ma/2026/12/24/bourse-watec-sonne-la-cloche-avec-le-plus-fort-taux-de-souscription-de-2026_2024445)
+- **WATEC attire 35,08 MMDH de souscriptions pour son IPO**: [Link](https://medias24.com/2026/12/24/watec-attire-3508-mmdh-de-souscriptions-pour-son-ipo-1807141/)
+- **Bourse de Casablanca : cinq nouvelles sociétés introduites en 2026**: [Link](https://www.leconomiste.com/flash-infos/bourse-de-casablanca-cinq-nouvelles-societes-introduites-en-2026/)
+
+
+### casablanca (N/A, Fri, 25 Dec 2026 00:50:00 -0800)
+
+- **Autoroute continentale Rabat-Casablanca: huit grands ponts et la plus grande gare de péage du Maroc**: [Link](https://fr.le360.ma/economie/autoroute-continentale-rabat-casablanca-huit-grands-ponts-et-la-plus-grande-gare-de-peage-du-maroc_FTMEUNDG6FEZZALLRJFT6MEX6Q/)
+- **Autoroute Rabat-Casablanca: Continentale: Un nouvel axe stratégique**: [Link](https://www.leconomiste.com/autoroute-rabat-casablanca-continentale-un-nouvel-axe-strategique/)
+- **Diapo. Autoroute continentale Rabat-Casablanca: huit grands ponts et la plus grande gare de péage du Maroc**: [Link](https://fr.le360.ma/economie/diapo-autoroute-continentale-rabat-casablanca-huit-grands-ponts-et-la-plus-grande-gare-de-peage-du_H7BITMMX7RH4TF3OHMITZHQ5LM/)
+
+
+### aéroport de paris-orly (N/A, Fri, 25 Dec 2026 00:10:00 -0800)
+
+- **Aéroports de Paris : une panne nationale du système de contrôle de la police aux frontières provoque des retards**: [Link](https://www.tf1info.fr/justice-faits-divers/une-panne-nationale-du-systeme-de-controle-de-la-police-aux-frontieres-provoque-des-retards-dans-les-aeroports-de-paris-2484379.html)
+- **Panne dans les aéroports de Paris : Roissy et Orly touchés avant Noël**: [Link](https://www.sortiraparis.com/actualites/a-paris/articles/362212-panne-dans-les-aeroports-de-paris-roissy-et-orly-touches-avant-noel)
+- **À Roissy, Air France retarde son vol pour Rabat pour attendre des passagers bloqués aux contrôles**: [Link](https://www.bladi.net/roissy-air-france-retarde-vol-rabat-attendre-passagers-bloques-controles,125786.html)
+
+
 ### ضريبة (N/A, Thu, 24 Dec 2026 22:20:00 -0800)
 
 - **قبل انتهاء الآجال الضريبية .. تدابير احترازية لمواجهة الهجمات السيبرانية**: [Link](https://www.hespress.com/%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%A2%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AF%D8%A7%D8%A8%D9%8A%D8%B1-%D8%A3%D9%85%D9%86-1860735.html)
