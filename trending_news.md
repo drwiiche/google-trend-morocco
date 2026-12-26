@@ -1,3 +1,73 @@
+### chine (N/A, Sat, 26 Dec 2026 11:30:00 -0800)
+
+- **Le Maroc et la Chine veulent cofinancer des projets de recherche scientifique**: [Link](https://medias24.com/2026/12/26/le-maroc-et-la-chine-veulent-cofinancer-des-projets-de-recherche-scientifique-1807753/)
+- **Yu Jinsong, ambassadrice de Chine au Maroc : “La Chine soutient fermement le Maroc dans la défense de ses intérêts économiques”**: [Link](https://mobile.telquel.ma/2026/12/24/yu-jinsong-ambassadrice-de-chine-au-maroc-la-chine-soutient-fermement-le-maroc-dans-la-defense-de-ses-interets-economiques_2024418)
+- **Maroc-Chine : les échanges commerciaux atteignent près de 10 milliards de dollars en neuf mois**: [Link](https://fr.hespress.com/501939-maroc-chine-les-echanges-commerciaux-atteignent-pres-de-10-milliards-de-dollars-en-neuf-mois.html)
+
+
+### newcastle – manchester city (N/A, Sat, 26 Dec 2026 11:20:00 -0800)
+
+- **Preview: Newcastle United vs Manchester City - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html)
+- **EPL Streams: Premier League Soccer 2026 Live Stream From Anywhere**: [Link](https://steady.page/en/premier-league-match/posts/66f39836-7da0-42bb-9dd3-133972e785eb)
+- **Erling Haaland starts at Newcastle: official line-ups**: [Link](https://www.tufutbolero.com/en/news/erling-haaland-starts-at-newcastle-official-line-ups-a662e1)
+
+
+### نيوكاسل يونايتد ضد مان سيتي (N/A, Sat, 26 Dec 2026 11:20:00 -0800)
+
+- **ما القنوات الناقلة لمباراة نيوكاسل ومانشستر سيتي في الدوري الإنجليزي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%86%D9%8A%D9%88%D9%83%D8%A7%D8%B3%D9%84-%D9%88%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt5a0ef6376fc28c32)
+- **بث مباشر.. مشاهدة مباراة مانشستر سيتي ونيوكاسل الآن في الدوري الإنجليزي 2027**: [Link](https://www.365scores.com/ar/news/magazine/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%88%D9%86%D9%8A%D9%88%D9%83%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D8%A7%D9%86/)
+- **الدوري الإنجليزي الممتاز**: [Link](https://football.fanpiece.com/ar/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2-c1524578.html)
+
+
+### مطر (N/A, Sat, 26 Dec 2026 11:00:00 -0800)
+
+- **ظاهرة جوية تحبس الأنفاس.. تحذير من حالة الطقس اليوم السبت**: [Link](https://www.almasryalyoum.com/news/details/4448573)
+- **الأرصاد تحذر من تقلبات جوية غداً.. أمطار ورياح مثيرة للأتربة وشبورة مائية كثيفة**: [Link](https://darelhilal.com/News/3372123.aspx)
+- **انخفاض تدريجي بالحرارة وأمطار الإثنين.. طقس 6 أيام مقبلة**: [Link](https://www.mobtada.com/egypt/1682368/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%AA%D8%AF%D8%B1%D9%8A%D8%AC%D9%8A-%D8%A8%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-%D8%B7%D9%82%D8%B3-6-%D8%A3%D9%8A%D8%A7%D9%85-%D9%85%D9%82%D8%A8%D9%84%D8%A9)
+
+
+### codm vs mas (N/A, Sat, 26 Dec 2026 10:40:00 -0800)
+
+- **Fez-Meknes Derby Tonight: Kickoff Time and Broadcast Details for COD Meknes vs Maghreb de Fes**: [Link](https://fesnews.media/324393/fez-meknes-derby-codm-mas-kickoff-broadcast-dec26-2026/)
+- **Title race and narrowing the gap ignite the 'Saïss derby' between Codem and MAS**: [Link](https://www.elbotola.com/en/article/2026-12-26-14-54-173.html)
+- **COD Meknes vs Maghreb Fez: Saiss Derby Preview and Where to Watch**: [Link](https://www.moroccoworldnews.com/2026/12/352998/cod-meknes-vs-maghreb-fez-saiss-derby-preview-and-where-to-watch/)
+
+
+### المغرب التطواني ضد الجيش الملكي (N/A, Sat, 26 Dec 2026 10:10:00 -0800)
+
+- **البطولة: الجيش الملكي يرتقي إلى الوصافة مؤقتا بانتصاره على المغرب التطواني – اليوم 24**: [Link](https://alyaoum24.com/2067334.html)
+- **الإستئناف ينقذ التطواني من الويكلو النافذ.. والغرامة تبقى ثابتة**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D9%8A%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%A7%D9%86%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D9%8A%D9%83%D9%84%D9%88-%D8%A7%D9%84/)
+- **21 لاعبا في قائمة الجيش الملكي لمواجهة المغرب التطواني**: [Link](https://www.elbotola.com/article/2026-12-25-21-30-464.html)
+
+
+### fernando hierro (N/A, Sat, 26 Dec 2026 09:40:00 -0800)
+
+- **Mundial 2030: tras amenazar con retirarse, el PP de Feijóo responsabiliza a Sánchez del riesgo de que la final se juegue en Marruecos**: [Link](https://es.le360.ma/deportes/mundial-2030-tras-amenazar-con-retirarse-el-pp-de-feijoo-responsabiliza-a-sanchez-del-riesgo-de-que_JJVFYKYHRJC3XJ5MHVBKRGKN6A/)
+- **Marruecos acelera su ofensiva hacia el Mundial 2030**: [Link](https://www.marca.com/futbol/mundial/2026/12/25/marruecos-acelera-ofensiva-mundial-2030.html)
+- **La final del Mundial 2030 deja de ser un asunto español: “Marruecos no es el enemigo”**: [Link](https://es.rue20.com/2026/12/26/la-final-del-mundial-2030-deja-de-ser-un-asunto-espanol-marruecos-no-es-el-enemigo/)
+
+
+### هال سيتي ضد ليفربول (N/A, Sat, 26 Dec 2026 09:10:00 -0800)
+
+- **ما القنوات الناقلة لمباراة هال سيتي وليفربول في الدوري الإنجليزي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%88%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt3ea39933133e576d)
+- **بطولة إنكلترا: إيراولا ينشد الاستقرار في نتائج ليفربول**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261224-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%88%D9%84%D8%A7-%D9%8A%D9%86%D8%B4%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D9%81%D9%8A-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84)
+- **من يتفوق تاريخيًا؟ أرقام تكشف حصيلة مواجهات ليفربول وهال سيتي**: [Link](https://www.arrajol.com/content/411799/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%85%D9%86-%D9%8A%D8%AA%D9%81%D9%88%D9%82-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D9%8B%D8%A7%D8%9F-%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D8%AA%D9%83%D8%B4%D9%81-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%88%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A)
+
+
+### harry potter hbo max (N/A, Sat, 26 Dec 2026 09:10:00 -0800)
+
+- **‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts**: [Link](https://www.nytimes.com/2026/12/26/arts/television/harry-potter-and-the-philosophers-stone-premiere-recap.html)
+- **J.K. Rowling Issues Bold Reaction to New ‘Harry Potter’ Series**: [Link](https://www.imdb.com/news/ni66168468/?ref_=nwc_art_perm)
+- **Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable**: [Link](https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review)
+
+
+### جمال السلامي (N/A, Sat, 26 Dec 2026 09:10:00 -0800)
+
+- **بعد غياب دام 56 يوما.. عودة نجم مغربي تمنح جمال سلامي دفعة قوية في الفتح**: [Link](https://ar.sport.le360.ma/football/botola/UWFTAJZJIJF7VJTUSNTO4KSTZE/)
+- **سعدان يعود لتدريبات الفتح السعودي**: [Link](https://www.hesport.com/%D8%B3%D8%B9%D8%AF%D8%A7%D9%86-%D9%8A%D8%B9%D9%88%D8%AF-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%AA%D8%AD-%D8%A8%D8%B9%D8%AF-%D8%BA%D9%8A%D8%A7%D8%A8-%D8%B7%D9%88%D9%8A-464913.html)
+- **عودة سعدان هل تريح جمال السلامي؟**: [Link](https://www.almountakhab.com/node/13234526)
+
+
 ### إسماعيل صيباري (N/A, Sat, 26 Dec 2026 08:00:00 -0800)
 
 - **الصيباري يعود إلى التدرب بالكرة.. وكومباني يترقب عودته في يناير أو فبراير**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B5%D9%8A%D8%A8%D8%A7%D8%B1%D9%8A-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D8%A8-%D8%A8%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D9%88%D9%83%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8-%D8%B9%D9%88%D8%AF%D8%AA%D9%87-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A3%D9%88-%D9%81%D8%A8%D8%B1%D8%A7%D9%8A%D8%B1/29499)
