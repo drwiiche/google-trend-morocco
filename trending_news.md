@@ -1,3 +1,50 @@
+### caf (N/A, Sat, 26 Dec 2026 01:30:00 -0800)
+
+- **Mamelodi Sundowns: The R430 million business of conquering Africa and the world**: [Link](https://www.ewn.co.za/mamelodi-sundowns-the-r430-million-business-of-conquering-africa-and-the-world/)
+- **2026 in review | Miguel Cardoso’s year: Champions League glory and a historic global final for Sundowns**: [Link](https://thenational.co.za/sport/2026-12-24-2026-in-review-miguel-cardoso-s-year-champions-league-glory-and-a-historic-global-final-for-sundowns/)
+- **Sundowns 2026: African title and a final against PSG · SNA**: [Link](https://sportnewsafrica.com/en/news/sundowns-african-champions-intercontinental-final-psg/)
+
+
+### akhbarona (N/A, Fri, 25 Dec 2026 23:10:00 -0800)
+
+
+
+
+### إسبانيا (N/A, Fri, 25 Dec 2026 22:40:00 -0800)
+
+- **عريضة تواجه ضغوط نهائي المونديال**: [Link](https://www.hespress.com/%D8%B9%D8%B1%D9%8A%D8%B6%D8%A9-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%B6%D8%BA%D9%88%D8%B7-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-1861420.html)
+- **فرناندو هييرو يشيد بملف المغرب ويبرز أحقيته في استضافة نهائي مونديال 2030**: [Link](https://radiomars.ma/%D9%81%D8%B1%D9%86%D8%A7%D9%86%D8%AF%D9%88-%D9%87%D9%8A%D9%8A%D8%B1%D9%88-%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D9%85%D9%84%D9%81-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D9%8A%D8%A8%D8%B1%D8%B2-%D8%A3/)
+- **نهائي مونديال 2030 يقترب من المغرب.. إسبانيا تعترف: الكفة ليست في صالحنا**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%86%D9%87%D8%A7%D9%8A%D9%94%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2030-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8--%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D8%AA%D8%B1%D9%81-%D8%A7%D9%84%D9%83%D9%81%D8%A9-%D9%84%D9%8A%D8%B3%D8%AA-%D9%81%D9%8A-%D8%B5%D8%A7%D9%84%D8%AD%D9%86%D8%A7/blt45319a3e1976954d)
+
+
+### سرقة (N/A, Fri, 25 Dec 2026 22:30:00 -0800)
+
+- **القبض على ميكانيكي تخصص في سرقة «رداتير» السيارات بمدينة نصر**: [Link](https://gate.ahram.org.eg/News/6039922.aspx)
+- **ضبط ميكانيكي بتهمة سرقة ردياتيرات السيارات المتوقفة ويبيعها لتاجر خردة في مدينة نصر**: [Link](https://www.almasryalyoum.com/news/details/4448821)
+- **ضبط ميكانيكي تخصص في سرقة ردياتيرات السيارات بمدينة نصر**: [Link](https://www.elbalad.news/7231885)
+
+
+### نقابة (N/A, Fri, 25 Dec 2026 22:30:00 -0800)
+
+- **“السبت عطلة و18 ساعة تدريس”.. نقابة تعليمية تضع 4 مطالب على طاولة بنعبد الله**: [Link](https://al3omk.com/1222304.html)
+- **“آشكاين” تكشف مخرجات الاجتماع الأخير بين نقابات التعليم ووزارة التربية**: [Link](https://www.achkayen.com/715314/.html)
+- **تعويضات وسحب عقوبات .. أبرز مخرجات اجتماع وزارة التربية والنقابات**: [Link](https://www.hespress.com/%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D8%A7%D8%AA-%D9%88%D8%B3%D8%AD%D8%A8-%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%85%D8%AE%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7-1858314.html)
+
+
+### درك (N/A, Fri, 25 Dec 2026 22:00:00 -0800)
+
+- **الزي النظامي يورط شابا نواحي الجديدة**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B2%D9%8A-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%D9%8A-%D9%8A%D9%88%D8%B1%D8%B7-%D8%B4%D8%A7%D8%A8%D8%A7-%D9%86%D9%88%D8%A7%D8%AD%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-1861423.html)
+- **بعدما أوهم والديه بأنه ضابط في الدرك.. الإرتباك وغياب الشار...**: [Link](https://kech24.com/%D8%A8%D8%B9%D8%AF%D9%85%D8%A7-%D8%A3%D9%88%D9%87%D9%85-%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%87-%D8%A8%D8%A3%D9%86%D9%87-%D8%B6%D8%A7%D8%A8%D8%B7-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D8%B1%D9%83-%D8%A7%D9%84%D8%A5%D8%B1%D8%AA%D8%A8%D8%A7%D9%83-%D9%88%D8%BA%D9%8A%D8%A7%D8%A8-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%8A%D8%B3%D9%82%D8%B7%D8%A7%D9%86-%D9%85%D9%86%D8%AA%D8%AD%D9%84-%D8%B5%D9%81%D8%A9.html)
+- **انتحل صفة ضابط بالدرك الملكي وأوهم أسرته بالتحاقه بالجهاز.. شاب يسقط في قبضة الدرك بالجديدة**: [Link](https://casaoui.ma/1498072184.html)
+
+
+### teddy riner (N/A, Fri, 25 Dec 2026 17:50:00 -0800)
+
+- **« Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à Saint-Ouen**: [Link](https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen)
+- **La vidéo de la bagarre que Teddy Riner assure avoir arrêtée en pleine rue entre deux hommes**: [Link](https://rmcsport.bfmtv.com/judo/la-video-de-la-bagarre-que-teddy-riner-assure-avoir-arretee-en-pleine-rue-entre-deux-hommes_AV-202612250232.html)
+- **"AQABABE"**: [Link](https://atlantico.fr/explore/tag/aqababe)
+
+
 ### rappeur maes (N/A, Fri, 25 Dec 2026 15:50:00 -0800)
 
 - **Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison**: [Link](https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html)
