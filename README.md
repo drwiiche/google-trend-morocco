@@ -1,3 +1,31 @@
+### rappeur maes (N/A, Fri, 25 Dec 2026 15:50:00 -0800)
+
+- **Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison**: [Link](https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html)
+- **Le rappeur Maes de nouveau arrêté au Maroc à la demande de la justice française**: [Link](https://www.yabiladi.com/articles/details/211628/rappeur-maes-nouveau-arrete-maroc.html)
+- **Le rappeur Maes de nouveau interpellé à Marrakech, un mois après sa libération de prison**: [Link](https://mobile.telquel.ma/instant-t/2026/12/25/le-rappeur-maes-de-nouveau-interpelle-a-marrakech-un-mois-apres-sa-liberation-de-prison_2024851/)
+
+
+### lakers – 76ers (N/A, Fri, 25 Dec 2026 15:40:00 -0800)
+
+- **LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup**: [Link](https://apnews.com/article/lebron-bronny-lakers-76ers-40e0a9f5cfe681cf467e7e4b54dd42e4)
+- **TST Images: 76ers defeat Lakers, 126-104, at Crypto.com Arena**: [Link](https://sports.yahoo.com/nba/articles/tst-images-76ers-defeat-lakers-010847309.html)
+- **“History being made on Christmas Day” – LeBron and Bronny James become first father and son to face off in NBA**: [Link](https://www.basketballnetwork.net/latest-news/lebron-and-bronny-james-become-first-father-and-son-to-face-off-in-nba)
+
+
+### rkia bensaid (N/A, Fri, 25 Dec 2026 14:50:00 -0800)
+
+- **Rkia Bensaid nouvelle DG d'Eqdom - Médias24 - Numéro un de l'information économique marocaine**: [Link](https://medias24.com/2026/12/25/eqdom-nomme-rkia-bensaid-directrice-generale-1807466/)
+- **Rkia Bensaid quitte l’univers industriel pour prendre la tête d’Eqdom**: [Link](https://www.lenouvelliste.ma/rkia-bensaid-quitte-lunivers-industriel-pour-prendre-la-tete-deqdom/)
+- **EQDOM : Rkia BENSAID nommée directrice générale**: [Link](https://boursenews.ma/article/actualite/EQDOM-Rkia-BENSAID-nommee-directrice-generale)
+
+
+### ziyech (N/A, Fri, 25 Dec 2026 13:30:00 -0800)
+
+- **Hakim Ziyech’s Camp Denies Links With Belarus Move**: [Link](https://www.moroccoworldnews.com/2026/12/352951/hakim-ziyechs-camp-denies-links-with-belarus-move/)
+- **Hakim Ziyech Linked With ML Vitebsk Amid Botafogo Uncertainty**: [Link](https://www.moroccoworldnews.com/2026/12/352801/hakim-ziyech-linked-with-ml-vitebsk-amid-botafogo-uncertainty/)
+- **Ziyech a candidate for a new experience in the Belarusian League**: [Link](https://www.elbotola.com/en/article/2026-12-25-00-45-890.html)
+
+
 ### salmane ben abdelaziz al saoud (N/A, Fri, 25 Dec 2026 13:50:00 -0800)
 
 
