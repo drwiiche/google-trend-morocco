@@ -1,3 +1,73 @@
+### إسماعيل صيباري (N/A, Sat, 26 Dec 2026 08:00:00 -0800)
+
+- **الصيباري يعود إلى التدرب بالكرة.. وكومباني يترقب عودته في يناير أو فبراير**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B5%D9%8A%D8%A8%D8%A7%D8%B1%D9%8A-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D8%A8-%D8%A8%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D9%88%D9%83%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8-%D8%B9%D9%88%D8%AF%D8%AA%D9%87-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A3%D9%88-%D9%81%D8%A8%D8%B1%D8%A7%D9%8A%D8%B1/29499)
+- **إسماعيل صيباري يقترب من العودة والكرة تداعب قدميه من جديد**: [Link](https://inews.ma/article/8878558-%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%20%D8%B5%D9%8A%D8%A8%D8%A7%D8%B1%D9%8A%20%D9%8A%D9%82%D8%AA%D8%B1%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9%20%D9%88%D8%A7%D9%84%D9%83%D8%B1%D8%A9%20%D8%AA%D8%AF%D8%A7%D8%B9%D8%A8%20%D9%82%D8%AF%D9%85%D9%8A%D9%87%20%D9%85%D9%86%20%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8)
+- **الأنباء السيئة تحاصر كومباني.. وصيباري الاستثناء الوحيد**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D9%94%D9%86%D8%A8%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%8A%D9%8A%D9%94%D8%A9-%D8%AA%D8%AD%D8%A7%D8%B5%D8%B1-%D9%83%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A--%D9%88%D8%B5%D9%8A%D8%A8%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF/bltc20017760de7c136)
+
+
+### توتنهام ضد بورنموث (N/A, Sat, 26 Dec 2026 07:20:00 -0800)
+
+- **استبعاد مفاجئ لعمر مرموش.. ومدرب توتنهام يكشف السبب**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AF%D9%8A-%D8%B2%D9%8A%D8%B1%D8%A8%D9%8A-%D8%B9%D9%86-%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB-%D8%AD%D8%A7%D9%84%D8%AA%D9%87-%D8%BA%D9%8A%D8%B1-%D8%AC%D9%8A%D8%AF%D8%A9/blt35196d91c7e8a2e1)
+- **توتنهام هوتسبير يسعى للعودة للانتصارات في مواجهة بورنموث**: [Link](https://akhbarelyom.com/news/newdetails/4928908/1/%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%87%D9%88%D8%AA%D8%B3%D8%A8%D9%8A%D8%B1-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%84%D9%84%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81)
+- **القنوات الناقلة لمباراة توتنهام وبورنموث بث مباشر الآن في الدوري الإنجليزي 2026 2027 والموعد والتشكيل**: [Link](https://www.cairo24.com/2554301)
+
+
+### fulham – brighton (N/A, Sat, 26 Dec 2026 07:10:00 -0800)
+
+- **Pre-Brighton Press Conference**: [Link](https://www.fulhamfc.com/news/2026/december/24/pre-brighton-press-conference/)
+- **Two months without a win for Arbeloa**: [Link](https://www.besoccer.com/new/two-months-without-a-win-for-arbeloa-1449397)
+- **Pascal Gross to score or assist at Fulham: A Boxing Day 27/20 (2.35) form bet**: [Link](https://footballwhispers.com/blog/pascal-gross-to-score-or-assist-at-fulham/)
+
+
+### ipswich town – brentford (N/A, Sat, 26 Dec 2026 06:40:00 -0800)
+
+- **Tottenham Hotspur vs Bournemouth: Premier League preview, team news, stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/cm3vvkx4l22xt)
+- **Ipswich vs Brentford LIVE! Premier League match updates, team news and score**: [Link](https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score)
+- **OFFICIAL: African Coach To Manage Premier League Team**: [Link](https://www.soccerladuma.co.za/international/english-premier-league/sone-aluko-becomes-first-african-manager-in-premier-league)
+
+
+### zeturf (N/A, Sat, 26 Dec 2026 06:40:00 -0800)
+
+- **Quinté du samedi 26 décembre à Paris-Vincennes : « Il a quelque chose d’inné », Raphaël Vilault va être sacré meilleur apprenti de France**: [Link](https://www.leparisien.fr/sports/hippisme/quinte-du-samedi-26-decembre-a-paris-vincennes-il-a-quelque-chose-dinne-raphael-vilault-va-etre-sacre-meilleur-apprenti-de-france-25-12-2026-7TUVATAUBFGUTMO26ZGB634SK4.php)
+- **Pronostic turf du samedi 26 décembre : nos 3 favoris en Simple Placé**: [Link](https://www.ruedesjoueurs.com/turf/pronostic-turf/pronostics-quinte/75524-pronostic-turf-du-samedi-26-decembre-nos-3-favoris-en-simple-place.html)
+- **Samedi à Vincennes : analyse et conseil de jeu du Prix Jules Lemonnier**: [Link](https://www.equidia.fr/articles/pour-preparer-vos-paris/samedi-a-vincennes-analyse-et-conseil-de-jeu-du-prix-jules-lemonnier)
+
+
+### everton – sunderland (N/A, Sat, 26 Dec 2026 06:30:00 -0800)
+
+- **Preview: Everton vs. Sunderland - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html)
+- **+$$%EPL Streams: Premier League Soccer Live Stream From Anywhere**: [Link](https://steady.page/en/livetv/posts/1de8131f-466b-4ccc-a579-fd12ca287250?tgxw)
+- **Everton Team News for Sunderland**: [Link](https://dave.sport/news/everton-vs-sunderland-confirmed-line-ups/)
+
+
+### tottenham – bournemouth (N/A, Sat, 26 Dec 2026 06:20:00 -0800)
+
+- **Confirmed line-ups | Spurs vs AFC Bournemouth**: [Link](https://www.tottenhamhotspur.com/news/1272206/confirmed-line-ups-spurs-vs-afc-bournemouth-premier-league-december-2026)
+- **Van de Ven and 72.6-mile Tottenham teammate among trio who should be axed vs Bournemouth**: [Link](https://www.footballinsider247.com/tottenham-hotspur/van-de-ven-and-726-mile-tottenham-teammate-among-trio-who-should-be-axed-vs-bournemouth)
+- **WATCH!lLIVE AFC Bournemouth vs Tottenham Hotspur Live Free Score Updates, Stats and EPL Play-by-Play 2026**: [Link](https://steady.page/en/allsports/posts/5dc38ca3-4cca-4d31-85c8-1123fa625f8e)
+
+
+### impôt (N/A, Sat, 26 Dec 2026 06:10:00 -0800)
+
+- **La DGI détaille les nouvelles mesures fiscales de la loi de finances 2027**: [Link](https://medias24.com/2026/12/24/la-dgi-detaille-les-nouvelles-mesures-fiscales-de-la-loi-de-finances-2027-1807182/)
+- **n°1360. Impôts 2027 : la DGI détaille la baisse de l’IR et la régularisation du cash**: [Link](https://ledesk.ma/enclair/impots-2027-la-dgi-detaille-la-baisse-de-lir-et-la-regularisation-du-cash/)
+- **Cimentiers, pétroliers : combien va leur coûter l’IS à 40 % ?**: [Link](https://mobile.telquel.ma/2026/12/25/cimentiers-petroliers-combien-va-leur-couter-lis-a-40_2024605)
+
+
+### أصالة (N/A, Sat, 26 Dec 2026 05:20:00 -0800)
+
+- **"بالصوت والصورة".. أصالة تعتذر للجمهور وتوضح حقيقة فيديو محمد منير**: [Link](https://www.alarabiya.net/arab-and-world/egypt/2026/12/26/%D8%A7%D8%B5%D8%A7%D9%84%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B0%D8%B1-%D9%84%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D9%88%D8%AA%D9%88%D8%B6%D8%AD-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1)
+- **"شبكات".. جدل بشأن وقف أغاني أصالة في مصر ونقابيون يحلقون رؤوسهم بكوريا**: [Link](https://www.aljazeera.net/video/networks/2026/12/24/%D8%B4%D8%A8%D9%83%D8%A7%D8%AA-%D8%AC%D8%AF%D9%84-%D8%AD%D9%88%D9%84-%D9%88%D9%82%D9%81-%D8%A3%D8%BA%D8%A7%D9%86%D9%8A-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1)
+- **مدونة اليوم - هند الإرياني: لسانك حصانك**: [Link](https://www.mc-doualiya.com/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D8%AF%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261225-%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%A5%D8%B1%D9%8A%D8%A7%D9%86%D9%8A-%D9%84%D8%B3%D8%A7%D9%86%D9%83-%D8%AD%D8%B5%D8%A7%D9%86%D9%83)
+
+
+### أستون فيلا ضد ليدز (N/A, Sat, 26 Dec 2026 04:50:00 -0800)
+
+- **بالفيديو: على بُعد 30 مترًا.. لاعب ليدز يسجل أغرب هدفي عكسي في "البوكسينج داي"**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B9%D9%84%D9%89-%D8%A8%D9%8F%D8%B9%D8%AF-30-%D9%85%D8%AA%D8%B1%D9%8B%D8%A7--%D9%84%D8%A7%D8%B9%D8%A8-%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D8%B3%D8%AC%D9%84-%D8%A7%D9%94%D8%BA%D8%B1%D8%A8-%D9%87%D8%AF%D9%81%D9%8A-%D8%B9%D9%83%D8%B3%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%88%D9%83%D8%B3%D9%8A%D9%86%D8%AC-%D8%AF%D8%A7%D9%8A/blt785d4aef8dc6f856)
+- **بطولة إنكلترا: أستون فيلا يواصل سلسلة اللاهزيمة وهدية من البلغاري غرويف في الـ "بوكسينغ داي"**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261226-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%84%D9%84%D8%A7%D9%87%D8%B2%D9%8A%D9%85%D8%A9-%D9%88%D9%87%D8%AF%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%BA%D8%A7%D8%B1%D9%8A-%D8%BA%D8%B1%D9%88%D9%8A%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D9%80-%D8%A8%D9%88%D9%83%D8%B3%D9%8A%D9%86%D8%BA-%D8%AF%D8%A7%D9%8A)
+- **شاهد.. لاعب ليدز يصدم جماهيره بهدف كارثي في مرماه (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/26/%D9%84%D9%8A%D8%AF%D8%B2-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D8%A5%D9%8A%D9%84%D9%8A%D8%A7-%D8%BA%D8%B1%D9%88%D9%8A%D9%81-%D8%A8%D9%84%D8%BA%D8%A7%D8%B1%D9%8A)
+
+
 ### caf (N/A, Sat, 26 Dec 2026 01:30:00 -0800)
 
 - **Mamelodi Sundowns: The R430 million business of conquering Africa and the world**: [Link](https://www.ewn.co.za/mamelodi-sundowns-the-r430-million-business-of-conquering-africa-and-the-world/)
