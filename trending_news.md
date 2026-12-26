@@ -1,3 +1,38 @@
+### جنات (N/A, Sat, 26 Dec 2026 15:20:00 -0800)
+
+- **نقابة تمنع جنات من الغناء في مصر**: [Link](https://www.hespress.com/%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%AA%D9%85%D9%86%D8%B9-%D8%AC%D9%86%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-1862060.html)
+- **إيقاف أصالة وجنات عن الغناء في مصر على خلفية أزمة محمد منير**: [Link](https://www.aljazeera.net/arts/2026/12/26/%D9%85%D9%86%D8%B9-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D9%88%D8%AC%D9%86%D8%A7%D8%AA-%D9%85%D8%A4%D9%82%D8%AA%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1)
+- **قرار بمنع أصالة وجنات من العمل أو الغناء في مصر**: [Link](https://www.alarabiya.net/arab-and-world/egypt/2026/12/26/%D9%85%D9%86%D8%B9-%D8%A7%D8%B5%D9%84%D8%A9-%D9%88%D8%AC%D9%86%D8%A7%D8%AA)
+
+
+### ayyoub bouaddi (N/A, Sat, 26 Dec 2026 14:10:00 -0800)
+
+- **Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error**: [Link](https://www.bbc.com/sport/football/live/cm200679g4e5t)
+- **Newcastle United 1-2 Manchester City: Premier League – as it happened**: [Link](https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live)
+- **Preview: Newcastle United vs Manchester City - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html)
+
+
+### دينامو بوخارست (N/A, Sat, 26 Dec 2026 14:10:00 -0800)
+
+- **بلعروش يثير الجدل في "بوخارست"**: [Link](https://www.hespress.com/%D8%A8%D9%84%D8%B9%D8%B1%D9%88%D8%B4-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D9%81%D9%8A-%D8%A8%D9%88%D8%AE%D8%A7%D8%B1%D8%B3%D8%AA-1861986.html)
+- **غموض يلفّ إصابة علاء بلعروش مع دينامو بوخارست**: [Link](https://radiomars.ma/%D8%BA%D9%85%D9%88%D8%B6-%D9%8A%D9%84%D9%81%D9%91-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B9%D9%84%D8%A7%D8%A1-%D8%A8%D9%84%D8%B9%D8%B1%D9%88%D8%B4-%D9%85%D8%B9-%D8%AF%D9%8A%D9%86%D8%A7%D9%85%D9%88-%D8%A8/)
+- **تقارير رومانية متضاربة بشأن إصابة بلعروش.. شهران من الغياب أم مجرد تقلص عضلي؟**: [Link](https://sports.lematin.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%AA%D8%B6%D8%A7%D8%B1%D8%A8%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A8%D9%84%D8%B9%D8%B1%D9%88%D8%B4-%D8%B4%D9%87%D8%B1%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D9%8A%D8%A7%D8%A8-%D8%A3%D9%85-%D9%85%D8%AC%D8%B1%D8%AF-%D8%AA%D9%82%D9%84%D8%B5-%D8%B9%D8%B6%D9%84%D9%8A/29483)
+
+
+### man city (N/A, Sat, 26 Dec 2026 12:50:00 -0800)
+
+- **Tony Pulis column: Manchester City's Donnarumma problem**: [Link](https://www.bbc.com/sport/football/articles/cm4gg503g18yo)
+- **40 errors leading to goals throughout his career: A worrying figure for Donnarumma after his blunder against Newcastle**: [Link](https://www.elbotola.com/en/article/2026-12-26-23-09-850.html)
+- **Enzo Maresca avoided this headache at Chelsea but walked straight into it at Man City**: [Link](https://theprideoflondon.com/enzo-maresca-avoided-this-headache-at-chelsea-but-walked-straight-into-it-at-man-city)
+
+
+### cod meknès – mas fès (N/A, Sat, 26 Dec 2026 11:50:00 -0800)
+
+- **Botola Pro Inwi: le CODM et le MAS se neutralisent dans le derby de Saïss**: [Link](https://radiomars.ma/fr/?p=9820)
+- **Botola : le derby du Saïss en tête d’affiche de la 12e journée**: [Link](https://lematin.ma/sports/botola-le-derby-du-saiss-en-tete-daffiche-de-la-12e-journee/383123)
+- **Botola Pro Inwi: le CODM et le MAS dos à dos**: [Link](https://sport.le360.ma/football/botola/botola-pro-inwi-le-codm-et-le-mas-dos-a-dos_R6UZSDAWJFAHLLKZ2BUBZVKBWA/)
+
+
 ### chine (N/A, Sat, 26 Dec 2026 11:30:00 -0800)
 
 - **Le Maroc et la Chine veulent cofinancer des projets de recherche scientifique**: [Link](https://medias24.com/2026/12/26/le-maroc-et-la-chine-veulent-cofinancer-des-projets-de-recherche-scientifique-1807753/)
