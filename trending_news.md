@@ -1,3 +1,68 @@
+### ترتيب الدوري الانجليزي (N/A, Sun, 27 Dec 2026 12:50:00 -0800)
+
+- **ترتيب الدوري الإنجليزي دون أخطاء الفار.. مَن المستفيد الأكبر ومن الأكثر تضررا؟**: [Link](https://www.aljazeera.net/sport/2026/12/26/%D9%81%D8%A7%D8%B1-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A)
+- **ليفربول يتراجع 5 مراكز.. كيف يبدو جدول الدوري الإنجليزي دون أخطاء VAR؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-5-%D9%85%D8%B1%D8%A7%D9%83%D8%B2--%D9%83%D9%8A%D9%81-%D9%8A%D8%A8%D8%AF%D9%88-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%AF%D9%88%D9%86-%D8%A7%D9%94%D8%AE%D8%B7%D8%A7%D8%A1-var/bltd2e34f63659e1642)
+- **هل تراجع مستوى الدوري الانكليزي؟ | حفيظ دراجي**: [Link](https://www.alquds.co.uk/%D9%87%D9%84-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A%D8%9F/)
+
+
+### classement premier league (N/A, Sun, 27 Dec 2026 12:50:00 -0800)
+
+- **Premier League : Manchester United succombe au retour en grâce de Marcus Rashford !**: [Link](https://www.footmercato.net/a7638647764945537324-premier-league-manchester-united-succombe-au-retour-en-grace-de-marcus-rashford)
+- **Manchester United - Nottingham Forest en direct - Premier League : Football Scores & Résultats - 27/12/2026**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/manchester-united-nottingham-forest_mtc21883009/live.shtml)
+- **Vainqueur de Nottingham Forest, Manchester United quitte la dernière place et sort provisoirement de la zone rouge en Premier League**: [Link](https://www.lequipe.fr/Football/Actualites/Vainqueur-de-nottingham-forest-manchester-united-quitte-la-derniere-place-et-sort-provisoirement-de-la-zone-rouge-en-premier-league/1753419)
+
+
+### wydad ac (N/A, Sun, 27 Dec 2026 11:30:00 -0800)
+
+- **Pronostic Wydad AC - HUS Agadir, Botola Pro - 27/12/2026**: [Link](https://www.sportytrader.com/pronostics/wac-casablanca-hus-agadir-396432/)
+- **Nasri Nabi apporte des changements au onze du Wydad Athletic Club face au Hassania d'Agadir**: [Link](https://www.elbotola.com/fr/article/2026-12-27-17-13-940.html)
+- **Benrqia arbitre le match Wydad Casablanca contre H… | Yalla Shoot**: [Link](https://www.ysscores.com/fr/news/14134792/benrqia-arbitre-le-match-wydad-casablanca-contre-hassania-dagadir)
+
+
+### الدوري المغربي (N/A, Sun, 27 Dec 2026 11:10:00 -0800)
+
+- **بهدفين مقابل هدف واحد .. أمل تزنيت يذيق الرجاء الرياضي مرارة الهزيمة**: [Link](https://www.hespress.com/%D8%A8%D9%87%D8%AF%D9%81%D9%8A%D9%86-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%AF%D9%81-%D9%88%D8%A7%D8%AD%D8%AF-%D8%A3%D9%85%D9%84-%D8%AA%D8%B2%D9%86%D9%8A%D8%AA-%D9%8A%D8%B0%D9%8A%D9%82-%D8%A7-1862491.html)
+- **ما القنوات الناقلة لمباراة أمل تزنيت والرجاء في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%94%D9%85%D9%84-%D8%AA%D8%B2%D9%86%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt87ca7af953cb01a7)
+- **لاعبو الرجاء وأمل تيزنيت يؤدون الصلاة في ملعب البشير قبل صافرة البداية (فيديو)**: [Link](https://www.aljazeera.net/sport/2026/12/27/%D8%B5%D9%84%D8%A7%D8%A9-%D9%84%D8%A7%D8%B9%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D8%A3%D9%85%D9%84-%D8%AA%D9%8A%D8%B2%D9%86%D9%8A%D8%AA)
+
+
+### widad (N/A, Sun, 27 Dec 2026 10:50:00 -0800)
+
+- **Botola : Résultats et suite du programme de la 12e journée**: [Link](https://fr.hespress.com/501977-botola-resultats-et-suite-du-programme-de-la-12e-journee.html)
+- **Botola Pro Inwi: le Kawkab Marrakech s’empare provisoirement du fauteuil de leader**: [Link](https://radiomars.ma/fr/?p=9787)
+- **Safri en colère contre les insultes de certains supporters : « C'est une honte d'entendre ces mots grossiers »**: [Link](https://www.elbotola.com/fr/article/2026-12-26-11-26-650.html)
+
+
+### wac vs (N/A, Sun, 27 Dec 2026 10:50:00 -0800)
+
+- **Derby Raja - Wac : à force de restrictions, le football tue sa plus belle fête**: [Link](https://medias24.com/2026/12/23/derby-raja-wac-a-force-de-restrictions-le-football-tue-sa-plus-belle-fete-1806771/)
+- **Football : les ultras du Raja et du Wydad annoncent le boycott des deux derbys de Casablanca**: [Link](https://mobile.telquel.ma/instant-t/2026/12/23/les-ultras-du-raja-et-du-wydad-annoncent-le-boycott-des-deux-derbys-de-casablanca_2024163/)
+- **Botola: retour sur la victoire du Raja face au Wydad**: [Link](https://www.lesiteinfo.com/sport/689692-botola-retour-sur-la-victoire-du-raja-face-au-wydad.html)
+
+
+### يونس ابن طالب (N/A, Sun, 27 Dec 2026 10:50:00 -0800)
+
+- **نجم مغربي الأصل يثير اهتمام الإنجليز**: [Link](https://www.hespress.com/%D9%86%D8%AC%D9%85-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%B5%D9%84-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2-1862398.html)
+- **موهبة مغربية الأصل تقترب من الدوري الإنجليزي؟**: [Link](https://sabahagadir.ma/505337.html)
+
+
+### arryadia (N/A, Sun, 27 Dec 2026 10:40:00 -0800)
+
+
+
+
+### botola (N/A, Sun, 27 Dec 2026 10:30:00 -0800)
+
+- **Wydad Fez lose 1–0 to Ittihad Khemisset in Botola 2 matchweek 14**: [Link](https://fesnews.media/324466/wydad-fes-ittihad-khemisset-botola-2-december-2026/)
+
+
+### wydad (N/A, Sun, 27 Dec 2026 10:30:00 -0800)
+
+- **Pronostic Widad Témara - Ittihad Tanger, Botola Pro - 27/12/2026**: [Link](https://www.sportytrader.com/pronostics/widad-sportive-tamara-ittihad-tanger-396365/)
+- **Botola Pro D1 : Le Wydad de Témara et l’Ittihad de Tanger se neutralisent (1-1)**: [Link](https://www.medi1news.com/fr/article/421142.html)
+- **Widad Témara - Ittihad Tanger : statistiques et données du match**: [Link](https://betmines.com/fr/matchs/pronostics-widad-temara-ittihad-tanger_19920236)
+
+
 ### algérie (N/A, Sun, 27 Dec 2026 07:50:00 -0800)
 
 - **L'Expression: Nationale - Alger au cœur du jeu régional**: [Link](https://www.lexpressiondz.com/nationale/alger-au-coeur-du-jeu-regional-412643)
