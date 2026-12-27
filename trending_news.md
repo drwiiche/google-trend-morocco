@@ -1,3 +1,10 @@
+### classement newcastle united football club – manchester city (N/A, Sat, 26 Dec 2026 14:20:00 -0800)
+
+- **Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error**: [Link](https://www.bbc.com/sport/football/live/cm200679g4e5t)
+- **Newcastle vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream**: [Link](https://www.skysports.com/football/live-blog/13626773/newcastle-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream)
+- **Manchester City return with a win from Newcastle’s ground and continue chasing top spot**: [Link](https://www.elbotola.com/en/article/2026-12-26-22-09-489.html)
+
+
 ### جنات (N/A, Sat, 26 Dec 2026 15:20:00 -0800)
 
 - **نقابة تمنع جنات من الغناء في مصر**: [Link](https://www.hespress.com/%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%AA%D9%85%D9%86%D8%B9-%D8%AC%D9%86%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-1862060.html)
