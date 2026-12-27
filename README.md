@@ -1,3 +1,43 @@
+### محاكمة (N/A, Sun, 27 Dec 2026 00:50:00 -0800)
+
+
+
+
+### خروف (N/A, Sat, 26 Dec 2026 23:10:00 -0800)
+
+- **حكم يرفض استرجاع ثمن "خروف نافق" بالجديدة**: [Link](https://www.hespress.com/%D8%AD%D9%83%D9%85-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9-%D8%AB%D9%85%D9%86-%D8%AE%D8%B1%D9%88%D9%81-%D9%86%D8%A7%D9%81%D9%82-%D8%A8%D8%A7%D9%84%D8%AC%D8%AF%D9%8A-1860840.html)
+- **محكمة الجديدة ترفض طلب استرجاع ثمن خروف نافق بسبب تجاوز الأجل القانوني**: [Link](https://www.attasiaa.com/%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9-%D8%AB%D9%85%D9%86-%D8%AE%D8%B1%D9%88%D9%81/)
+- **القضاء يرفض طلبا لاسترجاع 5900 درهم ثمن خروف نفق ليلة اقتنائه**: [Link](https://mobachir.ma/%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A%D8%B1%D9%81%D8%B6-%D8%B7%D9%84%D8%A8%D8%A7-%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9-5900-%D8%AF%D8%B1%D9%87%D9%85-%D8%AB%D9%85%D9%86-%D8%AE%D8%B1/)
+
+
+### ديربي (N/A, Sat, 26 Dec 2026 23:00:00 -0800)
+
+- **"ديربي سايس" ينتهي بالتعادل السلبي**: [Link](https://www.hespress.com/%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%B3%D8%A7%D9%8A%D8%B3-%D9%8A%D9%86%D8%AA%D9%87%D9%8A-%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%A8%D9%8A-1862214.html)
+- **التعادل السلبي يحسم لقاء النادي المكناسي والمغرب الفاسي**: [Link](https://assabah.ma/973616.html)
+- **تعادل سلبي يحسم ديربي مكناس وفاس**: [Link](https://radiomars.ma/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B3%D9%84%D8%A8%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D9%85%D9%83%D9%86%D8%A7%D8%B3-%D9%88%D9%81%D8%A7%D8%B3/)
+
+
+### تقاعد (N/A, Sat, 26 Dec 2026 22:50:00 -0800)
+
+- **1700 درهم حدا أدنى للمعاشات.. زيادات التقاعد تدخل حيز التنفيذ في يناير**: [Link](https://www.hespress.com/1700-%D8%AF%D8%B1%D9%87%D9%85-%D8%AD%D8%AF%D8%A7-%D8%A3%D8%AF%D9%86%D9%89-%D9%84%D9%84%D9%85%D8%B9%D8%A7%D8%B4%D8%A7%D8%AA-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9-1860636.html)
+- **هيئة المتقاعدين تحذر من إقصاء أصحاب المعاشات المتوسطة وتنتقد غياب تمثيليتهم – اليوم 24**: [Link](https://alyaoum24.com/2067031.html)
+- **البرلمان يصادق على الزيادة في الحد الأدنى للتقاعد ورفع معاش الأرامل إلى 100%**: [Link](https://al3omk.com/1221711.html)
+
+
+### maroc (N/A, Sat, 26 Dec 2026 22:30:00 -0800)
+
+- **Mondial 2030: après les menaces de retrait, le PP de Feijóo impute à Sánchez le risque d’une finale au Maroc**: [Link](https://sport.le360.ma/coupe-du-monde/mondial-2030-apres-les-menaces-de-retrait-le-pp-de-feijoo-impute-a-sanchez-le-risque-dune-finale-au_KER2XJCB4ZETLHVJ7GPHL3PF2M/)
+- **La Pologne encourage ses entreprises à se positionner sur les chantiers du Mondial**: [Link](https://medias24.com/2026/12/25/la-pologne-encourage-ses-entreprises-a-se-positionner-sur-les-chantiers-du-mondial-1807482/)
+- **La Pologne veut participer aux investissements du Maroc en vue du Mondial 2030**: [Link](https://www.yabiladi.com/articles/details/211605/pologne-veut-participer-investissements-maroc.html)
+
+
+### viande (N/A, Sat, 26 Dec 2026 22:20:00 -0800)
+
+- **Rhum, cigare, cochon : à Cuba, la soirée de Noël "pouvait se prolonger jusqu'à trois heures du matin"**: [Link](https://actu.fr/normandie/vernon_27681/rhum-cigare-cochon-a-cuba-la-soiree-de-noel-pouvait-se-prolonger-jusqua-trois-heures-du-matin_65212598.html)
+- **Manger de la viande de porc à Cuba coûte de plus en plus cher : 2 600 pesos par livre dans une foire "populaire" du Vedado**: [Link](https://fr.cibercuba.com/noticias/2026-12-27-u1-e209363-s27061-nid349257-comer-carne-cerdo-cuba-cuesta-cada-vez-2600-pesos)
+- **Un turrón de Noël à Cuba coûte plus d'un mois de salaire minimum**: [Link](https://fr.cibercuba.com/noticias/2026-12-25-u1-e199291-s27061-nid349168-turron-navidad-cuba-cuesta-mes-salario-minimo)
+
+
 ### classement newcastle united football club – manchester city (N/A, Sat, 26 Dec 2026 14:20:00 -0800)
 
 - **Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error**: [Link](https://www.bbc.com/sport/football/live/cm200679g4e5t)
