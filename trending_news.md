@@ -1,3 +1,73 @@
+### algérie (N/A, Sun, 27 Dec 2026 07:50:00 -0800)
+
+- **L'Expression: Nationale - Alger au cœur du jeu régional**: [Link](https://www.lexpressiondz.com/nationale/alger-au-coeur-du-jeu-regional-412643)
+- **VIDÉO. Niger : les messages de Saïd Chanegriha aux soldats algériens déployés à Kafra**: [Link](https://www.tsa-algerie.com/video-niger-les-messages-de-said-chanegriha-aux-soldats-algeriens-deployes-a-kafra/)
+- **Accroître les dispositifs opérationnels aux frontières**: [Link](https://lequotidien-oran.dz/evenement/accroitre-les-dispositifs-operationnels-aux-frontieres)
+
+
+### man utd – nottm forest (N/A, Sun, 27 Dec 2026 07:40:00 -0800)
+
+- **Why Matheus Cunha misses Man Utd vs Nottingham Forest today**: [Link](https://metro.co.uk/2026/12/27/matheus-cunha-misses-man-utd-vs-nottingham-forest-today-29863980/)
+- **Pundit Predictions: Bruno strikes again?**: [Link](https://www.manutd.com/en/news/pundit-predictions-bruno-to-strike-again-against-forest)
+- **Premier League live updates: Struggling Man United host Forest after Chelsea win**: [Link](https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal)
+
+
+### كمال أبو رية (N/A, Sun, 27 Dec 2026 07:40:00 -0800)
+
+- **كمال أبو رية يكشف سراً عن ماجدة زكي: تطبخ لي رغم الطلاق**: [Link](https://www.alarabiya.net/culture-and-art/2026/12/27/%D9%83%D9%85%D8%A7%D9%84-%D8%A7%D8%A8%D9%88-%D8%B1%D9%8A%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%B1%D8%A7-%D8%B9%D9%86-%D9%85%D8%A7%D8%AC%D8%AF%D8%A9-%D8%B2%D9%83%D9%8A-%D8%AA%D8%B7%D9%87%D9%88-%D9%84%D9%8A-%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82)
+- **بعد سنواتٍ من الانفصال.. كمال أبو رية يحسم مصير علاقته بماجدة زكي**: [Link](https://www.okaz.com.sa/culture/art/2282841)
+- **أبرز تصريحات كمال أبو رية في برنامج ضيفي مع معتز الدمرداش**: [Link](https://www.akherkhabr.news/11818)
+
+
+### النصر ضد الوصل (N/A, Sun, 27 Dec 2026 07:30:00 -0800)
+
+- **كريستيانو رونالدو يصدم النصر السعودي قبل مباراة الوصل في آسيا**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%B5%D8%AF%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%82%D8%A8%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7/bltd550edae40a1128b)
+- **مباشر.. مباراة النصر ضد الوصل في دوري أبطال آسيا للنخبة.. لحظة بلحظة**: [Link](https://www.aljazeera.net/sport/liveblog/2026/12/27/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%88%D8%B5%D9%84)
+- **مغامرة كبرى من بوستيكوغلو.. مفاجآت مدوية في تشكيل النصر أمام الوصل**: [Link](https://www.eremnews.com/sports/zra18jv)
+
+
+### al-nassr fc – al wasl (N/A, Sun, 27 Dec 2026 07:20:00 -0800)
+
+- **Kingsley Coman leads Al Nassr's reserves against Al Wasl**: [Link](https://jadwallive.com/en/news/22048)
+- **Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?**: [Link](https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6)
+- **Al-Nassr – Al-Wasl SC – live · stream · lineups | AFC Champions League Elite | All Football**: [Link](https://m.dongqiudi.com/en/live/4621430)
+
+
+### مدرب كرة قدم (N/A, Sun, 27 Dec 2026 06:40:00 -0800)
+
+- **"البريميرليغ" يستقبل أول مدرب إفريقي**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%BA-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A3%D9%88%D9%84-%D9%85%D8%AF%D8%B1%D8%A8-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-1862314.html)
+- **ديوب يقود إيبسويتش لتعادل ثمين أمام برينتفورد**: [Link](https://radiomars.ma/%D8%AF%D9%8A%D9%88%D8%A8-%D9%8A%D9%82%D9%88%D8%AF-%D8%A5%D9%8A%D8%A8%D8%B3%D9%88%D9%8A%D8%AA%D8%B4-%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%AB%D9%85%D9%8A%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D8%B1/)
+- **الكاف يحتفي بألوكو.. أول مدرب أفريقي يقود فريقا في الدوري الإنجليزي**: [Link](https://www.aljazeera.net/sport/2026/12/27/%D8%A7%D9%84%D9%83%D8%A7%D9%81-%D9%8A%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%A3%D9%84%D9%88%D9%83%D9%88-%D8%A3%D9%88%D9%84-%D9%85%D8%AF%D8%B1%D8%A8-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A)
+
+
+### didier deschamps (N/A, Sun, 27 Dec 2026 06:20:00 -0800)
+
+- **People : Didier Deschamps peut vraiment remercier Burger King**: [Link](https://www.football.fr/divers/didier-deschamps-peut-vraiment-remercier-burger-king-850387.html)
+- **Rétro 2026 : l'année où Zinédine Zidane a pris la suite de Didier Deschamps à la tête des Bleus**: [Link](https://www.europe1.fr/sport/retro-2026-lannee-ou-zinedine-zidane-a-pris-la-suite-de-didier-deschamps-a-la-tete-des-bleus-1264243)
+- **Didier Deschamps à l'agonie : en apnée dans "un environnement irrespirable", il a quitté l'équipe de France "pour son bien"**: [Link](https://www.melty.fr/sportz/didier-deschamps-a-lagonie-en-apnee-dans-un-environnement-irrespirable-il-a-quitte-lequipe-de-france-pour-son-bien-2364716.html)
+
+
+### vincennes (N/A, Sun, 27 Dec 2026 06:10:00 -0800)
+
+- **Bonus duo**: [Link](https://www.pmu.fr/turf/cote-courses/bonus-duo/)
+- **Quinté+ du 27/12/2026 à Paris-Vincennes : Dream Mine en base de jeu**: [Link](https://www.paris-turf.com/actualites/france/303172251277-quinte-du-27-12-2026-a-paris-vincennes-dream-mine-en-base-de-jeu)
+- **PARIS-VINCENNES - Amérique Races Q3, Q4 : qui aura son billet ? L'avis des experts**: [Link](https://www.letrot.com/actualites/deux-courses-deux-billets-pour-l-amerique-le-brief-des-experts-29986)
+
+
+### كأس العالم لكرة القدم 2030 (N/A, Sun, 27 Dec 2026 06:00:00 -0800)
+
+- **سباق نهائي مونديال 2030.. أسطورة ريال مدريد يشيد بالمغرب ويوجه انتقادات لإسبانيا**: [Link](https://www.aljazeera.net/sport/2026/12/27/%D8%B3%D8%A8%D8%A7%D9%82-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2030-%D8%A3%D8%B3%D8%B7%D9%88%D8%B1%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF)
+- **عريضة تواجه ضغوط نهائي المونديال**: [Link](https://www.hespress.com/%D8%B9%D8%B1%D9%8A%D8%B6%D8%A9-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%B6%D8%BA%D9%88%D8%B7-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-1861420.html)
+- **تصريحات جديدة لرئيس الاتحاد الإسباني تشعل الجدل حول نهائي مونديال 2030**: [Link](https://radiomars.ma/%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A/)
+
+
+### السعيد شنقريحة (N/A, Sun, 27 Dec 2026 06:00:00 -0800)
+
+- **الجزائر تفعّل بروتوكول التعاون العسكري مع النيجر استكمالا لقرار تبون إرسال قوات إليها**: [Link](https://www.aljazeera.net/news/2026/12/26/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D8%AA%D9%81%D8%B9%D9%84%D8%A7%D9%86-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84)
+- **الفريق أول شنقريحة يزور مفرزة الحماية المكلّفة بتأمين موقع "كافرا" النفطي بالنيجر (صور)**: [Link](https://www.echoroukonline.com/%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A3%D9%88%D9%84-%D8%B4%D9%86%D9%82%D8%B1%D9%8A%D8%AD%D8%A9-%D9%8A%D8%B2%D9%88%D8%B1-%D9%85%D9%81%D8%B1%D8%B2%D8%A9-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9)
+- **شنقريحة مخاطبا الجنود الجزائريين في النيجر: أطراف إقليمية تحاول استغلال المرتزقة والجماعات الإرهابية لضرب التقارب بين البلدين**: [Link](https://www.alquds.co.uk/%D8%B4%D9%86%D9%82%D8%B1%D9%8A%D8%AD%D8%A9-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7/)
+
+
 ### محاكمة (N/A, Sun, 27 Dec 2026 00:50:00 -0800)
 
 
