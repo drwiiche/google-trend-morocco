@@ -1,3 +1,73 @@
+### maroc (N/A, Mon, 28 Dec 2026 09:40:00 -0800)
+
+- **Le déficit budgétaire à 58,5 milliards de DH à fin novembre**: [Link](https://www.leconomiste.com/flash-infos/le-deficit-budgetaire-a-585-milliards-de-dh-a-fin-novembre/)
+- **Le déficit budgétaire du Maroc recule à 58,5 milliards de dirhams à fin novembre 2026**: [Link](https://www.yabiladi.com/articles/details/211746/deficit-budgetaire-maroc-recule-milliards.html)
+- **Les recettes fiscales des collectivités territoriales atteignent 44,3 MMDH**: [Link](https://medias24.com/2026/12/25/les-recettes-fiscales-des-collectivites-territoriales-atteignent-443-mmdh-1807395/)
+
+
+### محاكمة (N/A, Mon, 28 Dec 2026 08:40:00 -0800)
+
+- **تأجيل محاكمة 312 في قضية خلية جبهة النصرة**: [Link](https://www.elbalad.news/7235154)
+- **تأجيل محاكمة 10 متهمين في «خلية مدينة نصر» إلى 11 يناير لفض الأحراز**: [Link](https://daralmaref.com/News/2623948.aspx)
+- **تأجيل محاكمة 61 متهما بخلية داعش مدينة نصر لجلسة 14 مارس**: [Link](https://www.youm7.com/story/2026/12/28/%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-61-%D9%85%D8%AA%D9%87%D9%85%D8%A7-%D8%A8%D8%AE%D9%84%D9%8A%D8%A9-%D8%AF%D8%A7%D8%B9%D8%B4-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%86%D8%B5%D8%B1-%D9%84%D8%AC%D9%84%D8%B3%D8%A9-14/7672066)
+
+
+### قضاء (N/A, Mon, 28 Dec 2026 08:00:00 -0800)
+
+- **تفاصيل إدانة ثلاثة قضاة بالحبس على خلفية التلاعب بالأحكام القضائية**: [Link](https://www.hespress.com/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D9%82%D8%B6%D8%A7%D8%A9-%D8%A8%D8%A7%D9%84%D8%AD%D8%A8%D8%B3-%D8%B9%D9%84%D9%89-%D8%AE%D9%84%D9%81-1862801.html)
+- **استئنافية الرباط تقضي بحبس 3 قضاة متهمين بـ”الارتشاء” و”استغلال النفوذ”**: [Link](https://al3omk.com/1223035.html)
+- **الحبس لقضاة ورطتهم مكالمات “سماسرة”**: [Link](https://assabah.ma/973745.html)
+
+
+### مسكن (N/A, Mon, 28 Dec 2026 08:00:00 -0800)
+
+- **مفارقة السكن في المملكة .. عجز حضري مستمر ومساكن شاغرة بالملايين**: [Link](https://www.hespress.com/%D9%85%D9%81%D8%A7%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D8%B3%D9%83%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%B9%D8%AC%D8%B2-%D8%AD%D8%B6%D8%B1%D9%8A-%D9%85%D8%B3%D8%AA%D9%85-1861508.html)
+- **قطاع البناء بالمغرب يواصل مساره التصاعدي وسط توقعات بنمو مستدام إلى غاية 2030**: [Link](https://anwarpress.com/751950/)
+- **العقار.. هل ستكفي خارطة طريق المنعشين العقاريين لإنعاش القطاع؟**: [Link](https://i3lamtv.com/187018)
+
+
+### هشام الدكيك (N/A, Mon, 28 Dec 2026 08:00:00 -0800)
+
+- **بنسلام ينافس على نيل جائزة عالمية**: [Link](https://www.hespress.com/%D8%A8%D9%86%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D9%86%D8%A7%D9%81%D8%B3-%D8%B9%D9%84%D9%89-%D9%86%D9%8A%D9%84-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-1862522.html)
+- **يوسف بنسلام وهشام الدكيك يمثلان المغرب في ترشيحات جوائز Futsalplanet**: [Link](https://radiomars.ma/%D9%8A%D9%88%D8%B3%D9%81-%D8%A8%D9%86%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D9%87%D8%B4%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D9%83%D9%8A%D9%83-%D9%8A%D9%85%D8%AB%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1/)
+- **الدكيك ينافس على جائزة أفضل مدرب للمنتخبات في العالم للمرة الرابعة تواليا**: [Link](https://al3omk.com/1222808.html)
+
+
+### youssef safri (N/A, Mon, 28 Dec 2026 07:50:00 -0800)
+
+- **Kawkab de Marrakech: Youssef Safri présente sa démission**: [Link](https://sport.le360.ma/football/botola/kawkab-de-marrakech-youssef-safri-presente-sa-demission_VFM3LNJ7ZJCOJMJCAUHZBDXQMY/)
+- **KACM : Sefri démissionne**: [Link](https://radiomars.ma/fr/?p=9857)
+- **KACM : Youssef Safri jette l’éponge avant le choc face au Raja**: [Link](https://h24info.ma/sport/kacm-youssef-safri-jette-choc-raja/)
+
+
+### كاظم الساهر (N/A, Mon, 28 Dec 2026 07:30:00 -0800)
+
+- **كاظم الساهر يصل بيروت "ملثماً".. وموقف صادم على المسرح**: [Link](https://www.alarabiya.net/culture-and-art/2026/12/28/%D9%83%D8%A7%D8%B8%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D9%87%D8%B1-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD-%D9%88%D8%B1%D8%AD%D9%84%D8%A9-%D8%B3%D9%8A%D8%B1%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1)
+- **كاظم الساهر يصل إلى حفله في بيروت «ملثمًا».. ومعجب يقتحم المسرح| والقيصر يتدخل لمنع الاعتداء عليه**: [Link](https://www.albawabhnews.com/5454251)
+- **كاظم الساهر في بيروت.. مفاجأة سيندي لطي وسر وصوله متخفياً (فيديو)**: [Link](https://www.foochia.com/celebrities/0q1l6ug)
+
+
+### جيانلويجي دوناروما (N/A, Mon, 28 Dec 2026 07:00:00 -0800)
+
+- **هل سيلعب ضد إيفرتون؟.. ماريسكا يفاجئ الصحفيين بسؤال عن دوناروما**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%87%D9%84-%D8%B3%D9%8A%D9%84%D8%B9%D8%A8-%D8%B6%D8%AF-%D8%A7%D9%95%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86--%D9%85%D8%A7%D8%B1%D9%8A%D8%B3%D9%83%D8%A7-%D9%8A%D9%81%D8%A7%D8%AC%D9%8A%D9%94-%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A%D9%8A%D9%86-%D8%A8%D8%B3%D9%88%D9%94%D8%A7%D9%84-%D8%B9%D9%86-%D8%AF%D9%88%D9%86%D8%A7%D8%B1%D9%88%D9%85%D8%A7/blt70d5ff13bc6f32d8)
+- **إنتر ميلان يتحرك لإنقاذ دوناروما بعد تكرر أخطائه الفادحة والمُكلفة**: [Link](https://www.alaraby.co.uk/sport/%D8%A5%D9%86%D8%AA%D8%B1-%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D9%8A%D8%AA%D8%AD%D8%B1%D9%83-%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%AF%D9%88%D9%86%D8%A7%D8%B1%D9%88%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%83%D8%B1%D8%B1-%D8%A3%D8%AE%D8%B7%D8%A7%D8%A6%D9%87-%D8%A7%D9%84%D9%81%D8%A7%D8%AF%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%8F%D9%83%D9%84%D9%81%D8%A9)
+- **أخطاء دوناروما تضع مستقبله في حراسة مرمى مانشستر سيتي محل تساؤل**: [Link](https://www.hesport.com/%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D8%AF%D9%88%D9%86%D8%A7%D8%B1%D9%88%D9%85%D8%A7-%D8%AA%D8%B6%D8%B9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%87-%D9%81%D9%8A-%D8%AD%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D8%B1-464997.html)
+
+
+### سد (N/A, Mon, 28 Dec 2026 07:00:00 -0800)
+
+- **سدود المغرب تنهي سنة 2026 بمخزون مائي يناهز 11 مليار متر مكعب**: [Link](https://www.hespress.com/%D8%B3%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%AA%D9%86%D9%87%D9%8A-%D8%B3%D9%86%D8%A9-2026-%D8%A8%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D9%8A%D9%86%D8%A7%D9%87%D8%B2-11-%D9%85%D9%84%D9%8A-1862756.html)
+- **وضعية السدود: نسبة الملء وصلات لـ 64.5 فالمية.. تراجع خفيف بسباب تأخر المطر**: [Link](https://www.goud.ma/%D9%88%D8%B6%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%AF%D9%88%D8%AF-%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%A1-%D9%88%D8%B5%D9%84%D8%A7%D8%AA-%D9%84%D9%80-64-5-%D9%81%D8%A7%D9%84%D9%85-1063262/)
+- **حوض أم الربيع يسجل أعلى مخزون مائي منذ سنة 2016 خلال السنة الهيدرولوجية 2025-2026**: [Link](https://anwarpress.com/751740/)
+
+
+### iran (N/A, Mon, 28 Dec 2026 06:40:00 -0800)
+
+- **Lindsay and Craig Foreman jailed in Iran write open letter**: [Link](https://www.bbc.com/news/articles/c63ee1yv4gy0o)
+- **British couple held in Iran's Evin prison plead for intervention in open letter**: [Link](https://www.thenationalnews.com/news/uk/2026/12/28/british-couple-held-in-irans-evin-prison-plead-for-intervention-in-open-letter/)
+- **Desperate plea to help foreign nationals locked up in Iran**: [Link](https://www.independent.co.uk/bulletin/news/prison-iran-craig-lindsay-foreman-letter-b3109173.html)
+
+
 ### المغرب (N/A, Sun, 27 Dec 2026 22:50:00 -0800)
 
 - **المغاربة يترقبون الأمطار .. والمرتفع الأزوري يواصل إبعاد الاضطرابات**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%81%D8%B9-%D8%A7%D9%84-1862563.html)
