@@ -1,3 +1,37 @@
+### covid (N/A, Sun, 27 Dec 2026 15:10:00 -0800)
+
+- **Morocco reports no recent detection of COVID-19 or new PJ.2.1 variant**: [Link](https://en.hespress.com/151847-morocco-reports-no-recent-detection-of-covid-19-or-new-pj-2-1-variant.html)
+- **Flu and Covid-19 hospital admissions surge ahead of Christmas**: [Link](https://www.ekathimerini.com/society/1325547/flu-and-covid-19-hospital-admissions-surge-ahead-of-christmas/)
+- **Thessaloniki Runs Out of Diagnostic Tests Amid Virus Surge**: [Link](https://greekcitytimes.com/2026/12/28/thessaloniki-runs-out-of-diagnostic-tests-amid-virus-surge/)
+
+
+### bhv (N/A, Sun, 27 Dec 2026 14:00:00 -0800)
+
+- **Historic Paris BHV department store closes after 170 years**: [Link](https://www.bbc.com/news/articles/c60rrq5gnxpro)
+- **Bazar no more: Historic Paris department store BHV shuts for good**: [Link](https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good)
+- **The 170-Year-Old BHV Department Store Is Closing**: [Link](https://wwd.com/business-news/retail/170-year-old-bhv-department-store-close-1239512228/)
+
+
+### classement crystal palace – arsenal (N/A, Sun, 27 Dec 2026 13:10:00 -0800)
+
+- **Suivez Crystal Palace - Arsenal EN DIRECT, Premier League, saison 2026/2027, 17e journée**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/crystal-palace-arsenal_mtc21882996/live-commentary.shtml)
+- **Arteta tire à boulets rouges sur ses joueurs et reconnaît des erreurs fatales**: [Link](https://www.goal.com/fr/news/arteta-tire-a-boulets-rouges-sur-ses-joueurs-et-reconnait-des-erreurs-fatales/blt2fc19a99f3891dee)
+- **Le champion revient sur les lieux de son sacre**: [Link](https://fr.besoccer.com/info/le-champion-revient-sur-les-lieux-de-son-sacre-1449731)
+
+
+### difaâ el jadida – rsb berkane (N/A, Sun, 27 Dec 2026 11:50:00 -0800)
+
+- **DHJ El Jadida – Berkane – live · stream · lineups | Botola Pro | All Football**: [Link](https://m.dongqiudi.com/en/live/4632916)
+- **Botola Pro: Difaâ El Jadida draw 0-0 at home to Nahdat Berkane**: [Link](https://www.elbotola.com/en/article/2026-12-27-22-08-858.html)
+
+
+### classement man utd – nottingham forest (N/A, Sun, 27 Dec 2026 10:40:00 -0800)
+
+- **Premier League : Manchester United succombe au retour en grâce de Marcus Rashford !**: [Link](https://www.footmercato.net/a7638647764945537324-premier-league-manchester-united-succombe-au-retour-en-grace-de-marcus-rashford)
+- **Premier League : Manchester United sort de la zone rouge après sa victoire contre Nottingham Forest**: [Link](https://radiomars.ma/fr/?p=9845)
+- **Premier League: Manchester United sort de la zone de relégation, Arsenal tenu en échec**: [Link](https://sport.le360.ma/football/premier-league/premier-league-manchester-united-sort-de-la-zone-de-relegation-arsenal-tenu-en-echec_CPTM5OLS3FH6VCQERDJDAFM26I/)
+
+
 ### ترتيب الدوري الانجليزي (N/A, Sun, 27 Dec 2026 12:50:00 -0800)
 
 - **ترتيب الدوري الإنجليزي دون أخطاء الفار.. مَن المستفيد الأكبر ومن الأكثر تضررا؟**: [Link](https://www.aljazeera.net/sport/2026/12/26/%D9%81%D8%A7%D8%B1-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A)
