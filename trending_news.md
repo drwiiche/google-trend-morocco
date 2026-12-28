@@ -1,3 +1,59 @@
+### المغرب (N/A, Sun, 27 Dec 2026 22:50:00 -0800)
+
+- **المغاربة يترقبون الأمطار .. والمرتفع الأزوري يواصل إبعاد الاضطرابات**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%81%D8%B9-%D8%A7%D9%84-1862563.html)
+- **توقعات أحوال الطقس لليوم السبت**: [Link](https://ar.telquel.ma/%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AF-%D9%85%D8%B9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AE%D9%81%D9%8A%D9%81%D8%A9-%D9%85%D8%AA/)
+- **طقس الأحد: استمرار الأجواء الباردة والصقيع ودرجات حرارة تصل إلى ناقص درجتين – اليوم 24**: [Link](https://alyaoum24.com/2067384.html)
+
+
+### لحوم حمراء (N/A, Sun, 27 Dec 2026 22:20:00 -0800)
+
+- **"الذبح غير النظامي" يثير مخاوف مهنيي اللحوم الحمراء قبيل شهر رمضان**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B0%D8%A8%D8%AD-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%D9%8A-%D9%8A%D8%AB%D9%8A%D8%B1-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%87%D9%86%D9%8A%D9%8A-%D8%A7%D9%84-1862418.html)
+- **أغنام غير مرقمة وإحصاء معلق**: [Link](https://www.hespress.com/%D9%83%D8%B3%D8%A7%D8%A8%D8%A9-%D9%88%D8%B5%D8%B9%D9%88%D8%A8%D8%A9-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-1859591.html)
+- **مهنيون: الاقتراب من سعر 85 درهما للكيلوغرام يرتبط بـ"لحوم البرازيل"**: [Link](https://www.hespress.com/%D9%85%D9%87%D9%86%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8-%D9%85%D9%86-%D8%B3%D8%B9%D8%B1-85-%D8%AF%D8%B1%D9%87%D9%85%D8%A7-%D9%84%D9%84%D9%83%D9%8A%D9%84%D9%88%D8%BA-1862657.html)
+
+
+### ضريبة (N/A, Sun, 27 Dec 2026 21:50:00 -0800)
+
+- **التزامات ضريبية جديدة تنتظر تجار الخردة بالمغرب ابتداء من فاتح يناير المقبل**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA-%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D8%AA%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%B1-1859470.html)
+- **تجار «الخردة» ضمن التعديلات الضريبية التي تدخل حيز التنفيذ في يناير – اليوم 24**: [Link](https://alyaoum24.com/2067396.html)
+- **مديرية الضرائب تصدر مذكرة تلخيصية بشأن التدابير الجبائية لقانون المالية لسنة 2027**: [Link](https://lakome2.com/flash-infos/442186/)
+
+
+### القوات الجوية الأمريكية (N/A, Sun, 27 Dec 2026 21:50:00 -0800)
+
+- **تقرير عسكري سري يكشف أبرز ثغرات الجيش الأميركي في "حرب إيران"**: [Link](https://www.hespress.com/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%B3%D8%B1%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%AB%D8%BA%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7-1862559.html)
+- **تقرير سري يكشف: إخفاقات لسلاح الجو الأميركي خلال حرب إيران**: [Link](https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/28/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%B3%D8%B1%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%A7%D8%AE%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D9%88-%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%AE%D9%84%D8%A7%D9%84-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86)
+- **حرب إيران تكشف نقاط ضعف الجيش الأميركي.. تقرير سري يحذّر من نفاد الذخائر وعجز واشنطن عن مواجهة الصين**: [Link](https://arabic.euronews.com/2026/12/28/secret-us-air-force-report-reveals-iran-war-failures-warns-military-vulnerabilities-china)
+
+
+### إسرائيل (N/A, Sun, 27 Dec 2026 21:10:00 -0800)
+
+- **"دعمنا لفلسطين لن يتغير".. استقبال سفيرة إسرائيل الجديدة يثير جدلا في السنغال**: [Link](https://www.aljazeera.net/news/2026/12/27/%D8%AF%D8%B9%D9%85%D9%86%D8%A7-%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D9%84%D9%86-%D9%8A%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9)
+- **السنغال كتستقبل أول سفيرة إسرائيلية فدكار.. راشينسكي غادي تمثل تل أبيب حتى فـ5 دول إفريقية**: [Link](https://www.goud.ma/%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84-%D9%83%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A3%D9%88%D9%84-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81-1062844/)
+- **الفيديو لنشاط كنسي وليس لاحتفال بافتتاح سفارة لإسرائيل في السنغال**: [Link](https://www.misbar.com/factcheck/2026/12/27/%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D9%86%D8%B4%D8%A7%D8%B7-%D9%83%D9%86%D8%B3%D9%8A-%D9%88%D9%84%D9%8A%D8%B3-%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84-%D8%A8%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84)
+
+
+### كرياتين (N/A, Sun, 27 Dec 2026 21:00:00 -0800)
+
+- **مكمل شهير قد يحسن الذاكرة ويقوي العضلات دون ممارسة الرياضة**: [Link](https://www.alarabiya.net/science/2026/12/27/%D8%AE%D8%A7%D8%B1%D8%AC-%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%84%D9%84%D9%83%D8%B1%D9%8A%D8%A7%D8%AA%D9%8A%D9%86)
+- **ليس لصحة العضلات فقط.. الكرياتين يعزز طاقة الدماغ ويساعد في مقاومة آثار السهر والإجهاد الذهني**: [Link](https://capsulah.com/n/KtJ4Uwx)
+- **الكرياتين .. مكمل رياضي يثير تساؤلات حول مخاطره الصحية**: [Link](https://snrtnews.com/ar/article/163899)
+
+
+### commentateur sportif (N/A, Sun, 27 Dec 2026 20:40:00 -0800)
+
+- **Le journaliste et commentateur sportif Mohamed Zamane n’est plus**: [Link](https://medias24.com/2026/12/27/le-journaliste-et-commentateur-sportif-mohamed-zamane-nest-plus-1808046/)
+- **Le journalisme sportif marocain en deuil après le décès de Mohamed Zaman**: [Link](https://fr.hespress.com/502001-le-journalisme-sportif-marocain-en-deuil-apres-le-deces-de-mohamed-zaman.html)
+- **Décès de Mohamed Zamane, ancien journaliste et commentateur sportif**: [Link](https://sport.le360.ma/divers/deces-de-mohamed-zamane-ancien-journaliste-et-commentateur-sportif_XJ7NJIVZ4JCMFDHZD5EXKIIS6Q/)
+
+
+### disparition inquiétante joy valentin (N/A, Sun, 27 Dec 2026 16:30:00 -0800)
+
+- **DOCUMENT BFMTV. "On sait que ce n'est pas une fugue": le père de Joy Valentin réagit à la disparition de sa fille**: [Link](https://www.bfmtv.com/police-justice/document-bftmv-on-sait-que-ce-n-est-pas-une-fugue-le-pere-de-joy-valentin-reagit-a-la-disparition-de-sa-fille_AV-202612270104.html)
+- **«Tout le monde est très inquiet»: en Meurthe-et-Moselle, le village de Bauzemont suspendu à la disparition de Joy, 15 ans**: [Link](https://www.lefigaro.fr/faits-divers/tout-le-monde-est-tres-inquiet-en-meurthe-et-moselle-le-village-de-bauzemont-suspendu-a-la-disparition-de-joy-15-ans-20261227)
+- **Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche**: [Link](https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html)
+
+
 ### covid (N/A, Sun, 27 Dec 2026 15:10:00 -0800)
 
 - **Morocco reports no recent detection of COVID-19 or new PJ.2.1 variant**: [Link](https://en.hespress.com/151847-morocco-reports-no-recent-detection-of-covid-19-or-new-pj-2-1-variant.html)
