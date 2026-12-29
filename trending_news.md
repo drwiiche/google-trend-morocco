@@ -1,3 +1,24 @@
+### ياسر زبيري (N/A, Mon, 28 Dec 2026 23:00:00 -0800)
+
+- **موهبة المغرب التي انفجرت في إسبانيا.. ياسر زابيري يتحول إلى كنز بـ40 مليون يورو**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%B1%D8%AA-%D9%81%D9%8A-%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7--%D9%8A%D8%A7%D8%B3%D8%B1-%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D9%8A%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%95%D9%84%D9%89-%D9%83%D9%86%D8%B2-%D8%A8%D9%8040-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%B1%D9%88/blt02c7bba06735e2cf)
+- **لم يمنحوه سوى 42 دقيقة في فرنسا.. كيف غزا المغربي زابيري الدوري الإسباني؟**: [Link](https://www.aljazeera.net/sport/2026/12/28/%D9%8A%D8%A7%D8%B3%D8%B1-%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D8%B3%D8%A7%D9%86%D8%AA%D8%A7%D9%86%D8%AF%D9%8A%D8%B1)
+- **أتلتيكو مدريد يراقب ياسير الزابيري بعد تألقه مع راسينغ سانتاندير**: [Link](https://radiomars.ma/%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%B1%D8%A7%D9%82%D8%A8-%D9%8A%D8%A7%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D8%A8%D8%B9/)
+
+
+### ياسين بونو (N/A, Mon, 28 Dec 2026 22:20:00 -0800)
+
+- **5 ملايين دولار تشعل مستقبل بونو.. وجهة غير متوقعة تترقب رحيله عن الهلال**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/5-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AA%D8%B4%D8%B9%D9%84-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A8%D9%88%D9%86%D9%88--%D9%88%D8%AC%D9%87%D8%A9-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D8%AA%D8%AA%D8%B1%D9%82%D8%A8-%D8%B1%D8%AD%D9%8A%D9%84%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/blt570b22058366ca21)
+- **ريفر بلايت يستهدف بونو مقابل 5 ملايين دولار**: [Link](https://radiomars.ma/%D8%B1%D9%8A%D9%81%D8%B1-%D8%A8%D9%84%D8%A7%D9%8A%D8%AA-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A8%D9%88%D9%86%D9%88-%D9%85%D9%82%D8%A7%D8%A8%D9%84-5-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%AF%D9%88/)
+- **5 ملايين يورو ترسم طريق نادٍ للتعاقد مع ياسين بونو**: [Link](https://ar.lesiteinfo.com/sport/5-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D8%AA%D8%B1%D8%B3%D9%85-%D8%B7%D8%B1%D9%8A%D9%82-%D9%86%D8%A7%D8%AF%D9%8D-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-1041585.html)
+
+
+### هاتف ذكي (N/A, Mon, 28 Dec 2026 21:50:00 -0800)
+
+- **5 هواتف ذكية ستتوقف عن تلقي التحديثات في 2027.. هل هاتفك بينها؟**: [Link](https://www.alarabiya.net/technology/tips/2026/12/28/5-%D9%87%D9%88%D8%A7%D8%AA%D9%81-%D8%B0%D9%83%D9%8A%D8%A9-%D8%B3%D8%AA%D8%AA%D9%88%D9%82%D9%81-%D8%B9%D9%86-%D8%AA%D9%84%D9%82%D9%8A-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%D8%A7%D8%AA-%D9%81%D9%8A-2027-%D9%87%D9%84-%D9%87%D8%A7%D8%AA%D9%81%D9%83-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-)
+- **تحديث أخير ثم التوقف.. هل هاتفك ضمن قائمة الهواتف التي ستفقد الدعم في 2027؟**: [Link](https://menafn.com/arabic/1112175068/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%94%D8%AE%D9%8A%D8%B1-%D8%AB%D9%85-%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%81-%D9%87%D9%84-%D9%87%D8%A7%D8%AA%D9%81%D9%83-%D8%B6%D9%85%D9%86-%D9%82%D8%A7%D9%8A%D9%94%D9%85%D8%A9-%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81-%D8%A7%D9%84%D8%AA%D9%8A-%D8%B3%D8%AA%D9%81%D9%82%D8%AF-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D9%81%D9%8A-2027)
+- **ثلاثة أجهزة iPad من 2020 و2021 قد تخرج من قائمة تحديث iPadOS 28**: [Link](https://www.arageek.com/tech/%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-ipad-%D9%85%D9%86-2020-%D9%882021-%D9%82%D8%AF-%D8%AA%D8%AE%D8%B1%D8%AC-%D9%85%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%AA%D8%AD%D8%AF)
+
+
 ### pronostics (N/A, Mon, 28 Dec 2026 16:30:00 -0800)
 
 - **Tiercé. Les pronostics de « L'Alsace » pour ce lundi 28 décembre - Prix Georges Pastre**: [Link](https://www.lalsace.fr/actualite/2026/12/27/les-pronostics-de-l-alsace-pour-ce-lundi-28-decembre-prix-georges-pastre)
