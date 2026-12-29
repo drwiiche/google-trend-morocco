@@ -1,3 +1,73 @@
+### pronostics (N/A, Mon, 28 Dec 2026 16:30:00 -0800)
+
+- **Tiercé. Les pronostics de « L'Alsace » pour ce lundi 28 décembre - Prix Georges Pastre**: [Link](https://www.lalsace.fr/actualite/2026/12/27/les-pronostics-de-l-alsace-pour-ce-lundi-28-decembre-prix-georges-pastre)
+- **Quinté+ du lundi 28/12/2026 à Pau : Sud Africaine, la favorite de Florent Béasse**: [Link](https://www.paris-turf.com/actualites/france/303173225850-quinte-du-lundi-28-12-2026-a-pau-sud-africaine-la-favorite-de-florent-beasse)
+- **Faites le papier du Quinté+ de ce lundi 28 décembre**: [Link](https://www.equidia.fr/articles/pour-preparer-vos-paris/faites-le-papier-du-quinte-de-ce-lundi-28-decembre)
+
+
+### attaque cuba usa (N/A, Mon, 28 Dec 2026 15:20:00 -0800)
+
+- **EN DIRECT, Cuba : Cuba « n’attaquera jamais » les Etats-Unis, affirme le président Miguel Diaz-Canel**: [Link](https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-affirme-donald-trump-apres-les-bombardements-americains-a-la-havane_6826037_3210.html)
+- **Jusqu'à 70% de l’économie cubaine sous son contrôle: comment l’armée a fait main basse sur les richesses de l’île et bâti un empire financier de près de 18 milliards de dollars dans le viseur de Washington**: [Link](https://www.bfmtv.com/economie/international/jusqu-a-70-de-l-economie-cubaine-sous-son-controle-comment-l-armee-a-fait-main-basse-sur-les-richesses-de-l-ile-et-bati-un-empire-financier-de-pres-de-18-milliards-de-dollars-dans-le-viseur-de-washington_AN-202612280370.html)
+- **Raisons de sécurité ou volonté de renverser le régime… Pourquoi les Etats-Unis ont-ils attaqué Cuba**: [Link](https://www.franceinfo.fr/monde/cuba/raisons-de-securite-ou-volonte-de-renverser-le-regime-pourquoi-les-etats-unis-ont-ils-attaque-cuba_8347007.html)
+
+
+### classement al ahly – al ittihad alexandria sc (N/A, Mon, 28 Dec 2026 13:20:00 -0800)
+
+- **Al Ahly keep up Pyramids chase with three-goal win over Ittihad**: [Link](https://www.goal.com/en/news/al-ahly-keep-up-pyramids-chase-with-three-goal-win-over-ittihad/blt83087c7a6061418a)
+- **Egyptian Premier League fixtures: midweek schedule and kick-off times (29 December 2026)**: [Link](https://sportnewsafrica.com/en/news/egyptian-premier-league-fixtures-midweek-schedule-and-kick-off-times-29-december-2026/)
+- **【WATCHLIVE】 Al Ahly vs Al Ittihad Live Free Soccer 2026 Match 2026**: [Link](https://buttondown.com/espn/archive/watchlive-al-ahly-vs-al-ittihad-live-free-soccer/)
+
+
+### diesel (N/A, Mon, 28 Dec 2026 12:50:00 -0800)
+
+- **Dominican Republic seizes more than 70,000 gallons of diesel bound for Cuba amid rising US pressure**: [Link](https://www.cnn.com/2026/12/27/americas/dominican-republic-seizes-oil-to-cuba-latam-intl)
+- **Dominican Republic seizes Cuba-bound fuel shipment**: [Link](https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment)
+- **Cuba-bound diesel seized as US tanker planes move to Florida**: [Link](https://www.newsnationnow.com/world/cuba-diesel-military-planes-florida-trump/)
+
+
+### وزارة التربية (N/A, Mon, 28 Dec 2026 12:40:00 -0800)
+
+- **مفتشو التوجيه والتخطيط التربوي غا ينضمو إضراب وطني مع وقفة قدام وزارة نبيل بن عبد الله**: [Link](https://www.goud.ma/%D9%85%D9%81%D8%AA%D8%B4%D9%88-%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%88%D9%8A-%D8%BA%D8%A7-%D9%8A%D9%86%D8%B6-1063315/)
+- **إضراب وطني لمفتشي التعليم ومسيرة نحو البرلمان يوم الأربعاء 30 دجنبر احتجاجاً على تملص الوزارة من التزاماتها**: [Link](https://anfaspress.com/news/voir/185338-2026-12-28-01-41-36)
+- **حين تصبح أعلى شهادة آخر الملفات**: [Link](https://al3omk.com/1222910.html)
+
+
+### جوزيه مورينيو (N/A, Mon, 28 Dec 2026 11:30:00 -0800)
+
+- **هاجس بيريز الأكبر يواجه منعطفًا حاسمًا.. مورينيو يقترب من فك الشفرة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%87%D8%A7%D8%AC%D8%B3-%D8%A8%D9%8A%D8%B1%D9%8A%D8%B2-%D8%A7%D9%84%D8%A7%D9%94%D9%83%D8%A8%D8%B1-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D9%85%D9%86%D8%B9%D8%B7%D9%81%D9%8B%D8%A7-%D8%AD%D8%A7%D8%B3%D9%85%D9%8B%D8%A7--%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D9%81%D9%83-%D8%A7%D9%84%D8%B4%D9%81%D8%B1%D8%A9/bltc3a5e1925a622d86)
+- **حصاد 2026.. برشلونة ملك البطولات وريال مدريد ضحية الموسم الصفرى**: [Link](https://khbrpress.ps/%D8%AD%D8%B5%D8%A7%D8%AF-2026-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%85%D9%84%D9%83-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A7%D8%AA-%D9%88%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B5%D9%81%D8%B1%D9%89)
+- **بعد التراجع والمعارضة الداخلية.. نموذج فلورنتينو بيريز يواجه لحظة الحقيقة في 2027**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9--%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D9%81%D9%84%D9%88%D8%B1%D9%86%D8%AA%D9%8A%D9%86%D9%88-%D8%A8%D9%8A%D8%B1%D9%8A%D8%B2-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D9%84%D8%AD%D8%B8%D8%A9-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D9%81%D9%8A-2027/blt84030d1b6af0aa3b)
+
+
+### yan diomandé real madrid (N/A, Mon, 28 Dec 2026 11:20:00 -0800)
+
+- **Yan Diomande bousculé, Didier Drogba danseur lors de méga-concerts à Abidjan**: [Link](https://www.lequipe.fr/Football/Actualites/Yan-diomande-bouscule-didier-drogba-danseur-lors-de-mega-concerts-a-abidjan/1753374)
+- **Real Madrid : Yan Diomandé évacué en urgence d’un concert**: [Link](https://www.footmercato.net/a7236982717475318785-real-madrid-yan-diomande-evacue-en-urgence-dun-concert)
+- **Côte d'Ivoire: l'attaquant ivoirien du Real Madrid Yan Diomandé exfiltré lors du méga-concert du rappeur Himra à Abidjan**: [Link](https://information.tv5monde.com/afrique/cote-divoire-lattaquant-ivoirien-du-real-madrid-yan-diomande-exfiltre-lors-du-mega-concert-du-rappeur-himra-abidjan-2850571)
+
+
+### عبد الكريم جيناني (N/A, Mon, 28 Dec 2026 11:10:00 -0800)
+
+- **سجل قاسي يلاحق الجيناني مع الرجاء**: [Link](https://radiomars.ma/%D8%B3%D8%AC%D9%84-%D9%82%D8%A7%D8%B3%D9%8A-%D9%8A%D9%84%D8%A7%D8%AD%D9%82-%D8%A7%D9%84%D8%AC%D9%8A%D9%86%D8%A7%D9%86%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1/)
+- **مصدر "سيت أنفو" يرد على أنباء اقتراب يوسف السفري من تدريب الرجاء**: [Link](https://sport.lesiteinfo.com/elbotola/508862.html)
+- **سلامي يخرج عن صمته ويكشف تفاصيل خبر عودته للبطولة الاحترافية**: [Link](https://ar.sport.le360.ma/football/KXSMZ5LVRZH35APVYF6RSL3PCI/)
+
+
+### le siteinfo (N/A, Mon, 28 Dec 2026 11:00:00 -0800)
+
+- **Maroc: les prix du poulet repartent à la hausse, voici pourquoi**: [Link](https://www.lesiteinfo.com/maroc/689782-maroc-les-prix-du-poulet-repartent-a-la-hausse-voici-pourquoi.html)
+- **Gasoil : la pompe suit le diesel, mais à son rythme**: [Link](https://www.lesiteinfo.com/economie/689862-gasoil-la-pompe-suit-le-diesel-mais-a-son-rythme.html)
+- **Au Maroc, les carburants concentrent 91 % de la réaction des prix non alimentaires au pétrole**: [Link](https://barlamane.com/fr/au-maroc-les-carburants-concentrent-91-de-la-reaction-des-prix-non-alimentaires-au-petrole/)
+
+
+### الأهلي ضد الاتحاد السكندري (N/A, Mon, 28 Dec 2026 10:40:00 -0800)
+
+- **جدول مباريات اليوم الإثنين 28 ديسمبر 2026 .. القنوات الناقلة والمعلقين**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt4a150117d77d5b78)
+- **الأهلي يستعيد نغمة الانتصارات بثلاثية أمام الاتحاد السكندري**: [Link](https://aa.com.tr/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%86%D8%BA%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A/4174068)
+- **بن شرقي يسهم في ثلاثية الأهلي**: [Link](https://www.hesport.com/%D8%A8%D9%86-%D8%B4%D8%B1%D9%82%D9%8A-%D9%8A%D8%B3%D9%87%D9%85-%D9%81%D9%8A-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-465149.html)
+
+
 ### maroc (N/A, Mon, 28 Dec 2026 09:40:00 -0800)
 
 - **Le déficit budgétaire à 58,5 milliards de DH à fin novembre**: [Link](https://www.leconomiste.com/flash-infos/le-deficit-budgetaire-a-585-milliards-de-dh-a-fin-novembre/)
