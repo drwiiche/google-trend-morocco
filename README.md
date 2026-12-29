@@ -1,3 +1,73 @@
+### benfica – sporting (N/A, Tue, 29 Dec 2026 13:10:00 -0800)
+
+- **De cadeirinha, sem 'siesta'**: [Link](https://www.abola.pt/noticias/de-cadeirinha-sem-siesta-2026122823414392344)
+- **Farioli dá três dias de folga ao FC Porto após vitória por 3 a 1 sobre o Nacional**: [Link](https://m.dongqiudi.com/pt/news/546264)
+- **FC Porto vence Nacional e coloca mais pressão no dérbi**: [Link](https://www.correiodamanhacanada.com/fc-porto-vence-nacional-e-coloca-mais-pressao-no-derbi/)
+
+
+### سمك (N/A, Tue, 29 Dec 2026 12:30:00 -0800)
+
+- **البلطي بكام في السوق؟.. أسعار السمك في القليوبية اليوم الثلاثاء 29 – 12 – 2026**: [Link](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A8%D9%84%D8%B7%D9%8A-%D8%A8%D9%83%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%85%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1/7672928)
+- **أسعار الأسماك اليوم الثلاثاء 29 ديسمبر 2026**: [Link](https://mwq3masr.com/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-29-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/)
+- **أسعار الأسماك والمأكولات البحرية في سوق العبور اليوم الأحد.. 77 جنيها لكيلو البلطي**: [Link](https://www.masrawy.com/news/news_economy/details/2026/12/27/3099881/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83-%D9%88%D8%A7%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-77-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D9%84%D9%83%D9%8A%D9%84%D9%88-%D8%A7%D9%84%D8%A8%D9%84%D8%B7%D9%8A)
+
+
+### everton – manchester city (N/A, Tue, 29 Dec 2026 11:30:00 -0800)
+
+- **Premier League LIVE: Match stats, reaction & live text commentary from across the Premier League**: [Link](https://www.bbc.com/sport/football/live/c6n90j2req39t)
+- **Preview: Everton vs. Manchester City - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html)
+- **[Live/fREE]*** EBenfica vs Sporting CP Live Free Today Liga Portugal…**: [Link](https://steady.page/en/livescore/posts/c2085806-7ca3-4fc2-b25a-f0a517e13c5c)
+
+
+### إيفرتون ضد مان سيتي (N/A, Tue, 29 Dec 2026 11:30:00 -0800)
+
+- **صورة: الجدل التحكيمي يزداد في البريميرليج.. هل يستحق هالاند الطرد أمام إيفرتون؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%8A%D8%B2%D8%AF%D8%A7%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%AC--%D9%87%D9%84-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82-%D9%87%D8%A7%D9%84%D8%A7%D9%86%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D8%AF-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%95%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86/blta86bbd855c55e6ee)
+- **بطولة إنكلترا: إيفرتون مضطر لخوض مواجهة مانشستر سيتي من دون غريليش**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261228-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-%D9%85%D8%B6%D8%B7%D8%B1-%D9%84%D8%AE%D9%88%D8%B6-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%85%D9%86-%D8%AF%D9%88%D9%86-%D8%BA%D8%B1%D9%8A%D9%84%D9%8A%D8%B4)
+- **مدرب مانشستر سيتي يحذر زملاء بوعدي قبل مواجهة إيفرتون**: [Link](https://ar.sport.le360.ma/football/premier-league/UTWT62G6GJDD3IIXM6LZI4CKKA/)
+
+
+### توتنهام ضد برايتون (N/A, Tue, 29 Dec 2026 11:20:00 -0800)
+
+- **فيديو: 4 دقائق تكفي.. مرموش يرد على دي زيربي بأفضل طريقة ممكنة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-4-%D8%AF%D9%82%D8%A7%D9%8A%D9%94%D9%82-%D8%AA%D9%83%D9%81%D9%8A--%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D9%8A%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%AF%D9%8A-%D8%B2%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A8%D8%A7%D9%94%D9%81%D8%B6%D9%84-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%85%D9%85%D9%83%D9%86%D8%A9/blt66a4c0006de0fe4f)
+- **مرموش خارج حسابات توتنهام.. دي زيربي يستعيد خطة إنريكي مع ديمبيلي**: [Link](https://www.alaraby.co.uk/sport/%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D8%AF%D9%8A-%D8%B2%D9%8A%D8%B1%D8%A8%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AE%D8%B7%D8%A9-%D8%A5%D9%86%D8%B1%D9%8A%D9%83%D9%8A-%D9%85%D8%B9-%D8%AF%D9%8A%D9%85%D8%A8%D9%8A%D9%84%D9%8A)
+- **رغم تمسكه بانتقاداته للنجم المصري.. دي زيربي يعيد مرموش إلى قائمة توتنهام**: [Link](https://www.aljazeera.net/sport/2026/12/28/%D8%B1%D8%BA%D9%85-%D8%AA%D9%85%D8%B3%D9%83%D9%87-%D8%A8%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA%D9%87-%D9%84%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%AF%D9%8A)
+
+
+### benyamin netanyahou (N/A, Tue, 29 Dec 2026 11:00:00 -0800)
+
+- **Netanyahu refusing to leave Israeli prime minister's residence, citing security at private home**: [Link](https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/)
+- **Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive**: [Link](https://www.i24news.tv/en/news/israel/politics/artc-netanyahu-refuses-to-vacate-prime-minister-s-residence-in-jerusalem-exclusive)
+- **Netanyahu Refuses to Vacate Prime Minister's Residence Intended for Eisenkot**: [Link](https://www.haaretz.com/israel-news/israel-politics/2026-12-28/ty-article/.premium/netanyahu-refuses-to-vacate-state-owned-prime-ministers-residence/000001a2-be0c-d02c-affb-bf0e918e0000)
+
+
+### hull city – leeds united (N/A, Tue, 29 Dec 2026 10:50:00 -0800)
+
+- **Hull City 0-4 Leeds United: Daniel Farke's side brush aside Hull to move into top four**: [Link](https://www.bbc.com/sport/football/live/ckreez4znq0jt)
+- **Hull 0-5 Leeds (Dec 29, 2026) Game Analysis**: [Link](https://www.espn.com/soccer/report/_/gameId/401879190)
+- **Stach volleys Leeds 5-0 ahead of Hull City**: [Link](https://www.nbcsports.com/watch/watch/premier-league/anton-stach-volleys-leeds-united-5-0-ahead-of-hull-city)
+
+
+### tottenham – brighton (N/A, Tue, 29 Dec 2026 10:40:00 -0800)
+
+- **Marmoush strikes but Brighton fightback denies Spurs**: [Link](https://www.bbc.com/sport/football/live/c9144l1lke20t)
+- **Spurs 1-1 Brighton (Dec 29, 2026) Game Analysis**: [Link](https://www.espn.com/soccer/report/_/gameId/401879186)
+- **Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start**: [Link](https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report)
+
+
+### visa (N/A, Tue, 29 Dec 2026 10:00:00 -0800)
+
+- **Indian-Origin CEO Pleads Guilty To H-1B Visa Fraud In US**: [Link](https://www.ndtv.com/world-news/indian-origin-ceo-pleads-guilty-to-visa-fraud-in-us-12523207)
+- **Fake H-1B visas, Rs 52 crore in fraud and covid loan scam: Indian-origin CEO's multi-crore fraud...**: [Link](https://www.moneycontrol.com/news/trends/indian-origin-tech-ceo-admits-to-filing-dozens-of-fake-h-1b-visa-applications-in-rs-52-crore-fraud-faces-up-to-30-years-in-prison-14112092.html)
+- **Indian-origin tech executive faces jail term in US visa case**: [Link](https://newstodaynet.com/2026/12/29/indian-origin-tech-executive-faces-jail-term-in-us-visa-case/)
+
+
+### محمد بودريقة (N/A, Tue, 29 Dec 2026 09:50:00 -0800)
+
+- **النطق بالحكم.. استئنافية البيضاء تمدد فترة المداولة في ملف بودريقة بعد إعادته من محكمة النقض**: [Link](https://al3omk.com/1223248.html)
+- **تمديد فترة المداولة في ملف محمد بودريقة**: [Link](https://inews.ma/news/8895899)
+- **ملف بودريقة من جديد أمام الاستئناف**: [Link](https://www.attasiaa.com/%D9%85%D9%84%D9%81-%D8%A8%D9%88%D8%AF%D8%B1%D9%8A%D9%82%D8%A9-%D9%85%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81/)
+
+
 ### طائرة (N/A, Tue, 29 Dec 2026 08:10:00 -0800)
 
 - **نجاة أسطورة المنتخب النيجيري جاي جاي أوكوشا من تحطم طائرة أودى بحياة أربعة أشخاص**: [Link](https://alaoual.com/%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/507011.html)
