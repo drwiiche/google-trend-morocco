@@ -1,3 +1,73 @@
+### طائرة (N/A, Tue, 29 Dec 2026 08:10:00 -0800)
+
+- **نجاة أسطورة المنتخب النيجيري جاي جاي أوكوشا من تحطم طائرة أودى بحياة أربعة أشخاص**: [Link](https://alaoual.com/%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/507011.html)
+- **الأسطورة أوكوتشا ينجو بأعجوبة من حادث طائرة مأساوي في نيجيريا**: [Link](https://www.alarabiya.net/sport/2026/12/29/%D8%A7%D9%84%D8%A7%D8%B3%D8%B7%D9%88%D8%B1%D8%A9-%D8%A7%D9%88%D9%83%D9%88%D8%AA%D8%B4%D8%A7-%D9%8A%D9%86%D8%AC%D9%88-%D8%A8%D8%A7%D8%B9%D8%AC%D9%88%D8%A8%D8%A9-%D9%85%D9%86-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%A7%D8%B3%D8%A7%D9%88%D9%8A-%D9%81%D9%8A-%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7)
+- **جاي جاي أوكوشا ينجو من الموت المحقق بأعجوبة بعد تحطم الطائرة المتجه إلى لاجوس**: [Link](https://www.youm7.com/story/2026/12/29/%D8%AC%D8%A7%D9%8A-%D8%AC%D8%A7%D9%8A-%D8%A3%D9%88%D9%83%D9%88%D8%B4%D8%A7-%D9%8A%D9%86%D8%AC%D9%88-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D9%82%D9%82-%D8%A8%D8%A3%D8%B9%D8%AC%D9%88%D8%A8%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%AD%D8%B7%D9%85/7673420)
+
+
+### poisson (N/A, Tue, 29 Dec 2026 08:00:00 -0800)
+
+- **L’Espagne refuse l’entrée à trois cargaisons de poisson en provenance du Maroc**: [Link](https://www.yabiladi.com/articles/details/211794/l-espagne-refuse-l-entree-trois-cargaisons.html)
+- **L’Espagne ordonne la destruction d’un lot de poissons marocains en raison de la présence de parasites**: [Link](https://barlamane.com/fr/lespagne-ordonne-la-destruction-dun-lot-de-poissons-marocains-en-raison-de-la-presence-de-parasites/)
+- **Sécurité alimentaire : nouvelle série d’alertes européennes sur le poisson marocain**: [Link](https://algeriepatriotique.com/2026/12/29/securite-alimentaire-nouvelle-serie-dalertes-europeennes-sur-le-poisson-marocain/)
+
+
+### قطر (N/A, Tue, 29 Dec 2026 06:20:00 -0800)
+
+- **مشروع بينيت لتصنيف قطر "دولة معادية" يفجر غضبا وتضامنا مع الدوحة**: [Link](https://www.aljazeera.net/news/2026/12/29/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A8%D9%8A%D9%86%D9%8A%D8%AA-%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D9%82%D8%B7%D8%B1-%D8%AF%D9%88%D9%84%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9)
+- **إسرائيل.. مشروع قانون لتصنيف قطر "دولة معادية"**: [Link](https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D9%82%D8%B7%D8%B1-%D8%AF%D9%88%D9%84%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9/4174838)
+- **بينيت يفتح مواجهة جديدة مع قطر.. مشروع قانون إسرائيلي لتصنيف الدوحة "دولة معادية"**: [Link](https://arabic.euronews.com/2026/12/29/israeli-draft-law-to-designate-doha-a-hostile-state)
+
+
+### فيروس (N/A, Tue, 29 Dec 2026 06:20:00 -0800)
+
+- **مسؤول صحي مغربي يوضح حقيقة المخاوف من عودة انتشار كورونا**: [Link](https://www.hespress.com/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%B5%D8%AD%D9%8A-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%8A%D9%88%D8%B6%D8%AD-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%B9-1862836.html)
+- **الإنفلونزا تتصدر الإصابات التنفسية.. حمضي يوضح حقيقة المتحور الجديد لكورونا**: [Link](https://kifache.com/470661/%D8%A7%D9%84%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B2%D8%A7-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D8%B3%D9%8A%D8%A9-%D8%AD/)
+- **منسق الطوارئ العامة بوزارة الصحة لـ”العمق”: “كوفيد-19” لم يختفِ ولا مبرر للتهويل بشأن الحالات المرصودة عالميا**: [Link](https://al3omk.com/1222935.html)
+
+
+### جوائز جلوب سوكر (N/A, Tue, 29 Dec 2026 06:10:00 -0800)
+
+- **جوائز جلوب سوكر 2026: مبابي يتصدر المشهد.. وحضور خاص لحكيمي ويامال ونجم النصر**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%88%D9%8A%D8%A7%D9%85%D8%A7%D9%84-%D9%88%D9%85%D8%A8%D8%A7%D8%A8%D9%8A--%D8%A7%D9%94%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%AC%D9%8A%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%AC%D9%84%D9%88%D8%A8-%D8%B3%D9%88%D9%83%D8%B1-2026/bltdf7abf1b8b292e1e)
+- **مبابي أفضل لاعب في العالم ورونالدو الأعظم.. تتويج عربي في حفل جوائز غلوب سوكر**: [Link](https://www.aljazeera.net/sport/2026/12/29/%D9%85%D8%A8%D8%A7%D8%A8%D9%8A-%D8%A3%D9%81%D8%B6%D9%84-%D9%84%D8%A7%D8%B9%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%88%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88)
+- **حكيمي وبونو ورحيمي في سباق جوائز "غلوب سوكر 2026"**: [Link](https://radiomars.ma/%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%88%D8%A8%D9%88%D9%86%D9%88-%D9%88%D8%B1%D8%AD%D9%8A%D9%85%D9%8A-%D9%81%D9%8A-%D8%B3%D8%A8%D8%A7%D9%82-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%BA%D9%84%D9%88%D8%A8/)
+
+
+### مالية (N/A, Tue, 29 Dec 2026 05:40:00 -0800)
+
+- **خسائر الأسهم المدرجة بالدار البيضاء تبدد ثلثي مكاسب "البورصة" خلال 2025**: [Link](https://www.hespress.com/%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D8%AA-1862900.html)
+- **بورصة كازا مقلوبة بسبب الخسائر.. 21 قطاع تراجعو والمناجم بوحدها حلقات بأكثر من 73 فالمية.. والخبير الاقتصادي الهيري لـ”كود”: السوق انتقل من التفاؤل للحذر**: [Link](https://www.goud.ma/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%83%D8%A7%D8%B2%D8%A7-%D9%85%D9%82%D9%84%D9%88%D8%A8%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-21-%D9%82%D8%B7%D8%A7%D8%B9-%D8%AA-1063239/)
+- **بورصة الدار البيضاء تستهل تداولاتها على وقع الارتفاع**: [Link](https://www.mapnews.ma/ar/actualites/%D8%A5%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D8%AA%D8%B3%D8%AA%D9%87%D9%84-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-101)
+
+
+### toto agadir (N/A, Tue, 29 Dec 2026 03:30:00 -0800)
+
+- **Affaire ElGrandeToto: le vrai du faux d’une polémique qui s’invite au Parlement**: [Link](https://fr.le360.ma/culture/affaire-elgrandetoto-le-vrai-du-faux-dune-polemique-qui-sinvite-au-parlement_U64MKNX265EEZL2CUB7EGL2ZE4/)
+- **Maroc: ce qui est reproché au rappeur ElGrandeToto après son concert à Agadir**: [Link](https://information.tv5monde.com/afrique/maroc-ce-qui-est-reproche-au-rappeur-elgrandetoto-apres-son-concert-agadir-2850599)
+- **Rap et subventions : Bensaid affirme que son ministère n’a jamais soutenu ElGrandeToto**: [Link](https://ledesk.ma/culture/rap-et-subventions-bensaid-affirme-que-son-ministere-na-jamais-soutenu-elgrandetoto/)
+
+
+### غش (N/A, Tue, 29 Dec 2026 02:50:00 -0800)
+
+- **أحكام تصل إلى ثلاث سنوات حبسا في ملف الغش بمباريات التعليم**: [Link](https://www.hespress.com/%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%AA%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%AB%D9%84%D8%A7%D8%AB-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D8%AD%D8%A8%D8%B3%D8%A7-%D9%81%D9%8A-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%BA-1863336.html)
+- **شبكة التلاعب بمباريات الأساتذة فتازة اللي طيحاتها الديستي: 3 سنوات للمتهم الرئيسي و6 و4 أشهر نافذة لآخرين والسورسي للباقي**: [Link](https://www.goud.ma/%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%AA%D8%B0%D8%A9-%D9%81%D8%AA%D8%A7%D8%B2%D8%A9-1063419/)
+- **ابتدائية تازة تصدر أحكامها في شبكة التلاعب والغش في امتحانات التعليم**: [Link](https://aljarida24.ma/p/actualites/367392/)
+
+
+### vincennes (N/A, Tue, 29 Dec 2026 01:30:00 -0800)
+
+- **Quinté+ du 31/12/2026 à Paris-Vincennes : Prix de Salvanhac | Pronostic, partants & résultats**: [Link](https://www.paris-turf.com/quinte/2026-12-31)
+- **Quinté. Le Prix de Salvanhac à Vincennes ce jeudi 31 décembre 2026.**: [Link](https://hippisme.my-angers.info/12/29/quinte-le-prix-de-salvanhac-a-vincennes-ce-jeudi-31-decembre-2026/107247)
+- **Les pronos hippiques du mardi 29 décembre 2026**: [Link](https://rmcsport.bfmtv.com/paris-hippique/les-pronos-hippiques-du-lundi-28-decembre-2026_AN-202612270158.html)
+
+
+### vignette automobile (N/A, Tue, 29 Dec 2026 01:00:00 -0800)
+
+- **Vignette 2027 : tarifs, délais et paiement, le guide pratique**: [Link](https://ledesk.ma/auto/vignette-2027-tarifs-delais-et-paiement-le-guide-pratique/)
+- **Automobile : ce qui change pour les conducteurs au 1er janvier 2027**: [Link](https://mobile.telquel.ma/instant-t/2026/12/29/automobile-ce-qui-change-pour-les-conducteurs-au-1er-janvier-2027_2025189/)
+- **Vignette automobile 2027, tout savoir sur les tarifs et le paiement**: [Link](https://medias24.com/2026/12/28/vignette-automobile-2027-tout-savoir-sur-les-tarifs-et-le-paiement-1808172/)
+
+
 ### ياسر زبيري (N/A, Mon, 28 Dec 2026 23:00:00 -0800)
 
 - **موهبة المغرب التي انفجرت في إسبانيا.. ياسر زابيري يتحول إلى كنز بـ40 مليون يورو**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%B1%D8%AA-%D9%81%D9%8A-%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7--%D9%8A%D8%A7%D8%B3%D8%B1-%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D9%8A%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%95%D9%84%D9%89-%D9%83%D9%86%D8%B2-%D8%A8%D9%8040-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%B1%D9%88/blt02c7bba06735e2cf)
