@@ -1,3 +1,31 @@
+### جمرك (N/A, Tue, 29 Dec 2026 17:00:00 -0800)
+
+- **مطار دولي في قلب الأزمة.. مصر تحبط مخططا لإغراق البلاد بالمخدرات**: [Link](https://www.khlaasa.net/1564393)
+- **ضبط تشكيل عصابى دولى بحوزته 1.4 مليون قرص مخدر بقيمة 500 مليون جنيه**: [Link](https://gate.ahram.org.eg/daily/NewsQ/1040359.aspx)
+- **تضم مسؤولين.. القصة الكاملة لسقوط شبكة مخدرات دولية بمطار سوهاج**: [Link](https://www.alkhaleej.ae/2026-12-28/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%AA%D8%B6%D9%85-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%B3%D9%82%D9%88%D8%B7-%D8%B4%D8%A8%D9%83%D8%A9-%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%A8%D9%85%D8%B7%D8%A7%D8%B1-%D8%B3%D9%88%D9%87%D8%A7%D8%AC)
+
+
+### classement everton – manchester city (N/A, Tue, 29 Dec 2026 14:30:00 -0800)
+
+- **Rulli à la hauteur, City ennuyé mais bien payé**: [Link](https://www.eurosport.fr/football/premier-league/2026-2027/premier-league-un-clean-sheet-de-geronimo-rulli-mais-city-na-pas-brille-a-everton-0-0_sto23368399/story.shtml)
+- **Avec Donnarumma sur le banc, Manchester City concède un nul logique face à Everton**: [Link](https://www.lequipe.fr/Football/Actualites/Avec-donnarumma-sur-le-banc-manchester-city-concede-un-nul-logique-face-a-everton/1753779)
+- **Premier League : un tout petit Manchester City déçoit à Everton**: [Link](https://www.footmercato.net/a6249031128050033499-premier-league-un-tout-petit-manchester-city-decoit-a-everton)
+
+
+### ayyoub bouaddi (N/A, Tue, 29 Dec 2026 14:20:00 -0800)
+
+- **DAZN Panel 2026 favourites: Best Rising Star**: [Link](https://www.dazn.com/en-CA/news/soccer/dazn-panel-2026-rising-star-king-curbasi-yamal/1mgnxcwjbyllv1po0n4wdulk9x)
+- **The players who took their careers to new heights in 2026 | Gulf Times**: [Link](https://www.gulf-times.com/article/741117/sport/football/the-players-who-took-their-careers-to-new-heights-in-2026)
+- **Adli's Bournemouth beaten as Bouaddi's Man City win**: [Link](https://m.dongqiudi.com/en/article/100107282)
+
+
+### الفنانة جنات (N/A, Tue, 29 Dec 2026 11:20:00 -0800)
+
+- **"نادي الفنانين" يدافع عن كرامة جنات**: [Link](https://www.hespress.com/%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86%D9%8A%D9%86-%D9%8A%D8%AF%D8%A7%D9%81%D8%B9-%D8%B9%D9%86-%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D8%AC%D9%86%D8%A7%D8%AA-1863646.html)
+- **بعد وقفها عن الغناء بمصر.. أصالة تحذف اعتذارها لمحمد منير**: [Link](https://www.alarabiya.net/arab-and-world/egypt/2026/12/28/%D8%A8%D8%B9%D8%AF-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%8A%D9%82%D8%A7%D9%81%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D8%B5%D8%A7%D9%84%D8%A9-%D8%AA%D8%AD%D8%B0%D9%81-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%D9%87%D8%A7-%D9%84%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1)
+- **أصالة تثير التساؤلات في مصر عقب حذفها فيديو «الاعتذار»**: [Link](https://aawsat.com/%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D9%82/5357837-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B3%D8%A7%D8%A4%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D9%82%D8%A8-%D8%AD%D8%B0%D9%81%D9%87%D8%A7-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1)
+
+
 ### benfica – sporting (N/A, Tue, 29 Dec 2026 13:10:00 -0800)
 
 - **De cadeirinha, sem 'siesta'**: [Link](https://www.abola.pt/noticias/de-cadeirinha-sem-siesta-2026122823414392344)
