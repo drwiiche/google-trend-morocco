@@ -1,3 +1,49 @@
+### joseph menconi (N/A, Wed, 30 Dec 2026 00:30:00 -0800)
+
+- **Corsican organised crime figure assassinated in Cannes, a stone's throw from the Croisette**: [Link](https://www.letemps.ch/en/world/france/corsican-organised-crime-figure-assassinated-in-cannes-a-stone-s-throw-from-the-croisette)
+- **Cannes Shooting: Joseph Menconi, Corsican Crime Figure, Shot Dead**: [Link](https://entrevue.fr/en/societe/fusillade-en-plein-coeur-de-cannes-joseph-menconi-figure-du-grand/)
+
+
+### إيران (N/A, Tue, 29 Dec 2026 23:00:00 -0800)
+
+- **بصمة إيران في كوبا.. سر الإحاطات الإسرائيلية للبيت الأبيض**: [Link](https://www.aljazeera.net/news/2026/12/30/%D8%A8%D8%B5%D9%85%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7-%D9%85%D8%A7-%D8%B3%D8%B1-%D8%A5%D8%AD%D8%A7%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA)
+- **"رويترز": إسرائيل حذرت واشنطن من إرسال إيران مسيرات إلى كوبا**: [Link](https://www.alaraby.co.uk/politics/%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AD%D8%B0%D8%B1%D8%AA-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%85%D9%86-%D8%A5%D8%B1%D8%B3%D8%A7%D9%84-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7)
+- **بمعلومات استخباراتية إسرائيلية.. "خيط إيراني" في أزمة كوبا**: [Link](https://www.skynewsarabia.com/world/1914538-%D8%A8%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AE%D9%8A%D8%B7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A3%D8%B2%D9%85%D8%A9-%D9%83%D9%88%D8%A8%D8%A7)
+
+
+### akhbarona (N/A, Tue, 29 Dec 2026 23:00:00 -0800)
+
+
+
+
+### ريال مدريد (N/A, Tue, 29 Dec 2026 22:30:00 -0800)
+
+- **بيلينجهام يجدد عقده مع ريال مدريد.. وتحديد موعد الإعلان الرسمي**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%8A%D9%84%D9%8A%D9%86%D8%AC%D9%87%D8%A7%D9%85-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%B9%D9%82%D8%AF%D9%87-%D9%85%D8%B9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF--%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D9%95%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A/blt05c8380d12bab582)
+- **بيلينغهام يجدد عقده مع ريال مدريد.. والإعلان الرسمي مطلع يناير**: [Link](https://radiomars.ma/%D8%A8%D9%8A%D9%84%D9%8A%D9%86%D8%BA%D9%87%D8%A7%D9%85-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%B9%D9%82%D8%AF%D9%87-%D9%85%D8%B9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%88%D8%A7%D9%84/)
+- **تفاصيل تجديد عقد نجم ريال مدريد حتى 2032**: [Link](https://arabic.pressbee.net/show11203171.html?title=%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D9%82%D8%AF-%D9%86%D8%AC%D9%85-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%AD%D8%AA%D9%89-2032)
+
+
+### corée du sud (N/A, Tue, 29 Dec 2026 22:30:00 -0800)
+
+- **La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record**: [Link](https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html)
+- **Crypto : 2026 est-elle la pire année de l'histoire ? Le bilan en chiffres**: [Link](https://www.cointribune.com/crypto-2026-est-elle-la-pire-annee-de-lhistoire-le-bilan-en-chiffres/)
+- **L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens**: [Link](https://www.rfi.fr/fr/asie-pacifique/20261229-l-ann%C3%A9e-2026-marqu%C3%A9e-par-un-record-de-vols-de-cryptomonnaies-par-des-hackers-nord-cor%C3%A9ens)
+
+
+### فيروس كورونا (N/A, Tue, 29 Dec 2026 22:20:00 -0800)
+
+- **شبح فيروس كورونا**: [Link](https://www.hespress.com/%D8%B4%D8%A8%D8%AD-%D9%81%D9%8A%D8%B1%D9%88%D8%B3-%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7-1862369.html)
+- **من قاعات التحرير - ما حقيقة عودة فيروس كورونا؟**: [Link](https://www.mc-doualiya.com/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D9%86-%D9%82%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/20261229-%D9%85%D8%A7-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%B9%D9%88%D8%AF%D8%A9-%D9%81%D9%8A%D8%B1%D9%88%D8%B3-%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7?GJlXzGgqHj)
+- **خبير روسي: كورونا أصبح فيروسًا موسميًا**: [Link](https://www.masrawy.com/howa_w_hya/health/details/2026/12/30/3101096/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%B1%D9%88%D8%B3%D9%8A-%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7-%D8%A3%D8%B5%D8%A8%D8%AD-%D9%81%D9%8A%D8%B1%D9%88%D8%B3-%D8%A7-%D9%85%D9%88%D8%B3%D9%85%D9%8A-%D8%A7)
+
+
+### جوزيف بلاتر (N/A, Tue, 29 Dec 2026 22:00:00 -0800)
+
+- **"جنون العظمة والمال".. بلاتر يهاجم ريال مدريد بسبب نهائي مونديال 2030**: [Link](https://www.aljazeera.net/sport/2026/12/29/%D8%AC%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B8%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A8%D9%84%D8%A7%D8%AA%D8%B1-%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D8%B1%D9%8A%D8%A7%D9%84)
+- **الأكبر سعة والأبعد اكتمالا.. أين يقف المغرب فعليا أمام برنابيو وكامب نو في سباق نهائي 2030؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D9%94%D9%83%D8%A8%D8%B1-%D8%B3%D8%B9%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D9%94%D8%A8%D8%B9%D8%AF-%D8%A7%D9%83%D8%AA%D9%85%D8%A7%D9%84%D8%A7--%D8%A7%D9%94%D9%8A%D9%86-%D9%8A%D9%82%D9%81-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D8%B9%D9%84%D9%8A%D8%A7-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A8%D8%B1%D9%86%D8%A7%D8%A8%D9%8A%D9%88-%D9%88%D9%83%D8%A7%D9%85%D8%A8-%D9%86%D9%88-%D9%81%D9%8A-%D8%B3%D8%A8%D8%A7%D9%82-%D9%86%D9%87%D8%A7%D9%8A%D9%94%D9%8A-2030/bltc4305b4ce03f7811)
+- **“الجرافة المغربية” تعبث بالملف الإسباني**: [Link](https://assabah.ma/974134.html)
+
+
 ### جمرك (N/A, Tue, 29 Dec 2026 17:00:00 -0800)
 
 - **مطار دولي في قلب الأزمة.. مصر تحبط مخططا لإغراق البلاد بالمخدرات**: [Link](https://www.khlaasa.net/1564393)
