@@ -1,3 +1,73 @@
+### zeturf (N/A, Wed, 30 Dec 2026 09:10:00 -0800)
+
+- **PRIX ZETURF - PARIS EN LIGNE BELGIQUE**: [Link](https://www.equidia.fr/courses/2026-12-29/R5/C2)
+- **Prix Zeturf Paris en Ligne 2026 : partants, cotes et statistiques – R5C2 Mons, 29 décembre**: [Link](https://tierce-magazine.com/courses/29-decembre-2026/r5c2-prix-zeturf-paris-en-ligne/)
+- **Prix Zeturf - Paris Hippiques en Ligne 2026 : partants, cotes et statistiques – R4C4 Mons, 31 décembre**: [Link](https://tierce-magazine.com/courses/31-decembre-2026/r4c4-prix-zeturf-paris-hippiques-en-ligne/)
+
+
+### مصرف (N/A, Wed, 30 Dec 2026 08:30:00 -0800)
+
+- **مصرف مغاربي يساهم المغرب في رأسماله يمول مشتريات تونس من الغاز بـ30 مليون دولار – اليوم 24**: [Link](https://alyaoum24.com/2067968.html)
+- **تونس تقترض 30 مليون دولار من مصرف مغاربي تساهم فيه الرباط لتمويل مشترياتها من الغاز الجزائري**: [Link](https://www.assahifa.com/%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D9%82%D8%AA%D8%B1%D8%B6-30-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%86-%D9%85%D8%B5%D8%B1%D9%81-%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A/)
+- **الستاغ: 6 مليارات دينار من المستحقات في انتظار الاستخلاص**: [Link](https://www.mosaiquefm.net/ar/%D8%AA%D9%88%D9%86%D8%B3-%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1541971/%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%BA-6-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D9%84%D8%A7%D8%B5)
+
+
+### luca de meo (N/A, Wed, 30 Dec 2026 08:10:00 -0800)
+
+- **Boss of Gucci owner apologises after saying they 'milk' big spenders like cows**: [Link](https://www.bbc.com/news/articles/c68jj04n48meo)
+- **Kering CEO Luca de Meo apologizes for comments on clients, saying they were wrong**: [Link](https://www.marketscreener.com/news/kering-ceo-luca-de-meo-apologizes-for-comments-on-clients-saying-they-were-wrong-ce7959d8d18df724)
+- **Factbox-From Gucci to Abercrombie, corporate bosses' remarks that backfired**: [Link](https://live.euronext.com/en/financial-news/factbox-gucci-abercrombie-corporate-bosses-remarks-backfired)
+
+
+### وداد تمارة ضد الرجاء (N/A, Wed, 30 Dec 2026 07:50:00 -0800)
+
+- **ما القنوات الناقلة لمباراة وداد تمارة والرجاء في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%88%D8%AF%D8%A7%D8%AF-%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/bltb394520d392ef04f)
+- **الجيناني يستعيد ورقة مهمة قبل مواجهة وداد تمارة**: [Link](https://radiomars.ma/%D8%A7%D9%84%D8%AC%D9%8A%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%88%D8%B1%D9%82%D8%A9-%D9%85%D9%87%D9%85%D8%A9-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%88/)
+- **غيابان للرجاء أمام وداد تمارة**: [Link](https://ar.lesiteinfo.com/sport/%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D9%84%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D8%A3%D9%85%D8%A7%D9%85-%D9%88%D8%AF%D8%A7%D8%AF-%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-1041810.html)
+
+
+### widad témara vs raja ca (N/A, Wed, 30 Dec 2026 07:50:00 -0800)
+
+- **Raja welcomes back Agbey, El Fath and Sharara against Wydad Temara in the absence of El Nafati and El Chraibi**: [Link](https://www.elbotola.com/en/article/2026-12-30-13-48-210.html)
+- **▶️ Watch Widad Temara vs Raja Casablanca Live Stream | Predictions & Tips - 30 Dec**: [Link](https://footballpredictions.net/raja-casablanca-v-widad-temara-predictions-betting-tips)
+- **Christmas Eve football: Raja Casablanca vs Wydad derby headlines reduced schedule**: [Link](https://m.dongqiudi.com/en/news/517057)
+
+
+### ركلة جزاء (N/A, Wed, 30 Dec 2026 07:10:00 -0800)
+
+- **"لقد مررها إليه".. مدافع السنغال يثير شبهة التواطؤ بين إبراهيم دياز وميندي**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%82%D8%AF-%D9%85%D8%B1%D8%B1%D9%87%D8%A7-%D8%A7%D9%95%D9%84%D9%8A%D9%87--%D9%85%D8%AF%D8%A7%D9%81%D8%B9-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%B4%D8%A8%D9%87%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B7%D9%88%D9%94-%D8%A8%D9%8A%D9%86-%D8%A7%D9%95%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%AF%D9%8A%D8%A7%D8%B2-%D9%88%D9%85%D9%8A%D9%86%D8%AF%D9%8A/bltfc8a47f6843b5f20)
+- **مامادو سار: ركلة دياز صدمتني.. ظننت أنه مرر الكرة إلى ميندي**: [Link](https://sport.lesiteinfo.com/lionsdelatlas/508905.html)
+- **''كانا متفقان''.. مدافع سنغالي يكشف كواليس ركلة دياز الضائعة أمام المغرب**: [Link](https://www.achkayen.com/715861/.html)
+
+
+### البطاقة الوطنية الإلكترونية المغربية (N/A, Wed, 30 Dec 2026 06:00:00 -0800)
+
+- **تهدد 30% من مداخيلهم.. رقمنة تجديد البطاقة الوطنية تستنفر أرباب محلات التصوير بالمغرب**: [Link](https://al3omk.com/1222998.html)
+- **خشية فقدان 30% من مداخيلهم.. مصورون يقترحون على حموشي منصة رقمية لصور البطاقة الوطنية**: [Link](https://alaoual.com/%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/507056.html)
+- **تجديد البطاقة الوطنية للتعريف الإلكترونية عن بعد.. كيف يمكن للمواطن الاستفادة من هذه الخدمة؟**: [Link](https://rue20.com/1055804.html)
+
+
+### brésil (N/A, Wed, 30 Dec 2026 05:50:00 -0800)
+
+- **Porté disparu à la suite d'un accident en mer, le gardien de Santos, Diogenes, retrouvé mort**: [Link](https://www.lequipe.fr/Football/Actualites/Porte-disparu-a-la-suite-d-un-accident-en-mer-le-gardien-de-santos-diogenes-retrouve-mort/1753835)
+- **Santos : Neymar prête son hélicoptère pour retrouver son coéquipier disparu**: [Link](https://www.footmercato.net/a2249273671671457026-santos-neymar-prete-son-helicoptere-pour-retrouver-son-coequipier-disparu)
+- **Diógenes, coéquipier de Neymar à Santos, porté disparu après un accident mortel de bateau**: [Link](https://rmcsport.bfmtv.com/football/diogenes-coequipier-de-neymar-a-santos-porte-disparu-apres-un-accident-mortel-de-bateau_AV-202612300028.html)
+
+
+### الكراندي طوطو (N/A, Wed, 30 Dec 2026 05:20:00 -0800)
+
+- **طوطو: يختزلون حياتي في المخدرات والكحول .. والأبوة غيّرت حساباتي**: [Link](https://www.hespress.com/%D8%B7%D9%88%D8%B7%D9%88-%D9%8A%D8%AE%D8%AA%D8%B2%D9%84%D9%88%D9%86-%D8%AD%D9%8A%D8%A7%D8%AA%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%83%D8%AD%D9%88-1864003.html)
+- **"Don Bigg" ينتفض دفاعا عن "ElGrande Toto" ويحذر من تضليل الرأي العام**: [Link](https://ralia.lesiteinfo.com/celebrites/don-bigg-%D9%8A%D9%86%D8%AA%D9%81%D8%B6-%D8%AF%D9%81%D8%A7%D8%B9%D8%A7-%D8%B9%D9%86-elgrande-toto-%D9%88%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D8%B6%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B1-260464.html)
+- **بايتاس: بووانو تراجع عن كلامه بشأن تضارب المصالح في صفقات الأدوية… والمعارضة بدون مشروع سياسي بديل**: [Link](https://ar.telquel.ma/%D8%AC%D8%AF%D9%84-%D8%B7%D9%88%D8%B7%D9%88-%D9%8A%D8%B4%D8%B9%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A8%D9%88%D9%88%D8%A7%D9%86%D9%88-%D9%88%D8%B5%D8%A7%D8%A8%D8%B1/)
+
+
+### مضيق هرمز (N/A, Wed, 30 Dec 2026 04:50:00 -0800)
+
+- **إيران.. انفجار 3 ناقلات في هرمز وترمب يتحدث عن اتفاق وشيك**: [Link](https://www.aljazeera.net/news/liveblog/2026/12/30/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A8%D8%AD%D8%B1%D9%8A-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86)
+- **إيران: اندلاع حريقين بناقلتي نفط إثر انفجارين في مضيق هرمز**: [Link](https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%86%D8%AF%D9%84%D8%A7%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82%D9%8A%D9%86-%D8%A8%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2/4175288)
+- **الحرب في المنطقة | انفجار 4 ناقلات نفط في هرمز وطهران تحذر سيول**: [Link](https://www.alaraby.co.uk/politics/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-4-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%B3%D9%8A%D9%88%D9%84)
+
+
 ### joseph menconi (N/A, Wed, 30 Dec 2026 00:30:00 -0800)
 
 - **Corsican organised crime figure assassinated in Cannes, a stone's throw from the Croisette**: [Link](https://www.letemps.ch/en/world/france/corsican-organised-crime-figure-assassinated-in-cannes-a-stone-s-throw-from-the-croisette)
