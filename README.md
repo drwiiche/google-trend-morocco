@@ -1,3 +1,73 @@
+### liverpool (N/A, Wed, 30 Dec 2026 14:20:00 -0800)
+
+- **Aston Villa v Liverpool: Premier League – live**: [Link](https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates)
+- **Andoni Iraola move instantly pays off as Federico Chiesa unlocks new option - 5 talking points**: [Link](https://www.liverpool.com/liverpool-fc-news/features/talking-points-aston-villa-chiesa-35120437)
+- **Why was Tyrone Mings sent off against Liverpool?**: [Link](https://www.independent.co.uk/sport/football/tyrone-mings-red-card-liverpool-aston-villa-b3110358.html)
+
+
+### ذهب (N/A, Wed, 30 Dec 2026 13:30:00 -0800)
+
+- **الذهب يهدد مدخرات المغاربة.. وتوقعات بنزول سعر الغرام دون ألف درهم**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D9%85%D8%AF%D8%AE%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D9%86-1864303.html)
+- **أسعار الذهب اليوم في المغرب.. هذه أثمنة عيار 24 و21 و18 والأونصة عالمياً**: [Link](https://inews.ma/news/8898180)
+- **سعر الذهب في المغرب اليوم الأربعاء 30 ديسمبر/ كانون الأول 2026**: [Link](https://www.almaghribtoday.net/1398/104028-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-30-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%83%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D9%84-2026)
+
+
+### classement premier league (N/A, Wed, 30 Dec 2026 13:10:00 -0800)
+
+- **Manchester United enchaîne une deuxième victoire d'affilée pour la première fois de la saison et remonte à la 15e place de la Premier League**: [Link](https://www.lequipe.fr/Football/Actualites/Manchester-united-enchaine-une-deuxieme-victoire-d-affilee-pour-la-premiere-fois-de-la-saison-et-remonte-a-la-15e-place-de-la-premier-league/1753936)
+- **Rashford relance Manchester United contre Sunderland**: [Link](https://radiomars.ma/fr/?p=9959)
+- **Premier League: deuxième victoire de suite pour Manchester United**: [Link](https://sport.le360.ma/football/premier-league/premier-league-deuxieme-victoire-de-suite-pour-manchester-united_WATM3JKY7ZGSZLOFGT4O4N2DJ4/)
+
+
+### إيبسويتش تاون ضد تشيلسي (N/A, Wed, 30 Dec 2026 13:00:00 -0800)
+
+- **بالفيديو: تشيلسي يدهس إبسويتش برباعية نظيفة.. ويعمق جراحه في القاع**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A-%D9%8A%D8%AF%D9%87%D8%B3-%D8%A7%D9%95%D8%A8%D8%B3%D9%88%D9%8A%D8%AA%D8%B4-%D8%A8%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%86%D8%B8%D9%8A%D9%81%D8%A9--%D9%88%D9%8A%D8%B9%D9%85%D9%82-%D8%AC%D8%B1%D8%A7%D8%AD%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%B9/blt267528b78045c5d2)
+- **ألونسو يكشف موعد غياب باليسترا وموقف جيمس وهاتو قبل مباراة إيبسويتش**: [Link](https://www.akhbrna.ae/sports/alwnsw-ykshf-mwad-ghyab-balystra/)
+- **الدوري الإنجليزي - كايسيدو يقود تشيلسي لاكتساح إيبسويتش وكسر عقدة تاريخية**: [Link](https://www.almashhad.com/article/218257510540304-sports/616025804165274-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%83%D8%A7%D9%8A%D8%B3%D9%8A%D8%AF%D9%88-%D9%8A%D9%82%D9%88%D8%AF-%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A-%D9%84%D8%A7%D9%83%D8%AA%D8%B3%D8%A7%D8%AD-%D8%A5%D9%8A%D8%A8%D8%B3%D9%88%D9%8A%D8%AA%D8%B4-%D9%88%D9%83%D8%B3%D8%B1-%D8%B9%D9%82%D8%AF%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9/)
+
+
+### ترتيب الدوري الانجليزي (N/A, Wed, 30 Dec 2026 12:40:00 -0800)
+
+- **بديل دوناروما المكسب الوحيد.. مانشستر سيتي يختفي وينجو بنقطة أمام إيفرتون**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%AF%D9%8A%D9%84-%D8%AF%D9%88%D9%86%D8%A7%D8%B1%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D9%85%D9%83%D8%B3%D8%A8-%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D8%AE%D8%AA%D9%81%D9%8A-%D9%88%D9%8A%D9%86%D8%AC%D9%88-%D8%A8%D9%86%D9%82%D8%B7%D8%A9-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%95%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86/blt27cfc063013f83d7)
+- **بطولة إنكلترا: سيتي يتعثر أمام إيفرتون ومرموش يسجل**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261229-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A5%D9%86%D9%83%D9%84%D8%AA%D8%B1%D8%A7-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-%D9%88%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D9%8A%D8%B3%D8%AC%D9%84)
+- **سيتي يهدر فرصة الاقتراب من أرسنال بالتعادل مع إيفرتون**: [Link](https://www.skynewsarabia.com/sport/1914476-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%87%D8%AF%D8%B1-%D9%81%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8-%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86)
+
+
+### أستون فيلا ضد ليفربول (N/A, Wed, 30 Dec 2026 12:20:00 -0800)
+
+- **بالفيديو: هذا ما جناه مينجز.. ليفربول ينتفض ليسحق أستون فيلا بخماسية**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%87%D8%B0%D8%A7-%D9%85%D8%A7-%D8%AC%D9%86%D8%A7%D9%87-%D9%85%D9%8A%D9%86%D8%AC%D8%B2--%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D9%86%D8%AA%D9%81%D8%B6-%D9%84%D9%8A%D8%B3%D8%AD%D9%82-%D8%A7%D9%94%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D8%A8%D8%AE%D9%85%D8%A7%D8%B3%D9%8A%D8%A9/bltf703ea01c2e4e70a)
+- **مباريات اليوم.. أستون فيلا وليفربول في قمة مرتقبة**: [Link](https://www.arrajol.com/content/411987/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D9%88%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%81%D9%8A-%D9%82%D9%85%D8%A9-%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9)
+- **بث مباشر لمباراة ليفربول ضد أستون فيلا في الدوري الإنجليزي**: [Link](https://www.annahar.com/sports/football/379760/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%B6%D8%AF-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A)
+
+
+### الطقس غدًا (N/A, Wed, 30 Dec 2026 12:10:00 -0800)
+
+- **حالة الطقس غدًا الخميس.. تحذير عاجل من الأرصاد والحرارة تصل لـ 6 درجات**: [Link](https://www.almasryalyoum.com/news/details/4452939)
+- **درجات الحرارة اليوم الأربعاء 30 ديسمبر 2026.. الصغرى بالقاهرة 12 درجة**: [Link](https://www.youm7.com/story/2026/12/30/%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-30-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-12/7672982)
+- **طقس رأس السنة.. تحذير من الشبورة الكثيفة حتى 5 يناير**: [Link](https://daralmaref.com/News/2625173.aspx)
+
+
+### météo demain (N/A, Wed, 30 Dec 2026 12:00:00 -0800)
+
+- **La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France**: [Link](https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html)
+- **Tempête Eric pour le Nouvel An 2027 : jusqu'à 130 km/h attendus**: [Link](https://actualite.lachainemeteo.com/actualite-meteo/2026-12-28/risque-de-tempete-pour-nouvel-an-un-debut-d-annee-2027-sous-surveillance-95555)
+- **Météo : la tempête Éric va frapper la France ce vendredi ! 26 départements placés en vigilance jaune dès demain**: [Link](https://www.tameteo.com/actualites/previsions/meteo-la-tempete-eric-va-frapper-la-france-ce-vendredi-26-departements-places-en-vigilance-jaune-des-demain.html)
+
+
+### premier league (N/A, Wed, 30 Dec 2026 12:00:00 -0800)
+
+- **Premier League: Liverpool fight back to lead 10-man Villa, Chelsea cruising at Ipswich**: [Link](https://www.bbc.co.uk/sport/football/live/c34gn2wljzwdt?page=2)
+- **Ipswich 0-4 Chelsea, Man Utd 2-0 Sunderland, Fulham 1-2 Arsenal: Premier League – live**: [Link](https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live)
+- **Premier League: Man United seek to end dismal 2026 with back-to-back wins, Arsenal look to capitalise on Man City dropping points - and little-known teenager starts up front for Chelsea**: [Link](https://b-c-e.us/news/soccer/article.php?id=premier-league-man-united-seek-to-end-dismal-2026-with-back-to-back-wins-arsenal-look-to-capitalise-on-man-city-dropping-points-and-little-known-teenager-starts-up-front-for-chelsea)
+
+
+### meteo di domani (N/A, Wed, 30 Dec 2026 12:00:00 -0800)
+
+- **Meteo MOLISE Video: previsioni aggiornate**: [Link](https://www.3bmeteo.com/giornale-meteo/meteo-molise-video-previsioni-aggiornate-1000162445)
+- **Capracotta si risveglia sotto la neve a Santo Stefano, il video di Oreste appena uscito di casa**: [Link](https://www.neveappennino.it/news/neve-capracotta-santo-stefano-risveglio-meteo-capodanno/)
+- **Termoli, spettacolare tromba d’aria al largo**: [Link](https://www.quotidianomolise.com/articolo/termoli-spettacolare-tromba-daria-al-largo)
+
+
 ### zeturf (N/A, Wed, 30 Dec 2026 09:10:00 -0800)
 
 - **PRIX ZETURF - PARIS EN LIGNE BELGIQUE**: [Link](https://www.equidia.fr/courses/2026-12-29/R5/C2)
