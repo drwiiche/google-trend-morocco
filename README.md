@@ -1,3 +1,31 @@
+### شيماء عبد العزيز (N/A, Thu, 31 Dec 2026 14:40:00 -0800)
+
+- **من البث المباشر إلى ردهات المحاكم.. إدانة شيماء عبد العزيز في قضية سكينة "كلامور"**: [Link](https://ralia.lesiteinfo.com/celebrites/%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%AB-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D9%84%D9%89-%D8%B1%D8%AF%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%83%D9%85-%D8%A5%D8%AF%D8%A7%D9%86-260577.html)
+- **أربعة أشهر حبسا لمغنية مغربية وتعويض بـ10 ملايين سنتيم لفائدة سكينة كلامور**: [Link](https://www.nadorcity.com/%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1-%D8%AD%D8%A8%D8%B3%D8%A7-%D9%84%D9%85%D8%BA%D9%86%D9%8A%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D9%88%D9%8A%D8%B6-%D8%A8%D9%8010-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%B3%D9%86%D8%AA%D9%8A%D9%85-%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9_a160929.html)
+- **المحكمة الابتدائية بمراكش تدين شيماء عبد العزيز بالحبس والغرامة لفائدة سكينة كلامور**: [Link](https://ar.le360.ma/people/A6SSUYFBCFAM7CQWBHDTL3J7KE/)
+
+
+### front polisario (N/A, Thu, 31 Dec 2026 14:10:00 -0800)
+
+- **EN DIRECT, Cuba : devant l’ONU, les Etats-Unis affirment qu’ils ne laisseront pas les soldats cubains devenir les « houthistes des Caraïbes »**: [Link](https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-devant-l-onu-les-etats-unis-justifient-leur-attaque-en-affirmant-qu-ils-ne-laisseront-pas-l-ile-devenir-les-houthistes-des-caraibes_6826037_3210.html)
+- **Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump**: [Link](https://mobile.telquel.ma/instant-t/2026/12/30/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump_2025333/)
+- **Contrairement à ce qu’affirme Donald Trump, les renseignements américains estiment que les drones de Cuba ne menacent pas le territoire américain**: [Link](https://www.lefigaro.fr/international/contrairement-a-ce-qu-affirme-donald-trump-les-renseignements-americains-estiment-que-les-drones-de-cuba-ne-menacent-pas-le-territoire-americain-20261231)
+
+
+### 2m (N/A, Thu, 31 Dec 2026 12:20:00 -0800)
+
+- **Pony AI Took 7 Years to Reach 1 Million Registrations — Then 9 Months to Double**: [Link](https://www.tradingview.com/news/benzinga:e5298de45094b:0-pony-ai-took-7-years-to-reach-1-million-registrations-then-9-months-to-double/)
+- **Pony AI Inc. (PONY) Stock: Slides as PonyPilot Adds 1 Million Users in Just Nine Months**: [Link](https://blockonomi.com/pony-ai-inc-pony-stock-slides-as-ponypilot-adds-1-million-users-in-just-nine-months/)
+- **Pony AI Took 7 Years to Reach 1 Million Registrations — Then 9 Months to Double**: [Link](https://www.benzinga.com/markets/tech/26/12/64499975/pony-ai-took-7-years-to-reach-1-million-registrations-then-9-months-to-double)
+
+
+### خورخي فيلدا (N/A, Thu, 31 Dec 2026 11:20:00 -0800)
+
+- **"غروره يتجلى مجددا".. هجوم كتالوني ناري على ريال مدريد بسبب نهائي مونديال 2030**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%BA%D8%B1%D9%88%D8%B1%D9%87-%D9%8A%D8%AA%D8%AC%D9%84%D9%89-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7--%D9%87%D8%AC%D9%88%D9%85-%D9%83%D8%AA%D8%A7%D9%84%D9%88%D9%86%D9%8A-%D9%86%D8%A7%D8%B1%D9%8A-%D8%B9%D9%84%D9%89-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%86%D9%87%D8%A7%D9%8A%D9%94%D9%8A-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-2030/bltf88df5453fadea85)
+- **نهائي كأس العالم 2030.. سبورت: انقسام إسبانيا ووضوح المغرب**: [Link](https://radiomars.ma/%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2030-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A/)
+- **ملعب بنسليمان يربح النقاط**: [Link](https://assabah.ma/974261.html)
+
+
 ### الاتحاد ضد التعاون (N/A, Thu, 31 Dec 2026 09:40:00 -0800)
 
 - **بالفيديو.. النصيري يعاقب حمدالله ويضرب رونالدو قبل ديربي الرياض**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D8%A7%D9%84%D9%86%D8%B5%D9%8A%D8%B1%D9%8A-%D9%8A%D8%B9%D8%A7%D9%82%D8%A8-%D8%AD%D9%85%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%88%D9%8A%D8%B6%D8%B1%D8%A8-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/bltf2cd404b2e41dce8)
