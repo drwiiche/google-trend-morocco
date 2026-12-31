@@ -1,3 +1,73 @@
+### politique industrielle (N/A, Thu, 31 Dec 2026 02:50:00 -0800)
+
+- **En Chine, l’effondrement du marché automobile déroute les experts**: [Link](https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html)
+- **« Les Chinois continuent leur expansion, malgré tout » - Le bilan 2026 Olivier Pagès**: [Link](https://www.caradisiac.com/les-chinois-continuent-leur-expansion-malgre-tout-le-bilan-2026-olivier-pages-225660.htm)
+- **Politique industrielle européenne : un nouveau cadre pour la filière automobile ?**: [Link](https://www.autojournal.fr/actu/politique-industrielle-europeenne-nouveau-cadre-filiere-automobile-438254.html)
+
+
+### وليد الركراكي (N/A, Thu, 31 Dec 2026 02:40:00 -0800)
+
+- **الركراكي يفتح ذراعيه لجوهرة المغرب المنسية**: [Link](https://www.alquds.co.uk/%D8%A7%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D8%B0%D8%B1%D8%A7%D8%B9%D9%8A%D9%87-%D9%84%D8%AC%D9%88%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84/)
+- **رين يتفق شخصياً مع إلياس بن صغير.. والخلاف المالي مع باير ليفركوزن يؤخر الحسم**: [Link](https://radiomars.ma/%D8%B1%D9%8A%D9%86-%D9%8A%D8%AA%D9%81%D9%82-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D9%8B-%D9%85%D8%B9-%D8%A5%D9%84%D9%8A%D8%A7%D8%B3-%D8%A8%D9%86-%D8%B5%D8%BA%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%AE%D9%84/)
+- **بيتيس يدرس خلافة بن الصغير للزلزولي**: [Link](https://www.hespress.com/%D8%A8%D9%8A%D8%AA%D9%8A%D8%B3-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AE%D9%84%D8%A7%D9%81%D8%A9-%D8%A8%D9%86-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1-%D9%84%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-1862787.html)
+
+
+### loi de finances (N/A, Thu, 31 Dec 2026 01:20:00 -0800)
+
+- **Fiscalité des indemnités de licenciement: le Conseil constitutionnel valide la mesure controversée**: [Link](https://www.lefigaro.fr/conjoncture/fiscalite-des-indemnites-de-licenciement-le-conseil-constitutionnel-valide-la-mesure-controversee-20261230)
+- **Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans**: [Link](https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html)
+- **"Quelque chose de complètement incohérent" : la "taxe lapin" censurée par le Conseil constitutionnel, le médecin Jean-Paul Hamon satisfait**: [Link](https://www.tf1info.fr/sante/video-quelque-chose-de-completement-incoherent-la-taxe-lapin-censuree-par-le-conseil-constitutionnel-le-medecin-jean-paul-hamon-satisfait-2485750.html)
+
+
+### غرامة (N/A, Thu, 31 Dec 2026 00:40:00 -0800)
+
+- **23 عام ديال الحبس النافذ تفرقات اليوم على بزناسة بغاو يغرقو فاس بالمخدرات: غرامات فاتت مليار و766 مليون سنتيم**: [Link](https://www.goud.ma/23-%D8%B9%D8%A7%D9%85-%D8%AF%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%AD%D8%A8%D8%B3-%D8%A7%D9%84%D9%86%D8%A7%D9%81%D8%B0-%D8%AA%D9%81%D8%B1%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B9%D9%84-1063719/)
+- **جرائم الأموال بفاس تدين دركيين ب 11 سنة حبسا نافذا على خلفية تهمة الإرتشاء**: [Link](https://inews.ma/news/8896302)
+- **غرفة جرائم الأموال بفاس سيفطات 4 ديال الجدارمية للحبس بتهمة الارتشاء**: [Link](https://alhakika24.com/2026/12/29/%D8%BA%D8%B1%D9%81%D8%A9-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A8%D9%81%D8%A7%D8%B3-%D8%B3%D9%8A%D9%81%D8%B7%D8%A7%D8%AA-4-%D8%AF%D9%8A%D8%A7%D9%84-%D8%A7%D9%84/)
+
+
+### oncf (N/A, Thu, 31 Dec 2026 00:30:00 -0800)
+
+- **L’ONCF porte à 37 sa commande de trains Intercity auprès de l’espagnol CAF**: [Link](https://mobile.telquel.ma/instant-t/2026/12/30/loncf-porte-a-37-sa-commande-de-trains-intercity-aupres-de-lespagnol-caf_2025335/)
+- **L'ONCF commande sept trains intervilles supplémentaires à l'espagnol CAF**: [Link](https://medias24.com/2026/12/29/loncf-commande-sept-trains-intervilles-supplementaires-a-lespagnol-caf-1808546/)
+- **Ferroviaire : CAF conclut un accord avec l’ONCF pour renforcer la fourniture de trains Intercity**: [Link](https://www.leconomiste.com/flash-infos/ferroviaire-caf-conclut-un-accord-avec-loncf-pour-renforcer-la-fourniture-de-trains-intercity/)
+
+
+### anthropic (N/A, Thu, 31 Dec 2026 00:20:00 -0800)
+
+- **EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says**: [Link](https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/)
+- **Anthropic foils attempt to steal its AI in wake of Google hack**: [Link](https://www.telegraph.co.uk/business/2026/12/31/anthropic-foils-attempt-steal-its-ai-wake-google-hack/)
+- **Hacker steals Google's powerful AI code, feds search for attacker**: [Link](https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker)
+
+
+### la météo (N/A, Wed, 30 Dec 2026 23:20:00 -0800)
+
+- **Météo. La météo du jeudi 31 décembre 2026 à Biarritz et ses environs**: [Link](https://www.ouest-france.fr/meteo/nouvelle-aquitaine/biarritz-64200/la-meteo-du-jour-a-biarritz-1022a4e2-f645-4c5b-8a69-8b9b878a4aff)
+- **Météo : après une année 2026 historique, ces trois phénomènes extrêmes pourraient bien gâcher l’année 2027 des Français**: [Link](https://www.presse-citron.net/meteo-apres-une-annee-2026-historique-ces-trois-phenomenes-extremes-pourraient-bien-gacher-lannee-2027-des-francais/)
+- **En 2026, les températures ont été plus élevées que la moyenne pendant 310 jours dans l'Hexagone**: [Link](https://www.franceinfo.fr/environnement/crise-climatique/info-franceinfo-en-2026-les-temperatures-ont-ete-plus-elevees-que-la-moyenne-pendant-310-jours-dans-l-hexagone_8346851.html)
+
+
+### weather (N/A, Wed, 30 Dec 2026 23:00:00 -0800)
+
+- **Bright New Year’s Eve and Sunny First Weekend of 2027 Ahead Before Monday Light Rain Returns to South Florida**: [Link](https://southfloridareporter.com/bright-new-years-eve-and-sunny-first-weekend-of-2027-ahead-before-monday-light-rain-returns-to-south-florida/)
+- **Miami Weather: Showers Wednesday, Sunshine For New Year's Weekend**: [Link](https://hoodline.com/2026/12/gray-skies-rough-surf-put-miami-beach-on-ice-before-sunny-new-year/)
+- **Florida Beaches Face Dangerous Rip Currents As Atlantic Seas Reach 14 Feet**: [Link](https://www.aol.com/articles/florida-beaches-face-dangerous-rip-210637000.html)
+
+
+### meteo (N/A, Wed, 30 Dec 2026 22:50:00 -0800)
+
+- **Tempête Éric pour le Nouvel An 2027 : jusqu'à 140 km/h, une « bombe météo » menace la France**: [Link](https://actualite.lachainemeteo.com/actualite-meteo/2026-12-30/tempete-eric-pour-le-nouvel-an-2027-jusqu-a-130-km-h-une-bombe-meteo-menace-la-france-95610)
+- **La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France**: [Link](https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html)
+- **Plages fermées, traversées annulées, trains à l’arrêt… La tempête Eric contrarie les vacances du Nouvel An**: [Link](https://www.lefigaro.fr/voyages/conseils/plages-fermees-traversees-annulees-trains-a-l-arret-la-tempete-eric-contrarie-les-vacances-du-nouvel-an-20261230)
+
+
+### الطقس (N/A, Wed, 30 Dec 2026 22:50:00 -0800)
+
+- **توقعات طقس اليوم الخميس بالمغرب**: [Link](https://www.hespress.com/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-106-1864362.html)
+- **حالة الطقس بالمغرب يومه الخميس: حرارة تحت الصفر وأمواج قوية وأمطار ضعيفة بهذه المناطق**: [Link](https://ar.le360.ma/societe/MV56AFHILFE4BDXKM72TLTFBEE/)
+- **الجريحة والموت ديال البرد فالمرتفعات .. والشتا خفيفة مع الضباب فسواحل وطنجة واللوكوس**: [Link](https://www.goud.ma/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D8%AF%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D9%81%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%81%D8%B9%D8%A7%D8%AA-1063616/)
+
+
 ### new year's eve (N/A, Wed, 30 Dec 2026 16:20:00 -0800)
 
 - **Newly released videos highlight panic at Bite of Seattle shooting, changes for NYE event**: [Link](https://komonews.com/news/local/newly-released-videos-highlight-panic-at-bite-of-seattle-mass-shooting-changes-for-nye-event-july-26-capitol-hill-west-seattle-neighborhood-eastside-spd-response-new-years-eve-event)
