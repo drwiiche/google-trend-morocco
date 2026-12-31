@@ -1,3 +1,38 @@
+### new year's eve (N/A, Wed, 30 Dec 2026 16:20:00 -0800)
+
+- **Newly released videos highlight panic at Bite of Seattle shooting, changes for NYE event**: [Link](https://komonews.com/news/local/newly-released-videos-highlight-panic-at-bite-of-seattle-mass-shooting-changes-for-nye-event-july-26-capitol-hill-west-seattle-neighborhood-eastside-spd-response-new-years-eve-event)
+- **How to watch 'New Year's at the Needle' fireworks show**: [Link](https://www.kgw.com/article/entertainment/events/how-to-watch-new-years-at-the-needle-fireworks-show/283-18203f52-a070-4980-9b38-83bc4b6cccf7)
+- **Seattle Center to boost security for New Year’s Eve celebrations**: [Link](https://www.fox13seattle.com/news/seattle-center-boost-security-new-years-eve)
+
+
+### ليلة رأس السنة (N/A, Wed, 30 Dec 2026 16:20:00 -0800)
+
+- **نيويورك تشدد الأمن في "تايمز سكوير" ليلة رأس السنة**: [Link](https://www.vetogate.com/5802384)
+- **نيويورك تتدرب على إطلاق قصاصات الورق الملونة للترحيب بالعام الجديد 2027.**: [Link](https://www.vietnam.vn/ar/new-york-dien-tap-tha-giay-mau-don-nam-moi-2027)
+- **فيديو. تايمز سكوير يكتسي بالقصاصات الملونة في بروفة احتفالات رأس السنة**: [Link](https://arabic.euronews.com/video/2026/12/30/confetti-fills-times-square-ahead-of-new-years-eve)
+
+
+### réveillon du nouvel an (N/A, Wed, 30 Dec 2026 16:10:00 -0800)
+
+- **Pour le réveillon, les clubs de Barcelone sur le pied de guerre**: [Link](https://www.equinoxmagazine.fr/2026/12/29/pour-le-reveillon-les-clubs-de-barcelone-sur-le-pied-de-guerre/)
+- **Le secteur espagnol de la vie nocturne prévoit 219,17 millions d’euros de recettes pour le réveillon du Nouvel An**: [Link](https://www.vinetur.com/fr/20261230114370/spains-nightlife-sector-expects-to-take-in-euro21917-million-on-new-years-eve.html)
+- **De 12 à 110 euros : combien coûte le nouvel an à Madrid**: [Link](https://www.equinoxmagazine.fr/2026/12/27/de-12-a-110-euros-combien-coute-le-nouvel-an-a-madrid/)
+
+
+### classement fulham – arsenal (N/A, Wed, 30 Dec 2026 13:40:00 -0800)
+
+- **Fulham 1-2 Arsenal, Premier League : Les Gunners repartent de l'avant**: [Link](https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/fulham-arsenal-live/691469)
+- **Premier League : Arsenal prend le large, Manchester United enchaîne enfin, Crystal Palace perd encore**: [Link](https://www.footmercato.net/a7750250942898610559-premier-league-arsenal-prend-le-large-manchester-united-enchaine-enfin-crystal-palace-perd-encore)
+- **Calafiori et Zirkzee out, Kayode titulaire avec Brentford**: [Link](https://www.tufutbolero.com/fr/actualites/calafiori-et-zirkzee-out-kayode-titulaire-avec-brentford-1f622d)
+
+
+### aston villa vs liverpool (N/A, Wed, 30 Dec 2026 12:10:00 -0800)
+
+- **Andoni Iraola press conference: Fitness update and requirements at Aston Villa**: [Link](https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa)
+- **Team news for Liverpool encounter**: [Link](https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/)
+- **4k^EPL Streams: Premier League Soccer Live Stream From Anywhere**: [Link](https://steady.page/en/epltvofficials/posts/b27f8ca1-33f9-4e5d-b468-7e8e932e6f53?)
+
+
 ### liverpool (N/A, Wed, 30 Dec 2026 14:20:00 -0800)
 
 - **Aston Villa v Liverpool: Premier League – live**: [Link](https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates)
