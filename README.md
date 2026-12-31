@@ -1,3 +1,73 @@
+### الاتحاد ضد التعاون (N/A, Thu, 31 Dec 2026 09:40:00 -0800)
+
+- **بالفيديو.. النصيري يعاقب حمدالله ويضرب رونالدو قبل ديربي الرياض**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D8%A7%D9%84%D9%86%D8%B5%D9%8A%D8%B1%D9%8A-%D9%8A%D8%B9%D8%A7%D9%82%D8%A8-%D8%AD%D9%85%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%88%D9%8A%D8%B6%D8%B1%D8%A8-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/bltf2cd404b2e41dce8)
+- **مدرب الاتحاد يثني على قيمة النصيري**: [Link](https://www.hespress.com/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%AB%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D9%8A%D8%B1%D9%8A-1864731.html)
+- **حمد الله يطارد المجد التاريخي.. والنصيري لتوسيع الفارق في سباق الهدافين**: [Link](https://www.hesport.com/%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B7%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D9%85%D8%AC%D8%AF-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D9%8A%D8%B1-465360.html)
+
+
+### التسجيل في اللوائح الانتخابية (N/A, Thu, 31 Dec 2026 09:40:00 -0800)
+
+- **المراجعة السنوية للوائح الانتخابية العامة.. تقديم طلبات التسجيل سيستمر إلى غاية 31 دجنبر 2026 (بلاغ تذكيري)**: [Link](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D9%88%D8%A7%D8%A6%D8%AD-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B3%D9%8A%D8%B3%D8%AA%D9%85%D8%B1-%D8%A5%D9%84%D9%89-%D8%BA%D8%A7%D9%8A%D8%A9-31-%D8%AF%D8%AC%D9%86%D8%A8%D8%B1-2026-%D8%A8%D9%84%D8%A7%D8%BA)
+- **وزارة الداخلية تُذكّر المواطنين بأن الخميس 31 دجنبر 2026 آخر أجل للتسجيل في اللوائح الانتخابية العامة**: [Link](https://radiomars.ma/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%AA%D9%8F%D8%B0%D9%83%D9%91%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%A8%D8%A3%D9%86-%D8%A7/)
+- **الخميس آخر أجل للتسجيل باللوائح الانتخابية**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A2%D8%AE%D8%B1-%D8%A3%D8%AC%D9%84-%D9%84%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A8%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A6%D8%AD-%D8%A7%D9%84%D8%A7%D9%86%D8%AA-1862845.html)
+
+
+### جنازة (N/A, Thu, 31 Dec 2026 08:50:00 -0800)
+
+- **صابرين تنهار في جنازة والدتها.. وترفض نظارة بوسي شلبي**: [Link](https://www.alarabiya.net/culture-and-art/2026/12/31/%D8%B5%D8%A7%D8%A8%D8%B1%D9%8A%D9%86-%D8%AA%D9%86%D9%87%D8%A7%D8%B1-%D9%81%D9%8A-%D8%AC%D9%86%D8%A7%D8%B2%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D8%AA%D9%87%D8%A7-%D9%88%D8%A8%D9%88%D8%B3%D9%8A-%D8%B4%D9%84%D8%A8%D9%8A-%D8%AA%D8%B3%D8%A7%D9%86%D8%AF%D9%87%D8%A7-)
+- **بعد أشهر من زفاف نجلها.. الموت يفجع ممثلة شهيرة**: [Link](https://ralia.lesiteinfo.com/celebrites/%D8%A8%D8%B9%D8%AF-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D9%86-%D8%B2%D9%81%D8%A7%D9%81-%D9%86%D8%AC%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D9%8A%D9%81%D8%AC%D8%B9-%D9%85%D9%85%D8%AB%D9%84-260568.html)
+- **رحيل والدة الفنانة صابرين بعد صراع مع المرض**: [Link](https://www.albiladpress.com/news/2027/6653/spaces/1039149.html)
+
+
+### نادي برشلونة (N/A, Thu, 31 Dec 2026 08:50:00 -0800)
+
+- **بانتظار الإعلان الرسمي.. برشلونة يتوصل لاتفاق "شبه كامل" على صفقة مغربية**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A--%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D8%AA%D9%88%D8%B5%D9%84-%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B4%D8%A8%D9%87-%D9%83%D8%A7%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%B5%D9%81%D9%82%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9/blt266ba4bafea6d973)
+- **من أكاديمية محمد السادس إلى أبواب برشلونة.. من هو إلياس حيداوي ولماذا تتنافس أندية أوروبا على ضمه؟**: [Link](https://www.aljazeera.net/sport/2026/12/31/%D9%85%D9%86-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A5%D9%84%D9%89-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8)
+- **برشلونة يغيّر موقفه من الحيداوي.. خطوة تقرّبه من حسم الصفقة**: [Link](https://www.alaraby.co.uk/sport/%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D8%BA%D9%8A%D9%91%D8%B1-%D9%85%D9%88%D9%82%D9%81%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%8A%D8%AF%D8%A7%D9%88%D9%8A-%D8%AE%D8%B7%D9%88%D8%A9-%D8%AA%D9%82%D8%B1%D9%91%D8%A8%D9%87-%D9%85%D9%86-%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%B5%D9%81%D9%82%D8%A9)
+
+
+### al ittihad – al taawon (N/A, Thu, 31 Dec 2026 08:20:00 -0800)
+
+- **Preview: Al Ittihad vs Al-Taawoun - prediction, team news, lineups**: [Link](https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html)
+- **Al Ittihad Hosts Al Taawoun in Saudi Pro League Clash**: [Link](https://beritajejaring.co.id/en/ittihad-hosts-taawoun-saudi-clash)
+- **Al Taawoun Lose El Bahraoui for Al Ittihad Clash**: [Link](https://cwibc.co.id/en/al-taawoun-el-bahraoui-absence)
+
+
+### تأشيرة (N/A, Thu, 31 Dec 2026 08:20:00 -0800)
+
+- **منظومة جديدة لإسناد مواعيد إيداع مطالب الحصول على التأشيرة إلى فرنسا**: [Link](https://www.mosaiquefm.net/ar/%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3/1541924/%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A5%D9%8A%D8%AF%D8%A7%D8%B9-%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D9%81%D8%B1%D9%86%D8%B3%D8%A7)
+- **ابتداء من يناير.. تغييرات جديدة في مواعيد التأشيرة الفرنسي?...**: [Link](https://kech24.com/%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A1-%D9%85%D9%86-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8.html)
+- **إجراءات جديدة لحصول المغاربة على ''فيزا'' فرنسا ابتداء من الغد**: [Link](https://www.achkayen.com/716108/.html)
+
+
+### تيبو كورتوا (N/A, Thu, 31 Dec 2026 08:20:00 -0800)
+
+- **كورتوا يخرج برسالة لجماهير ريال مدريد بعد الإصابة.. ويعلن موعد العودة**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D9%88%D8%B1%D8%AA%D9%88%D8%A7-%D9%8A%D8%AE%D8%B1%D8%AC-%D8%A8%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A9--%D9%88%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9/bltd611fde81da31716)
+- **قلق في ريال مدريد.. كورتوا يغادر المران مصابا قبل مواجهة خيتافي**: [Link](https://radiomars.ma/%D9%82%D9%84%D9%82-%D9%81%D9%8A-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%83%D9%88%D8%B1%D8%AA%D9%88%D8%A7-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%86/)
+- **كورتوا يتعرض لإصابة في الكاحل خلال التدريبات**: [Link](https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/la-liga/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D9%83%D9%88%D8%B1%D8%AA%D9%88%D8%A7-%D9%8A%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%A7%D8%AD%D9%84-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-2026-12-31)
+
+
+### happy new year 2027 (N/A, Thu, 31 Dec 2026 07:50:00 -0800)
+
+- **Watch New Year's Eve celebrations live as world rings in 2027**: [Link](https://www.bbc.com/news/live/cw4gny1m62y3t)
+- **In pictures: Ringing in 2027 around the world**: [Link](https://www.reutersconnect.com/collection/package/in-pictures-ringing-in-2027-around-the-world/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDM1BLRzAwMDEwNzc5MA)
+- **The New York Times. . Here’s how people in Australia, New Zealand and South Korea ushered in 2027.**: [Link](https://www.facebook.com/nytimes/videos/heres-how-people-in-australia-new-zealand-and-south-korea-ushered-in-2027/1213694137828205/)
+
+
+### كووورة (N/A, Thu, 31 Dec 2026 07:50:00 -0800)
+
+- **شكوى جنائية بالتزوير.. اتهامات خطيرة تهز ريال مدريد**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B4%D9%83%D9%88%D9%89-%D8%AC%D9%86%D8%A7%D9%8A%D9%94%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D9%88%D9%8A%D8%B1--%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D8%AA%D9%87%D8%B2-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF/blta4ee5d40fc1d83e3)
+- **بسبب أعضاء النادي.. ريال مدريد يواجه القضاء**: [Link](https://www.akhbarak.net/news/details/49640281/3/%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1)
+- **أعضاء مطرودون من ريال مدريد يشكون لجنة الانضباط بتهمة التزوير**: [Link](https://jadwallive.com/news/23661)
+
+
+### pyramids – national bank of egypt sporting club (N/A, Thu, 31 Dec 2026 07:10:00 -0800)
+
+- **Egyptian Premier League fixtures: weekend schedule and kick-off times (4 January 2027)**: [Link](https://sportnewsafrica.com/en/news/egyptian-premier-league-fixtures-weekend-schedule-and-kick-off-times-4-january-2027/)
+- **Pyramids next match: El Mokawloon visit in the Egyptian league**: [Link](https://jadwallive.com/en/news/23684)
+- **Pyramids FC January 2027 fixtures: league and CAF dates**: [Link](https://jadwallive.com/en/news/23351)
+
+
 ### politique industrielle (N/A, Thu, 31 Dec 2026 02:50:00 -0800)
 
 - **En Chine, l’effondrement du marché automobile déroute les experts**: [Link](https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html)
