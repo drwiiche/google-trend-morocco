@@ -1,3 +1,72 @@
+### leeds united – everton (N/A, Fri, 1 Jan 2027 11:20:00 -0800)
+
+- **Premier League predictions & Jones Knows' best bets: Leeds vs Everton live on Friday Night Football**: [Link](https://www.skysports.com/football/news/13629103/premier-league-predictions-and-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football)
+- **Licensable picture: UK: Premier League: Leeds United v Everton**: [Link](https://www.reutersconnect.com/item/uk-premier-league-leeds-united-v-everton/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVNJUEEwMDBDWlVWNkQ)
+- **(LIVESTREAMs!FREE)! EPL Live Football Premier League Coverage 2027**: [Link](https://buttondown.com/digitalmedia/archive/livestreamsfree-epl-live-football-premier-league/?fds)
+
+
+### أرز (N/A, Fri, 1 Jan 2027 11:10:00 -0800)
+
+- **المغرب يقر رسما على الأرز المستورد**: [Link](https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%82%D8%B1-%D8%B1%D8%B3%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B1%D8%B2-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D8%B1%D8%AF-1865239.html)
+- **ارتفاع واردات الأرز بـ111% يدفع المغرب إلى فرض رسوم جمركية إضافية لحماية الإنتاج الوطني**: [Link](https://inews.ma/news/8903806)
+- **المغرب يفرض رسما إضافيا على واردات الأرز خارج الحصة الجمركية**: [Link](https://www.attasiaa.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%81%D8%B1%D8%B6-%D8%B1%D8%B3%D9%85%D8%A7-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3/)
+
+
+### classement al nassr – al-hilal (N/A, Fri, 1 Jan 2027 10:40:00 -0800)
+
+- **Bounou contribue à la victoire d'Al Hilal dans le « derby de Riyad » face à Al Nassr**: [Link](https://www.elbotola.com/fr/article/2027-01-01-18-49-754.html)
+- **Le bus d'Al Nasr Riyadh en retard au stade, risquant une sanction pour infraction au règlement de la ligue**: [Link](https://www.allfootballapp.com/fr/articles/6404525-le-bus-dal-nasr-riyadh-en)
+- **Simone Inzaghi bat Cristiano Ronaldo dans Al Nassr-Al Hilal ! Barres transversales, cartons et protestations : un derby de Riyad mouvementé**: [Link](https://www.goal.com/fr/news/simone-inzaghi-bat-cristiano-ronaldo-dans-al-nassr-al-hilal-barres-transversales-cartons-et-protestations-un-derby-de-riyad-mouvemente/blt22d0c7a7a9ff3220)
+
+
+### nasr (N/A, Fri, 1 Jan 2027 10:30:00 -0800)
+
+- **Al Nasr vs Al Dhafra live: events and commentary, 07 January 2027 | footboom1.com**: [Link](https://www.footboom1.com/en/football/live-zone/al-nasr-al-dhafra-2027-01-07)
+- **Day in the life of: Leen Nasr, Director of Development, IDA Global**: [Link](https://www.constructionweekonline.com/features/day-in-the-life-of-leen-nasr-director-of-development-ida-global)
+
+
+### مدرب كرة قدم (N/A, Fri, 1 Jan 2027 10:20:00 -0800)
+
+- **زكري يفتح النار قبل مواجهة الفتح: لا أخشى أحدًا وأعرف المستحيل!**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B2%D9%83%D8%B1%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%81%D8%AA%D8%AD-%D9%84%D8%A7-%D8%A7%D9%94%D8%AE%D8%B4%D9%89-%D8%A7%D9%94%D8%AD%D8%AF%D9%8B%D8%A7-%D9%88%D8%A7%D9%94%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84/bltabb4b7a2224857ce)
+- **ورقة مغربية رابحة في حسابات جمال سلامي خلال المواجهة المصيرية أمام أبها**: [Link](https://ar.sport.le360.ma/football/botola/SY624AEKJJBVLGK26FELVRRFGA/)
+- **السلامي يتعرض لخسارة جديدة مع الفتح**: [Link](https://www.hesport.com/%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D9%8A%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%81%D8%AA%D8%AD-465501.html)
+
+
+### فرنسا (N/A, Fri, 1 Jan 2027 10:20:00 -0800)
+
+- **العاصفة "إريك" تعكر بداية السنة بفرنسا**: [Link](https://www.hespress.com/%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%A5%D8%B1%D9%8A%D9%83-%D8%AA%D8%B9%D9%83%D8%B1-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A8%D9%81%D8%B1%D9%86%D8%B3%D8%A7-1865190.html)
+- **فرنسا.. العاصفة "إريك" تضرب 68 إقليما وتربك حركة النقل**: [Link](https://www.mc-doualiya.com/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20270101-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%A5%D8%B1%D9%8A%D9%83-%D8%AA%D8%B6%D8%B1%D8%A8-68-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D8%A7-%D9%88%D8%AA%D8%B1%D8%A8%D9%83-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%84)
+- **تحذير في بريطانيا مع العاصفة "إريك".. ثلوج ورياح عاتية مع بداية العام الجديد**: [Link](https://arabi21.com/story/1812323/%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%A5%D8%B1%D9%8A%D9%83-%D8%AB%D9%84%D9%88%D8%AC-%D9%88%D8%B1%D9%8A%D8%A7%D8%AD-%D8%B9%D8%A7%D8%AA%D9%8A%D8%A9-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF)
+
+
+### arthur sales (N/A, Fri, 1 Jan 2027 10:00:00 -0800)
+
+- **CAF expresses its condolences following the passing of Mamelodi Sundowns player Arthur Sales**: [Link](https://www.cafonline.com/inside-caf/news/caf-expresses-its-condolences-following-the-passing-of-mamelodi-sundowns-player-arthur-sales/)
+- **Ouaddou: “I was deeply saddened by Arthur’s passing and there are no words capable of easing this pain”**: [Link](https://www.elbotola.com/en/article/2027-01-01-16-40-457.html)
+- **Arthur Sales dies aged 24 after suffering serious head injury in training**: [Link](https://www.bbc.com/sport/football/articles/cwm223yggr3no)
+
+
+### الأهلي ضد السويس بتروجيت (N/A, Fri, 1 Jan 2027 08:10:00 -0800)
+
+- **قدم.. الأهلي يتجاوز بتروجيت بصعوبة ويبلغ ربع نهائي كأس مصر**: [Link](https://www.aa.com.tr/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D8%AA-%D8%A8%D8%B5%D8%B9%D9%88%D8%A8%D8%A9-%D9%88%D9%8A%D8%A8%D9%84%D8%BA-%D8%B1%D8%A8%D8%B9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1/4178292)
+- **بالفيديو.. بنجديدة يستهل العام الجديد بهدف ويقود الأهلي إلى ربع نهائي كأس مصر**: [Link](https://ar.sport.le360.ma/football/3H2BVSKIGRCPDNEKHUDLVLMGS4/)
+- **بنجديدة يعود لزيارة الشباك في الكأس.. وبن شرقي يصطاد ركلة جزاء**: [Link](https://www.hesport.com/%D8%A8%D9%86%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%8A%D8%B9%D9%88%D8%AF-%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%A3%D8%B3-%D9%88%D8%A8-465515.html)
+
+
+### al-nassr fc – al-hilal (N/A, Fri, 1 Jan 2027 08:00:00 -0800)
+
+- **Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat**: [Link](https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal)
+- **Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head**: [Link](https://www.bbc.com/sport/football/live/c8lyye3l9rzkt)
+- **Disallowed goal, injury and an angry Inzaghi: Martinelli's extraordinary half of a half in first derby**: [Link](https://www.goal.com/en/news/disallowed-goal-injury-and-an-angry-inzaghi-martinelli-s-extraordinary-half-of-a-half-in-first-derby/bltadc5c812ca6f80f1)
+
+
+### النصر ضد الهلال (N/A, Fri, 1 Jan 2027 08:00:00 -0800)
+
+- **بونو يهزم رونالدو في "ديربي الرياض"**: [Link](https://www.hespress.com/%D8%A8%D9%88%D9%86%D9%88-%D9%8A%D9%87%D8%B2%D9%85-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-1865214.html)
+- **4 سنوات من العذاب.. الهلال عقدة رونالدو التاريخية في السعودية**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/4-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B0%D8%A7%D8%A8--%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B9%D9%82%D8%AF%D8%A9-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/blt892adbd533faeaba)
+- **شاهد ملخص فوز الهلال على النصر في الدوري السعودي**: [Link](https://www.aljazeera.net/sport/liveblog/2027/1/1/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84)
+
+
 ### المديرية العامة للأمن الوطني (N/A, Fri, 1 Jan 2027 03:40:00 -0800)
 
 - **14 ألفا و412 أمنيا يستفيدون من الترقية**: [Link](https://www.hespress.com/14-%D8%A3%D9%84%D9%81%D8%A7-%D9%88412-%D8%A3%D9%85%D9%86%D9%8A%D8%A7-%D9%8A%D8%B3%D8%AA%D9%81%D9%8A%D8%AF%D9%88%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D8%A9-1865069.html)
