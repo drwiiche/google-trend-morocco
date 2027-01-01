@@ -1,3 +1,59 @@
+### عيد رأس السنة (N/A, Thu, 31 Dec 2026 16:30:00 -0800)
+
+- **«أهلًا ٢٠٢٧».. مصر تفرح بطريقتها فى ليلة رأس السنة**: [Link](https://www.almasryalyoum.com/news/details/4454133)
+- **خريطة أماكن الخروج في ليلة رأس السنة بالقاهرة والجيزة وأسعارها**: [Link](https://www.masrawy.com/howa_w_hya/relationship/details/2026/12/31/3102133/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A3%D9%85%D8%A7%D9%83%D9%86-%D8%A7%D9%84%D8%AE%D8%B1%D9%88%D8%AC-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-%D9%88%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%D9%87%D8%A7)
+- **ممشى أهل مصر يتزين لاستقبال 2027.. وتمثال «عروس النيل» أبرز معالم الاحتفالات**: [Link](https://www.elwatannews.com/news/details/8428722)
+
+
+### new year's day (N/A, Thu, 31 Dec 2026 16:20:00 -0800)
+
+- **What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH**: [Link](https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994)
+- **Three US grocery store chains to close for New Year’s Day**: [Link](https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html)
+- **Aldi opening hours over the New Year’s period**: [Link](https://newswav.com/article/aldi-opening-hours-over-the-new-year-s-period-A2612_t4akVk)
+
+
+### time (N/A, Thu, 31 Dec 2026 16:00:00 -0800)
+
+- **Weather Updates**: [Link](https://tournamentofroses.com/weather-updates/)
+- **Minnesotans in California for Rose Parade forced to extend stay**: [Link](https://www.yahoo.com/news/videos/minnesotans-california-rose-parade-forced-030746126.html)
+- **Tornado touches down in Altadena, NWS confirms, as storm continues to drench Southern California**: [Link](https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/)
+
+
+### new year (N/A, Thu, 31 Dec 2026 16:00:00 -0800)
+
+- **Supercomputer Predicts Final Premier League Standings on New Year’s Day**: [Link](https://www.si.com/soccer/supercomputer-predicts-final-premier-league-standings-new-year-day-2027)
+- **Supercomputer makes confident Man Utd relegation prediction and who will win title**: [Link](https://www.mirror.co.uk/sport/football/news/premier-league-supercomputer-table-predicted-38021926)
+- **Premier League table predicted with fresh Leeds United and Hull City calculations**: [Link](https://www.yorkshirepost.co.uk/sport/football/premier-league-table-predicted-leeds-united-hull-city-liverpool-aston-villa-afc-bournemouth-9528893)
+
+
+### film happy new year (N/A, Thu, 31 Dec 2026 16:00:00 -0800)
+
+- **King Box Office VS Top 5 Opening Weeks Of 2026: Shah Rukh Khan Already Claims 5th Spot Even Before The Last Day Of The Week Begins!**: [Link](https://www.koimoi.com/box-office/king-box-office-vs-top-5-opening-weeks-of-2026-shah-rukh-khan-already-claims-5th-spot-even-before-the-last-day-of-the-week-begins/)
+- **The Weekly Vine, Edition 122: What the reaction to SRK’s King tells us about the human race**: [Link](https://timesofindia.indiatimes.com/toi-blogs/toi-newsletters/weekly-vine/the-weekly-vine-edition-122-what-the-reaction-to-srks-king-tells-us-about-the-human-race/articleshow/137170504.cms)
+- **King box office collection Day 7: SRK's film becomes his third-fastest to cross Rs 200 crore in Hindi**: [Link](https://www.firstpost.com/lifestyle/king-box-office-collection-day-7-srks-film-becomes-his-third-fastest-to-cross-rs-200-crore-in-hindi-14070177.html)
+
+
+### 67 (N/A, Thu, 31 Dec 2026 16:00:00 -0800)
+
+- **Aviation bill stemming from 2025 midair crash over Potomac River signed into law**: [Link](https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law)
+- **Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC**: [Link](https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation)
+- **‘Their lives were not in vain’: ROTOR Act celebrated in Wichita**: [Link](https://www.ksn.com/news/local/watch-live-lawmakers-flight-5342-families-discuss-rotor-act-in-wichita/)
+
+
+### أسعار المحروقات في المغرب (N/A, Thu, 31 Dec 2026 15:30:00 -0800)
+
+- **تخفيضات جديدة في أسعار المحروقات تدخل حيز التنفيذ ليلة رأس السنة**: [Link](https://www.hespress.com/%D8%AA%D8%AE%D9%81%D9%8A%D8%B6%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%AA%D8%AF%D8%AE%D9%84-1864900.html)
+- **تراجع جديد في أسعار المحروقات يخفض الغازوال إلى ما دون 15 درهما والبنزين لأقل من 14**: [Link](https://al3omk.com/1223971.html)
+- **ليلة رأس السنة.. انخفاض أسعار الكازوال بـ 25 سنتيما والبنزين بـ 12 سنتيما**: [Link](https://ar.lesiteinfo.com/maroc/%D9%84%D9%8A%D9%84%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%A7%D8%B2%D9%88%D8%A7%D9%84-%D8%A8-1042032.html)
+
+
+### 2026 (N/A, Thu, 31 Dec 2026 14:10:00 -0800)
+
+- **The Alaska stories that stayed with us in 2026**: [Link](https://alaskapublic.org/news/community/2026-12-30/the-alaska-stories-that-stayed-with-us-in-2026)
+- **Austerity and windfalls: A look back at Alaska’s top education stories in 2026**: [Link](https://www.newsminer.com/news/alaska_news/austerity-and-windfalls-a-look-back-at-alaska-s-top-education-stories-in-2026/article_0cb4eaf0-2275-4440-8e6d-385b680f0c79.html)
+- **2026 Top Story: Alaskans Elect JKT Governor**: [Link](https://sitkasentinel.com/stories/2026-top-story-alaskans-elect-jkt-governor,196460)
+
+
 ### شيماء عبد العزيز (N/A, Thu, 31 Dec 2026 14:40:00 -0800)
 
 - **من البث المباشر إلى ردهات المحاكم.. إدانة شيماء عبد العزيز في قضية سكينة "كلامور"**: [Link](https://ralia.lesiteinfo.com/celebrites/%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%AB-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D9%84%D9%89-%D8%B1%D8%AF%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%83%D9%85-%D8%A5%D8%AF%D8%A7%D9%86-260577.html)
