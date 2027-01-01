@@ -1,3 +1,71 @@
+### المديرية العامة للأمن الوطني (N/A, Fri, 1 Jan 2027 03:40:00 -0800)
+
+- **14 ألفا و412 أمنيا يستفيدون من الترقية**: [Link](https://www.hespress.com/14-%D8%A3%D9%84%D9%81%D8%A7-%D9%88412-%D8%A3%D9%85%D9%86%D9%8A%D8%A7-%D9%8A%D8%B3%D8%AA%D9%81%D9%8A%D8%AF%D9%88%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D8%A9-1865069.html)
+- **هدية رأس السنة.. حموشي يزف بشرى الترقيات الاستثنائية لـ14.412 من رجال ونساء الأمن الشرطة**: [Link](https://assabah.ma/974898.html)
+- **حصيلة 2026: ترقية أكثر من 14 ألف موظف بالأمن الوطني ومراقبة التراب الوطني – اليوم 24**: [Link](https://alyaoum24.com/2068601.html)
+
+
+### prix gasoil maroc (N/A, Fri, 1 Jan 2027 03:30:00 -0800)
+
+- **Prix des carburants : le gasoil et l’essence baissent dès le 1er janvier 2027**: [Link](https://lematin.ma/economie/carburants-legere-baisse-du-prix-du-gasoil-et-de-lessence/384007)
+- **Carburants au Maroc: vers la baisse des prix du gasoil et de l’essence**: [Link](https://www.lesiteinfo.com/maroc/690028-carburants-au-maroc-vers-la-baisse-des-prix-du-gasoil-et-de-lessence.html)
+- **Carburants: des prix à la pompe en baisse dès ce vendredi 1er janvier**: [Link](https://fr.le360.ma/economie/carburants-des-prix-a-la-pompe-en-baisse-des-ce-vendredi-1er-janvier_PJXTRMGJDVAWHJKYOAFPNKGSGQ/)
+
+
+### نادي الكوكب المراكشي (N/A, Fri, 1 Jan 2027 03:10:00 -0800)
+
+- **الكوكب المراكشي.. رحيل 3 لاعبين دفعة واحدة ولاعب رابع يرفض المغادرة!**: [Link](https://radiomars.ma/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%83%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B4%D9%8A-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D9%8A%D9%86-%D8%A3/)
+- **اتفاق على فسخ عقود ثلاثة لاعبين بالكوكب.. والحفاري يرفض مغادرة الفريق بالتراضي**: [Link](https://marrakech7.com/0-789/)
+- **الكوكب المراكشي يفسخ عقود أربعة لاعبين دفعة واحدة**: [Link](https://infosports.ma/234221/)
+
+
+### أرملة (N/A, Fri, 1 Jan 2027 02:10:00 -0800)
+
+- **وزارة الاقتصاد تكشف تفاصيل رفع الحد الأدنى لمعاشات المتقاعدين الأرامل**: [Link](https://madar21.com/474258.html)
+- **لقجع يرد على مطالب إقرار امتيازات للمتقاعدين في النقل والإيواء والخدمات العمومية – اليوم 24**: [Link](https://alyaoum24.com/2068399.html)
+- **لقجع يكشف تفاصيل الزيادات المرتقبة في معاشات المتقاعدين**: [Link](https://ar.lesiteinfo.com/politique/%D9%84%D9%82%D8%AC%D8%B9-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9-%D9%81%D9%8A-1042019.html)
+
+
+### كهرباء (N/A, Fri, 1 Jan 2027 01:30:00 -0800)
+
+- **بقدرة إضافية تصل إلى 3744 ميغاواط.. المغرب يوسع مشاريع إنتاج الكهرباء بالغاز وسط تحديات تأمين الإمدادات**: [Link](https://www.assahifa.com/%D8%A8%D9%82%D8%AF%D8%B1%D8%A9-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9-%D8%AA%D8%B5%D9%84-%D8%A5%D9%84%D9%89-3744-%D9%85%D9%8A%D8%BA%D8%A7%D9%88%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A/)
+- **وحدتان جديدتان لإنتاج الكهرباء قرب طنجة.. لمن سيذهب أول غاز ينتجه حقل تندرارة؟**: [Link](https://www.akhbarona.com/economy/438639.html)
+- **المغرب يوسع محطة تهدارت للكهرباء بالغاز باستثمارات مليار دولار**: [Link](https://asharqbusiness.com/power/162353/%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%B5%D9%8A%D9%86%D9%8A-%D9%8A%D9%88%D8%B3%D8%B9-%D9%85%D8%AD%D8%B7%D8%A9-%D8%AA%D9%87%D8%AF%D8%A7%D8%B1%D8%AA-%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%A8%D8%A7%D9%84%D8%BA%D8%A7%D8%B2/)
+
+
+### برج فلكي (N/A, Fri, 1 Jan 2027 01:20:00 -0800)
+
+- **برج الحمل.. حظك اليوم الجمعة 1 يناير: ابدأ بخطة واضحة**: [Link](https://www.youm7.com/story/2027/1/1/%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%AD%D9%85%D9%84-%D8%AD%D8%B8%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-1-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A7%D8%A8%D8%AF%D8%A3-%D8%A8%D8%AE%D8%B7%D8%A9-%D9%88%D8%A7%D8%B6%D8%AD%D8%A9/7674133)
+- **أبراج - توقعات الأبراج لعام 2027: ما يخبئه لك العام الجديد من فرص ونصائح**: [Link](https://www.mc-doualiya.com/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC/20261231-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC-%D9%84%D8%B9%D8%A7%D9%85-2027-%D9%85%D8%A7-%D9%8A%D8%AE%D8%A8%D8%A6%D9%87-%D9%84%D9%83-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D9%81%D8%B1%D8%B5-%D9%88%D9%86%D8%B5%D8%A7%D8%A6%D8%AD)
+- **ميشال حايك وماغي فرح وليلى عبد اللطيف... أخطر توقعات 2027 في ملف واحد**: [Link](https://www.lahamag.com/article/244302-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D9%85%D9%8A%D8%B4%D8%A7%D9%84-%D8%AD%D8%A7%D9%8A%D9%83-%D9%88%D9%85%D8%A7%D8%BA%D9%8A-%D9%81%D8%B1%D8%AD-%D9%88%D9%84%D9%8A%D9%84%D9%89-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81-%D9%84%D8%B9%D8%A7%D9%85-2027)
+
+
+### تأمين (N/A, Thu, 31 Dec 2026 23:30:00 -0800)
+
+- **زيادات جديدة تنتظر مدخني "السجائر الشعبية" بالمغرب مع بداية 2027**: [Link](https://www.hespress.com/%D8%B2%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D9%85%D8%AF%D8%AE%D9%86%D9%8A-%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D8%B4%D8%B9-1864575.html)
+- **ابتداء من فاتح يناير 2027.. هذه تفاصيل الأسعار الجديدة للسجائر بالمغرب (لائحة)**: [Link](https://kifache.com/470916/%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A1-%D9%85%D9%86-%D9%81%D8%A7%D8%AA%D8%AD-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D9%87%D8%B0%D9%87-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D8%B9/)
+- **ابتداء من فاتح يناير 2027.. هذه هي الأسعار الجديدة التي تنتظر المدخنين في الناظور**: [Link](https://www.nadorcity.com/%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A1-%D9%85%D9%86-%D9%81%D8%A7%D8%AA%D8%AD-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D9%87%D8%B0%D9%87-%D9%87%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1_a160960.html)
+
+
+### le360 (N/A, Thu, 31 Dec 2026 23:20:00 -0800)
+
+
+
+
+### النيجر (N/A, Thu, 31 Dec 2026 23:10:00 -0800)
+
+- **النيجر تستجيب لطلب الرئيس الجزائري وتمهل عرب المحاميد أسبوعا قبل ترحيلهم**: [Link](https://www.aljazeera.net/news/2027/1/1/%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D8%AA%D8%B3%D8%AA%D8%AC%D9%8A%D8%A8-%D9%84%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A)
+- **النيجر تمدد مهلة عرب المحاميد بطلب من تبون**: [Link](https://www.alaraby.co.uk/politics/%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D8%AA%D9%85%D8%AF%D8%AF-%D9%85%D9%87%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D8%AF-%D8%A8%D8%B7%D9%84%D8%A8-%D9%85%D9%86-%D8%AA%D8%A8%D9%88%D9%86)
+- **أزمة عرب المحاميد.. هل تؤجج نشاط التطرف بوسط أفريقيا؟**: [Link](https://www.skynewsarabia.com/world/1914709-%D8%A3%D8%B2%D9%85%D8%A9-%D8%B9%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D8%AF-%D8%AA%D8%A4%D8%AC%D8%AC-%D9%86%D8%B4%D8%A7%D8%B7-%D8%A7%D9%84%D8%AA%D8%B7%D8%B1%D9%81-%D8%A8%D9%88%D8%B3%D8%B7-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7)
+
+
+### 2028 (N/A, Thu, 31 Dec 2026 23:00:00 -0800)
+
+- **Five questions about the 2028 race that will be answered in the new year**: [Link](https://www.cnn.com/2026/12/26/politics/2028-presidential-primaries-candidates)
+- **The Democratic Party’s Path to the 2028 Presidential Nomination**: [Link](https://nymag.com/intelligencer/article/democrats-path-to-the-2028-presidential-nomination.html)
+- **How to watch the 2028 race for president — in 2027**: [Link](https://www.nbcnews.com/politics/2028-election/watch-2028-race-president-2027-rcna615845)
+
+
 ### عيد رأس السنة (N/A, Thu, 31 Dec 2026 16:30:00 -0800)
 
 - **«أهلًا ٢٠٢٧».. مصر تفرح بطريقتها فى ليلة رأس السنة**: [Link](https://www.almasryalyoum.com/news/details/4454133)
