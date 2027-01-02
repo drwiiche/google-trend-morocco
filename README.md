@@ -1,3 +1,45 @@
+### الجزيرة (N/A, Fri, 1 Jan 2027 16:10:00 -0800)
+
+- **إيران مباشر.. تقارير عن استخدام أمريكا لـ"أم القنابل" والحرس الثوري يرد بعملية "الفتح المبين"**: [Link](https://www.aljazeera.net/news/liveblog/2027/1/2/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF)
+- **أمريكا وإسرائيل تقصفان إيران .. وأنباء عن محاولة اغتيال مجتبى خامنئي**: [Link](https://www.hespress.com/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%82%D8%B5%D9%81%D8%A7%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D8%B9-1865463.html)
+- **أنباء عن قصف أميركي إسرائيلي لإيران واستهداف مجتبى خامنئي**: [Link](https://www.alarabiya.net/iran/2027/01/02/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%BA%D8%A7%D9%85%D8%B6%D8%A9-%D9%81%D9%8A-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D9%85%D8%B4%D9%87%D8%AF-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9)
+
+
+### موجة برد (N/A, Fri, 1 Jan 2027 15:40:00 -0800)
+
+- **تعبئة ميدانية لمواجهة موجة البرد وتأمين الخدمات الصحية بالأطلس المتوسط**: [Link](https://ar.le360.ma/societe/ULTE2GGT55DCRIRW3FMBS5A6ZU/)
+- **إفران وأقاليم الأطلس بجهة فاس مكناس: تعبئة ميدانية لعملية رعاية وسط صقيع يصل 4 درجات تحت الصفر**: [Link](https://fesnews.net/ifrane-news/551852/ifrane-atlas-riaya-winter-cold-wave-jan2027/)
+- **إقليم بولمان يعبئ إمكانيات بشرية ولوجستية لمواجهة موجة البرد لفائدة أزيد من 26 ألف نسمة**: [Link](https://maacom.ma/2026/12/28/%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A8%D9%88%D9%84%D9%85%D8%A7%D9%86-%D9%8A%D8%B9%D8%A8%D8%A6-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%88%D9%84%D9%88%D8%AC/)
+
+
+### aljazeera (N/A, Fri, 1 Jan 2027 15:30:00 -0800)
+
+- **Pakistan Shuts Down Al Jazeera’s Islamabad Bureau**: [Link](https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html)
+- **Al Jazeera responds to Pakistan’s closure of its Islamabad bureau**: [Link](https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau)
+- **Al Jazeera network banned from operating in Pakistan**: [Link](https://www.bbc.com/news/articles/cqz00rxr929lo)
+
+
+### iran (N/A, Fri, 1 Jan 2027 15:20:00 -0800)
+
+- **US and Israel launch renewed airstrikes against Iran: Live updates**: [Link](https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes)
+- **US and Israel launch strikes on Iran with explosions heard in Tehran and across country**: [Link](https://www.bbc.com/news/live/cm9wwgg2vnk9t)
+- **Iran war updates: Explosions heard in Tehran and Mashhad**: [Link](https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes)
+
+
+### ناقلة غاز (N/A, Fri, 1 Jan 2027 14:10:00 -0800)
+
+- **أوروبا تغلق أبوابها أمام الغاز الروسي.. فمن يدفع ثمن العقود؟**: [Link](https://www.aljazeera.net/ebusiness/2027/1/1/%D9%85%D9%86-%D9%8A%D8%AF%D9%81%D8%B9-%D9%81%D8%A7%D8%AA%D9%88%D8%B1%D8%A9-%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%88%D8%A7%D9%84%D8%BA%D8%A7%D8%B2)
+- **مفوض الطاقة الأوروبي: حظر الغاز المسال الروسي ينهي الابتزاز بالطاقة**: [Link](https://aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D9%85%D9%81%D9%88%D8%B6-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D9%8A%D9%86%D9%87%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B2%D8%A7%D8%B2-%D8%A8%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9/4178112)
+- **ناقلات الغاز الروسي تقترب من السواحل المغربية عقب دخول الحظر الأوروبي حيز التنفيذ – اليوم 24**: [Link](https://alyaoum24.com/2068638.html)
+
+
+### ليدز ضد إيفرتون (N/A, Fri, 1 Jan 2027 12:20:00 -0800)
+
+- **ليدز يواصل الإبهار ويرتقي للمركز الرابع في البريميرليج**: [Link](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A7%D9%95%D8%A8%D9%87%D8%A7%D8%B1-%D9%88%D9%8A%D8%B1%D8%AA%D9%82%D9%8A-%D9%84%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%AC/bltf969f26135a1eb62)
+- **ليدز يونايتد يهزم إيفرتون بـ"البريميرليغ"**: [Link](https://www.hesport.com/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D9%87%D8%B2%D9%85-%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-%D8%A8%D9%80%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1-465535.html)
+- **ليدز يونايتد يواصل تألقه بفوزٍ مستحق أمام إيفرتون**: [Link](https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%A3%D9%84%D9%82%D9%87-%D8%A8%D9%81%D9%88%D8%B2-%D9%85%D8%B3%D8%AA%D8%AD%D9%82-%D8%A3%D9%85%D8%A7%D9%85-%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-2027-01-01)
+
+
 ### leeds united – everton (N/A, Fri, 1 Jan 2027 11:20:00 -0800)
 
 - **Premier League predictions & Jones Knows' best bets: Leeds vs Everton live on Friday Night Football**: [Link](https://www.skysports.com/football/news/13629103/premier-league-predictions-and-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football)
