@@ -1,3 +1,24 @@
+### ثلج (N/A, Fri, 1 Jan 2027 22:20:00 -0800)
+
+- **كاليفورنيا تتأهب لذروة عاصفة شتوية**: [Link](https://www.hespress.com/%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7-%D8%AA%D8%AA%D8%A3%D9%87%D8%A8-%D9%84%D8%B0%D8%B1%D9%88%D8%A9-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-1865187.html)
+- **فيديو. عواصف شتوية تغرق لوس أنجلوس وتغطي جبال سييرا نيفادا بالثلوج**: [Link](https://arabic.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-cover-the-sierra-nevada-in-snow)
+- **عواصف عاتية تضرب كاليفورنيا وتحدث فوضى**: [Link](https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20270101-%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D8%B9%D8%A7%D8%AA%D9%8A%D8%A9-%D8%AA%D8%B6%D8%B1%D8%A8-%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7-%D9%88%D8%AA%D8%AD%D8%AF%D8%AB-%D9%81%D9%88%D8%B6%D9%89)
+
+
+### أيوب بوعدي (N/A, Fri, 1 Jan 2027 22:10:00 -0800)
+
+- **ليكيب الفرنسية: أيوب بوعدي يصدم مسؤولي مانشستر سيتي**: [Link](https://sport.lesiteinfo.com/internationaux/509061.html)
+- **"ليكيب"/ المدير الرياضي لمانشستر سيتي يزداد اقتناعا ببوعدي ويعتبره من أفضل تعاقداته**: [Link](https://www.elbotola.com/article/2027-01-01-21-35-329.html)
+- **أيوب بوعدي يتألق في اختراقات الكرة**: [Link](https://www.hespress.com/%D8%A3%D9%8A%D9%88%D8%A8-%D8%A8%D9%88%D8%B9%D8%AF%D9%8A-%D9%8A%D8%AA%D8%A3%D9%84%D9%82-%D9%81%D9%8A-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-1863602.html)
+
+
+### إيران (N/A, Fri, 1 Jan 2027 21:00:00 -0800)
+
+- **أمريكا وإسرائيل تقصفان إيران .. وأنباء عن محاولة اغتيال مجتبى خامنئي**: [Link](https://www.hespress.com/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%82%D8%B5%D9%81%D8%A7%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D8%B9-1865463.html)
+- **تقديرات إسرائيلية ترجح مقتل المرشد الإيراني مجتبى خامنئي**: [Link](https://www.skynewsarabia.com/world/1915215-%D8%AA%D9%82%D8%AF%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AC%D8%AD-%D9%85%D9%82%D8%AA%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AF-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%85%D8%AC%D8%AA%D8%A8%D9%89-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A)
+- **هجمات متبادلة بين الولايات المتحدة وإسرائيل وإيران، وترامب يرجح مقتل مجتبى خامنئي**: [Link](https://www.bbc.com/arabic/live/c60rr108y98nt)
+
+
 ### الجزيرة (N/A, Fri, 1 Jan 2027 16:10:00 -0800)
 
 - **إيران مباشر.. تقارير عن استخدام أمريكا لـ"أم القنابل" والحرس الثوري يرد بعملية "الفتح المبين"**: [Link](https://www.aljazeera.net/news/liveblog/2027/1/2/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF)
